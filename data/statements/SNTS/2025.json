@@ -1,0 +1,139 @@
+{
+  "company": "SNTS",
+  "year": 2025,
+  "period": {
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "type": "FY"
+  },
+  "document": "SNTS-FY2025-FR",
+  "extraction": {
+    "tool": "pipeline/extract.py",
+    "date": "2026-12-06",
+    "rate": "100%",
+    "found": 11,
+    "total": 11,
+    "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)"
+  },
+  "values": [
+    {
+      "id": "SNTS-revenue-2025",
+      "concept": "revenue",
+      "value": 1923122,
+      "unit": "M XOF",
+      "sourceRef": {
+        "page": 20
+      },
+      "raw": "1 923 122 1 776 443",
+      "priorYear": 1776443
+    },
+    {
+      "id": "SNTS-operating-result-2025",
+      "concept": "operating_result",
+      "value": 669792,
+      "unit": "M XOF",
+      "sourceRef": {
+        "page": 20
+      },
+      "raw": "669 792 619 523",
+      "priorYear": 619523
+    },
+    {
+      "id": "SNTS-net-income-consolidated-2025",
+      "concept": "net_income_consolidated",
+      "value": 413588,
+      "unit": "M XOF",
+      "sourceRef": {
+        "page": 20
+      },
+      "raw": "413 588 393 662",
+      "priorYear": 393662
+    },
+    {
+      "id": "SNTS-net-income-parent-2025",
+      "concept": "net_income_parent",
+      "value": 341963,
+      "unit": "M XOF",
+      "sourceRef": {
+        "page": 20
+      },
+      "raw": "341 963 328 750",
+      "priorYear": 328750
+    },
+    {
+      "id": "SNTS-eps-basic-2025",
+      "concept": "earnings_per_share_basic",
+      "value": 3420,
+      "unit": "XOF/share",
+      "sourceRef": {
+        "page": 20
+      },
+      "raw": "3 420 3 288",
+      "priorYear": 3288
+    },
+    {
+      "id": "SNTS-equity-total-2025",
+      "concept": "equity_total",
+      "value": 1399263,
+      "unit": "M XOF",
+      "sourceRef": {
+        "page": 23
+      },
+      "raw": "1 399 263   1 274 638",
+      "priorYear": 1274638
+    },
+    {
+      "id": "SNTS-equity-parent-2025",
+      "concept": "equity_parent",
+      "value": 1160715,
+      "unit": "M XOF",
+      "sourceRef": {
+        "page": 23
+      },
+      "raw": "1 160 715   1 050 347",
+      "priorYear": 1050347
+    },
+    {
+      "id": "SNTS-total-assets-2025",
+      "concept": "total_assets",
+      "value": 3270175,
+      "unit": "M XOF",
+      "sourceRef": {
+        "page": 23
+      },
+      "raw": "3 270 175   3 105 287",
+      "priorYear": 3105287
+    },
+    {
+      "id": "SNTS-capital-2025",
+      "concept": "share_capital",
+      "value": 50000,
+      "unit": "M XOF",
+      "sourceRef": {
+        "page": 23
+      },
+      "raw": "50 000   50 000",
+      "priorYear": 50000
+    },
+    {
+      "id": "SNTS-dps-gross-proposed-2025",
+      "concept": "dividend_per_share_gross_proposed",
+      "value": 1933,
+      "unit": "XOF/share",
+      "sourceRef": {
+        "page": 27
+      },
+      "raw": "1.933"
+    },
+    {
+      "id": "SNTS-dps-net-proposed-2025",
+      "concept": "dividend_per_share_net_proposed",
+      "value": 1740,
+      "unit": "XOF/share",
+      "sourceRef": {
+        "page": 27
+      },
+      "raw": "1.740"
+    }
+  ]
+}
