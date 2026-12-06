@@ -14,7 +14,12 @@
     "rate": "91%",
     "found": 10,
     "total": 11,
-    "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)"
+    "verification": {
+      "status": "human_verified",
+      "date": "2026-12-06",
+      "verifier": "propriétaire",
+      "method": "revue des 10 valeurs contre le PDF original (brvm.org), pages 3-4 — toutes conformes"
+    }
   },
   "values": [
     {
