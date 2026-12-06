@@ -1,0 +1,36 @@
+# R3 — Registre des tests
+- id: TEST-FIN-001
+  requirement: REQ-FIN-001
+  what: "Croissance annuelle : base positive, base nulle (erreur contrôlée), base négative (non interprétable)."
+  how: "Vitest — engines/src/formulas/growth.test.ts"
+  status: executed-passed
+
+- id: TEST-FIN-002
+  requirement: REQ-FIN-001
+  what: "BPA et ratios de valorisation : cas de référence chiffrés indépendants."
+  how: "Vitest — engines/src/formulas/perShare.test.ts, valuation.test.ts"
+  status: executed-passed
+
+- id: TEST-PORT-001
+  requirement: REQ-PORT-001
+  what: "TWR multi-flux et MWR/IRR sur un jeu de flux avec solution connue."
+  how: "Vitest — engines/src/formulas/performance.test.ts"
+  status: executed-passed
+
+- id: TEST-D1-001
+  requirement: REQ-DATA-003
+  what: "Qualification : complet / incomplet / périmé / unité incohérente / source non autorisée."
+  how: "Vitest — engines/src/d1/qualify.test.ts"
+  status: executed-passed
+
+- id: TEST-CI-001
+  requirement: REQ-OPS-001
+  what: "CI : typecheck + tests + build sur toute PR."
+  how: "GitHub Actions — .github/workflows/ci.yml"
+  status: executed-passed
+
+- id: TEST-UX-001
+  requirement: REQ-UX-001
+  what: "Command Center : états vides explicites, aucune métrique inventée."
+  how: "Revue UI manuelle (à automatiser en Phase 8)."
+  status: executed-passed

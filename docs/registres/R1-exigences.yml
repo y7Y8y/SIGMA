@@ -1,0 +1,93 @@
+# R1 — Registre des exigences (graine issue du CDC)
+# Statuts : identified | specified | planned | in-development | developed | accepted | operational | deferred
+# Priorités : P0 critique | P1 essentielle | P2 importante | P3 différée
+
+- id: REQ-DATA-001
+  title: "Provenance complète des données"
+  description: "Toute donnée porte source, date de publication, date d'acquisition, période, unité, devise et empreinte du document source."
+  domain: data
+  priority: P0
+  status: specified
+  source: "CDC §3.2-3.4"
+  acceptance: "Aucune donnée dans data/ sans bloc provenance ; contrôle automatisé."
+
+- id: REQ-DATA-002
+  title: "Historisation sans effacement"
+  description: "Une correction crée une nouvelle version ; l'état antérieur reste reconstructible."
+  domain: data
+  priority: P0
+  status: specified
+  source: "CDC §1.4"
+  acceptance: "Git : toute valeur passée reste accessible ; test de reconstruction."
+
+- id: REQ-DATA-003
+  title: "Qualification D1 obligatoire avant usage"
+  description: "Les moteurs D2-D5 refusent une donnée non qualifiée ou non utilisable."
+  domain: data
+  priority: P0
+  status: developed
+  source: "CDC §7.3, ADR-002"
+  acceptance: "Test : un moteur appelé avec une donnée not_usable retourne non évalué."
+
+- id: REQ-FIN-001
+  title: "Formules financières versionnées et testées"
+  description: "Croissance, BPA, ratios de valorisation, TWR, MWR implémentés en fonctions pures avec cas de référence."
+  domain: finance
+  priority: P1
+  status: developed
+  source: "CDC §3.5, Annexe A"
+  acceptance: "Vitest : chaque formule a un cas de référence chiffré indépendant."
+
+- id: REQ-DEC-001
+  title: "Conclusions explicables avec sortie non évaluée"
+  description: "Une conclusion porte ses raisons, ses limites et peut valoir attendre / ne pas investir / non évalué."
+  domain: decision
+  priority: P1
+  status: planned
+  source: "CDC §1.1, 1.4"
+  acceptance: "Le Decision Engine retourne non évalué quand les entrées sont insuffisantes (test)."
+
+- id: REQ-PORT-001
+  title: "Performance sans double comptage"
+  description: "TWR et MWR calculés à partir des flux du portefeuille, validés sur un jeu de flux indépendant."
+  domain: portfolio
+  priority: P1
+  status: developed
+  source: "CDC Annexe A"
+  acceptance: "Jeu de flux de référence ; résultat égal au calcul indépendant."
+
+- id: REQ-PORT-002
+  title: "Données patrimoniales hors dépôt"
+  description: "Le portefeuille réel vit en localStorage du navigateur ; jamais commité."
+  domain: security
+  priority: P0
+  status: planned
+  source: "RISQ-004"
+  acceptance: "Aucun schéma data/ ne contient de position réelle ; CI ne publie aucune donnée personnelle."
+
+- id: REQ-UX-001
+  title: "Aucune simulation d'activité ou de performance"
+  description: "Les écrans montrent des états vides/partiels explicites tant que les données n'existent pas."
+  domain: ux
+  priority: P1
+  status: developed
+  source: "CDC §2.3"
+  acceptance: "Revue UI du Command Center : états vides affichés, aucune métrique inventée."
+
+- id: REQ-OPS-001
+  title: "CI bloquante"
+  description: "Typecheck, tests, build exigés avant fusion."
+  domain: ops
+  priority: P1
+  status: developed
+  source: "CDC §9"
+  acceptance: "Workflows GitHub Actions en required checks."
+
+- id: REQ-FIN-002
+  title: "Calibration des seuils avant conclusion"
+  description: "Aucun seuil/pondération non étalonné n'est utilisé pour produire une conclusion."
+  domain: finance
+  priority: P0
+  status: identified
+  source: "CDC avant-propos"
+  acceptance: "Registre des seuils avec statut de calibration par valeur."
