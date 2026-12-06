@@ -1,0 +1,510 @@
+{
+  "meta": {
+    "date": "2026-12-06",
+    "source": {
+      "name": "github.com/balletyanick/brvm-data (richbourse.com)",
+      "authority": "aggregator"
+    },
+    "windowSessions": 63,
+    "tickers": 49,
+    "failures": [],
+    "notes": [
+      "Moyenne et médiane sur les 63 dernières séances de valeur échangée (Close × Volume).",
+      "Volume nul = séance sans transaction : la moyenne seule masque l'illiquidité.",
+      "Réserve : source secondaire — recoupement officiel bfin.brvm.org à planifier (RISQ-006).",
+      "Split Sonatel 1→10 effectif 26/10/2026 : 100 000 000 → 1 000 000 000 titres."
+    ]
+  },
+  "stocks": [
+    {
+      "ticker": "ABJC",
+      "sharesOutstanding": 10912000,
+      "lastSession": "2026-10-28",
+      "sessions": 3852,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 10532370,
+      "medianDailyTradedValueXOF": 9016700
+    },
+    {
+      "ticker": "BBGC",
+      "sharesOutstanding": 50000000,
+      "lastSession": "2026-10-28",
+      "sessions": 25,
+      "windowSessions": 25,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 201268724,
+      "medianDailyTradedValueXOF": 128440950
+    },
+    {
+      "ticker": "BICB",
+      "sharesOutstanding": 57759800,
+      "lastSession": "2026-10-28",
+      "sessions": 375,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 103572767,
+      "medianDailyTradedValueXOF": 58292095
+    },
+    {
+      "ticker": "BICC",
+      "sharesOutstanding": 16666670,
+      "lastSession": "2026-10-28",
+      "sessions": 4063,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 23534804,
+      "medianDailyTradedValueXOF": 14812950
+    },
+    {
+      "ticker": "BNBC",
+      "sharesOutstanding": 6624000,
+      "lastSession": "2026-10-28",
+      "sessions": 3476,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 5755596,
+      "medianDailyTradedValueXOF": 4252100
+    },
+    {
+      "ticker": "BOAB",
+      "sharesOutstanding": 40561048,
+      "lastSession": "2026-10-28",
+      "sessions": 5466,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 48794261,
+      "medianDailyTradedValueXOF": 40524600
+    },
+    {
+      "ticker": "BOABF",
+      "sharesOutstanding": 44000000,
+      "lastSession": "2026-10-28",
+      "sessions": 3464,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 52130452,
+      "medianDailyTradedValueXOF": 34783200
+    },
+    {
+      "ticker": "BOAC",
+      "sharesOutstanding": 40000000,
+      "lastSession": "2026-10-28",
+      "sessions": 3557,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 115405626,
+      "medianDailyTradedValueXOF": 102396525
+    },
+    {
+      "ticker": "BOAM",
+      "sharesOutstanding": 27450000,
+      "lastSession": "2026-10-28",
+      "sessions": 2575,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 39883801,
+      "medianDailyTradedValueXOF": 31138170
+    },
+    {
+      "ticker": "BOAN",
+      "sharesOutstanding": 20800000,
+      "lastSession": "2026-10-28",
+      "sessions": 4161,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 38475770,
+      "medianDailyTradedValueXOF": 31610565
+    },
+    {
+      "ticker": "BOAS",
+      "sharesOutstanding": 36000000,
+      "lastSession": "2026-10-28",
+      "sessions": 2935,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 92381175,
+      "medianDailyTradedValueXOF": 77359620
+    },
+    {
+      "ticker": "CABC",
+      "sharesOutstanding": 5920000,
+      "lastSession": "2026-10-28",
+      "sessions": 3516,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 6576650,
+      "medianDailyTradedValueXOF": 4051890
+    },
+    {
+      "ticker": "CBIBF",
+      "sharesOutstanding": 32000000,
+      "lastSession": "2026-10-28",
+      "sessions": 2330,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 45873218,
+      "medianDailyTradedValueXOF": 32944860
+    },
+    {
+      "ticker": "CFAC",
+      "sharesOutstanding": 181371900,
+      "lastSession": "2026-10-28",
+      "sessions": 3311,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 4957993,
+      "medianDailyTradedValueXOF": 4501920
+    },
+    {
+      "ticker": "CIEC",
+      "sharesOutstanding": 56000000,
+      "lastSession": "2026-10-28",
+      "sessions": 5468,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 40698885,
+      "medianDailyTradedValueXOF": 32215680
+    },
+    {
+      "ticker": "ECOC",
+      "sharesOutstanding": 55050600,
+      "lastSession": "2026-10-28",
+      "sessions": 2205,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 54357325,
+      "medianDailyTradedValueXOF": 36816000
+    },
+    {
+      "ticker": "ETIT",
+      "sharesOutstanding": 18084106722,
+      "lastSession": "2026-10-28",
+      "sessions": 4880,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 104279503,
+      "medianDailyTradedValueXOF": 66750950
+    },
+    {
+      "ticker": "FTSC",
+      "sharesOutstanding": 14103740,
+      "lastSession": "2026-10-28",
+      "sessions": 5029,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 6483808,
+      "medianDailyTradedValueXOF": 5441650
+    },
+    {
+      "ticker": "LNBB",
+      "sharesOutstanding": 20000000,
+      "lastSession": "2026-10-28",
+      "sessions": 466,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 25122984,
+      "medianDailyTradedValueXOF": 16710900
+    },
+    {
+      "ticker": "NEIC",
+      "sharesOutstanding": 12765825,
+      "lastSession": "2026-10-28",
+      "sessions": 2318,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 7138472,
+      "medianDailyTradedValueXOF": 4723400
+    },
+    {
+      "ticker": "NSBC",
+      "sharesOutstanding": 24734572,
+      "lastSession": "2026-10-28",
+      "sessions": 2178,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 82040081,
+      "medianDailyTradedValueXOF": 58926000
+    },
+    {
+      "ticker": "NTLC",
+      "sharesOutstanding": 22070400,
+      "lastSession": "2026-10-28",
+      "sessions": 3867,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 20328256,
+      "medianDailyTradedValueXOF": 14365000
+    },
+    {
+      "ticker": "ONTBF",
+      "sharesOutstanding": 68000000,
+      "lastSession": "2026-10-28",
+      "sessions": 3931,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 17200427,
+      "medianDailyTradedValueXOF": 13977825
+    },
+    {
+      "ticker": "ORAC",
+      "sharesOutstanding": 150655350,
+      "lastSession": "2026-10-28",
+      "sessions": 951,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 74009719,
+      "medianDailyTradedValueXOF": 57371700
+    },
+    {
+      "ticker": "ORGT",
+      "sharesOutstanding": 69415031,
+      "lastSession": "2026-10-28",
+      "sessions": 1712,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 10885257,
+      "medianDailyTradedValueXOF": 9891000
+    },
+    {
+      "ticker": "PALC",
+      "sharesOutstanding": 15459316,
+      "lastSession": "2026-10-28",
+      "sessions": 4803,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 30837608,
+      "medianDailyTradedValueXOF": 23195595
+    },
+    {
+      "ticker": "PRSC",
+      "sharesOutstanding": 10240000,
+      "lastSession": "2026-10-28",
+      "sessions": 2473,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 5130655,
+      "medianDailyTradedValueXOF": 2393765
+    },
+    {
+      "ticker": "SAFC",
+      "sharesOutstanding": 11869750,
+      "lastSession": "2026-10-28",
+      "sessions": 1825,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 39354607,
+      "medianDailyTradedValueXOF": 23842530
+    },
+    {
+      "ticker": "SCRC",
+      "sharesOutstanding": 19600000,
+      "lastSession": "2026-10-28",
+      "sessions": 2407,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 26822199,
+      "medianDailyTradedValueXOF": 19882005
+    },
+    {
+      "ticker": "SDCC",
+      "sharesOutstanding": 9000000,
+      "lastSession": "2026-10-28",
+      "sessions": 4316,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 22346833,
+      "medianDailyTradedValueXOF": 19140030
+    },
+    {
+      "ticker": "SDSC",
+      "sharesOutstanding": 54435300,
+      "lastSession": "2026-10-28",
+      "sessions": 3791,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 43868877,
+      "medianDailyTradedValueXOF": 39826990
+    },
+    {
+      "ticker": "SEMC",
+      "sharesOutstanding": 25189600,
+      "lastSession": "2026-09-15",
+      "sessions": 2212,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 9142714,
+      "medianDailyTradedValueXOF": 6668460
+    },
+    {
+      "ticker": "SGBC",
+      "sharesOutstanding": 31111110,
+      "lastSession": "2026-10-28",
+      "sessions": 4844,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 218272393,
+      "medianDailyTradedValueXOF": 179910500
+    },
+    {
+      "ticker": "SHEC",
+      "sharesOutstanding": 63000000,
+      "lastSession": "2026-10-28",
+      "sessions": 4968,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 12790092,
+      "medianDailyTradedValueXOF": 10437080
+    },
+    {
+      "ticker": "SIBC",
+      "sharesOutstanding": 100000000,
+      "lastSession": "2026-10-28",
+      "sessions": 2488,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 102045465,
+      "medianDailyTradedValueXOF": 82124280
+    },
+    {
+      "ticker": "SICC",
+      "sharesOutstanding": 600000,
+      "lastSession": "2026-09-15",
+      "sessions": 1795,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 1092138,
+      "medianDailyTradedValueXOF": 526690
+    },
+    {
+      "ticker": "SIVC",
+      "sharesOutstanding": 8734000,
+      "lastSession": "2026-10-28",
+      "sessions": 4481,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 7893631,
+      "medianDailyTradedValueXOF": 6050300
+    },
+    {
+      "ticker": "SLBC",
+      "sharesOutstanding": 16460840,
+      "lastSession": "2026-10-28",
+      "sessions": 2783,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 38602650,
+      "medianDailyTradedValueXOF": 17565275
+    },
+    {
+      "ticker": "SMBC",
+      "sharesOutstanding": 7795200,
+      "lastSession": "2026-10-28",
+      "sessions": 3741,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 25951153,
+      "medianDailyTradedValueXOF": 14652000
+    },
+    {
+      "ticker": "SNTS",
+      "sharesOutstanding": 1000000000,
+      "lastSession": "2026-10-28",
+      "sessions": 6538,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 1092817442,
+      "medianDailyTradedValueXOF": 809174000
+    },
+    {
+      "ticker": "SOGC",
+      "sharesOutstanding": 21601840,
+      "lastSession": "2026-10-28",
+      "sessions": 4902,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 41104570,
+      "medianDailyTradedValueXOF": 15096900
+    },
+    {
+      "ticker": "SPHC",
+      "sharesOutstanding": 25558005,
+      "lastSession": "2026-10-28",
+      "sessions": 5257,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 49658803,
+      "medianDailyTradedValueXOF": 27144400
+    },
+    {
+      "ticker": "STAC",
+      "sharesOutstanding": 13440000,
+      "lastSession": "2026-10-28",
+      "sessions": 2250,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 10442528,
+      "medianDailyTradedValueXOF": 9164390
+    },
+    {
+      "ticker": "STBC",
+      "sharesOutstanding": 17955000,
+      "lastSession": "2026-10-28",
+      "sessions": 4176,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 88058287,
+      "medianDailyTradedValueXOF": 55909035
+    },
+    {
+      "ticker": "SVOC",
+      "sharesOutstanding": 835625,
+      "lastSession": "2019-05-10",
+      "sessions": 797,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 66589,
+      "medianDailyTradedValueXOF": 29000
+    },
+    {
+      "ticker": "TTLC",
+      "sharesOutstanding": 62961600,
+      "lastSession": "2026-10-28",
+      "sessions": 4276,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 19750364,
+      "medianDailyTradedValueXOF": 14160360
+    },
+    {
+      "ticker": "TTLS",
+      "sharesOutstanding": 32577700,
+      "lastSession": "2026-10-28",
+      "sessions": 2867,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 13153499,
+      "medianDailyTradedValueXOF": 8332950
+    },
+    {
+      "ticker": "UNLC",
+      "sharesOutstanding": 9183400,
+      "lastSession": "2026-10-28",
+      "sessions": 2815,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 1075827,
+      "medianDailyTradedValueXOF": 754000
+    },
+    {
+      "ticker": "UNXC",
+      "sharesOutstanding": 20750000,
+      "lastSession": "2026-10-28",
+      "sessions": 3604,
+      "windowSessions": 63,
+      "zeroVolumeSessions": 0,
+      "avgDailyTradedValueXOF": 25179401,
+      "medianDailyTradedValueXOF": 20245680
+    }
+  ]
+}

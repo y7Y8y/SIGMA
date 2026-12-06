@@ -46,7 +46,7 @@ npm run dev -w site
 - [x] Phase 2 — Socle : monorepo, moteurs testés, site, CI, Pages
 - [x] Phase 3 (1/2) — Inventaire des sources vérifié ([docs/sources-inventaire.md](docs/sources-inventaire.md), ADR-003 provenance)
 - [x] Phase 3 (2/2) — Pipeline d'extraction pilote : Sonatel FY2025, 100 % (11/11 concepts, [rapport](data/extraction-reports/SNTS-FY2025-FR.md))
-- [ ] Phase 4 — Référentiel financier et D1 sur données réelles
+- [ ] Phase 4 — Référentiel financier et D1 sur données réelles 🔵 En cours : liquidité 49/49 titres mesurée ([data/market/liquidity.json](data/market/liquidity.json)), classification d'univers testée, [politique d'univers](docs/univers-policy.md), ADR-004 (échelle de résolution)
 - Voir [docs/roadmap.md](docs/roadmap.md) pour la suite.
 
 ## Avertissement

@@ -37,8 +37,15 @@
   severity: S2
   title: "Dépendance à un agrégateur communautaire (brvm-data)"
   description: "Le flux de cours de travail dépend d'un dépôt communautaire qui a déjà connu une disparition de prédécesseur (brvm-data-public supprimé en 2026)."
-  treatment: "Recoupement périodique contre bfin.brvm.org (officielle) ; conservation des CSV acquis avec empreinte ; alternative sikafinance/brvmdata.com documentée."
+  treatment: "Recoupement périodique contre bfin.brvm.org (officielle) ; conservation des CSV acquis avec empreinte ; alternative sikafinance/brvmdata.com documentée. Baseline mesurée disponible : data/market/liquidity.json (49/49 titres, 2026-12-06) sert de référence de recoupement."
   status: mitigated-by-design
+
+- id: RISQ-008
+  severity: S2
+  title: "Nombres d'actions de l'agrégateur non vérifiés"
+  description: "Les sharesOutstanding du référentiel proviennent de brvm-data (richbourse) ; certains sont obsolètes ou faux — ex. Sonatel après fractionnement 1→10 (26/10/2026) : 1 Md d'actions attendu, pas 100 M. Un BPA faux en découle directement."
+  treatment: "Vérification émetteur par émetteur depuis les publications officielles avant tout calcul de BPA ; champ absent = null avec raison (jamais deviné) ; événements sur titres tracés (RISQ-007)."
+  status: open
 
 - id: RISQ-007
   severity: S2
