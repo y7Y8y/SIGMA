@@ -9,7 +9,7 @@
   "document": "ETIT-FY2025-FR",
   "extraction": {
     "tool": "pipeline/geometry.py",
-    "engine": "geometry (pdfplumber) + checks R1 + confiance",
+    "engine": "geometry (pymupdf/pdfplumber) + exercices par tokens d'années + checks R1 + confiance",
     "date": "2026-12-06",
     "rate": "91%",
     "found": 10,
@@ -370,6 +370,7 @@
   ],
   "notes": [
     "Convention de page : sourceRef.page = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document peut différer.",
-    "Valeur principale en millions FCFA (= M XOF) ; valueUsd en milliers $EU quand le document fournit les deux monnaies."
+    "Valeur principale en millions FCFA (= M XOF) ; valueUsd en milliers $EU quand le document fournit les deux monnaies.",
+    "Exercices attribués aux colonnes par les tokens d'années de la page (ordre 2024|2025 ou 2025|2024 géré) ; repli sur la position des colonnes si aucune année détectée."
   ]
 }

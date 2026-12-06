@@ -53,6 +53,12 @@
   how: "pipeline/geometry.py sur originals/ETIT-FY2025-FR.pdf ; rapport data/extraction-reports/ETIT-FY2025-FR.md ; régression croisée contre data/statements/SNTS/2025.json (valeurs human_verified)."
   status: executed-passed
 
+- id: TEST-GEO-002
+  requirement: REQ-DATA-001
+  what: "Pilote industriel SYSCOHADA Solibra SLBC (page unique de synthèse, deux tableaux côte à côte sur les mêmes lignes, ordre des exercices inversé 2024|2025) — 6/6 valeurs cibles confiance « high », identité bilan vérifiée (actif = passif = 339 517 M), BPA et dividende par action absents déclarés non évalués (bloc d'affectation en FCFA unitaires exclu par construction). Détection des exercices par tokens d'années validée sur les 3 familles de documents ; régressions ETIT 10/11 et Sonatel 5/5 inchangées sur les deux backends."
+  how: "pipeline/geometry.py --company SLBC sur originals/SLBC-FY2025-FR.pdf ; rapport data/extraction-reports/SLBC-FY2025-FR.md ; régressions croisées contre data/statements/ETIT/2025.json et data/statements/SNTS/2025.json (human_verified)."
+  status: executed-passed
+
 - id: TEST-CI-001
   requirement: REQ-OPS-001
   what: "CI : typecheck + tests + build sur toute PR."

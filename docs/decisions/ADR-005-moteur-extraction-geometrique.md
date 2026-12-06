@@ -57,3 +57,24 @@ scanné ou taux géométrique < 70 % sur un nouveau document.
 Camelot (2.2.0) également évalué empiriquement : stream = clustering similaire au
 nôtre mais sans couche sémantique ni checks ; lattice inopérant sur états sans
 lignes tracées. Non retenu (DEC-006), réévaluation ciblée si tableaux réglés.
+
+## Mise à jour exercices et specs (2026-12-06, pilote Solibra)
+
+- **Détection des exercices** : chaque colonne hérite de l'année du token
+  d'année le plus proche en x (rayon 150 pt) ; l'exercice courant est l'année
+  max, le précédent l'année immédiatement inférieure détectée. L'ordre inversé
+  des colonnes (Solibra : 2024 | 2025) est ainsi géré sans configuration.
+  Repli sur l'heuristique de position (halves) si aucun token détecté.
+- **Registre SPECS par société** (`--company`) : les libellés réels diffèrent
+  par émetteur et référentiel comptable (IFRS vs SYSCOHADA) ; les specs
+  déclaratives restent par société, la mécanique géométrique reste générique.
+- **Pilote Solibra SLBC validé** : page unique de synthèse, deux tableaux côte
+  à côte sur les mêmes lignes, ordre inversé — 6/6 valeurs cibles confiance
+  « high », identité bilan vérifiée ; BPA et dividende par action déclarés
+  « non évalués » (le bloc d'affectation en FCFA unitaires est exclu par
+  construction : garde « par action » et absence de spec dividende total).
+- **Limite backend documentée** : pdfplumber éclate les PDF à caractères
+  espacés (SLBC : 0/8 en repli) — PyMuPDF requis pour cette famille ; le repli
+  dégrade en « non évalués » sans inventer de valeurs. La fusion des nombres
+  coupés concatène désormais sans espace (cas « 1 » + « 0.00 » → « 10.00 »),
+  corrigeant un crash du repli pdfplumber présent depuis DEC-006.
