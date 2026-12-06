@@ -18,4 +18,8 @@ Date : 2026-12-06 — outil : `pipeline/extract.py` — **taux : 100% (11/11)**
 
 ## Vérification humaine
 
-Ouvrir le PDF original (SNTS-FY2025-FR, empreinte dans `data/documents/SNTS-FY2025-FR.json`) et vérifier les valeurs ci-dessus. Toute valeur vérifiée peut être requalifiée en enlevant la réserve.
+✅ **Effectuée le 2026-12-06 par le propriétaire** : les 11 valeurs ont été comparées au PDF original (sonatel.sn, empreinte dans `data/documents/SNTS-FY2025-FR.json`) — toutes conformes. Réserve `agent_extracted` levée.
+
+### Convention de pagination
+
+« Page » = position dans la visionneuse PDF (base 1). Le numéro imprimé en pied de page du document Sonatel est décalé de −1 (couverture non numérotée) : notre p.20 affiche « 19 » dans le document. Se référer à la position visionneuse.
