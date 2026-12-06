@@ -1,0 +1,37 @@
+# R2 — Registre des décisions
+- id: DEC-001
+  title: "Architecture static-first (ADR-001)"
+  options: ["FastAPI + PostgreSQL", "Static-first + moteurs TS purs + pipeline local"]
+  choice: "Static-first"
+  reasons: "0 € récurrent, un utilisateur unique, volume faible, sobriété, Git = historisation/traçabilité."
+  impacts: "Pas de backend ni de tâches planifiées ; les mises à jour de données passent par commits."
+  status: decided
+  date: 2026-12-06
+  reversible: true
+
+- id: DEC-002
+  title: "Contrat D1 figé avant les données réelles (ADR-002)"
+  options: ["D1 après les données", "D1 d'abord"]
+  choice: "D1 d'abord"
+  reasons: "CDC §7.3 : aucun composant ne contourne D1. Mieux vaut le contrat avant d'importer la moindre donnée."
+  impacts: "Les données n'entrent dans data/ qu'avec qualification."
+  status: decided
+  date: 2026-12-06
+  reversible: false
+
+- id: DEC-003
+  title: "Team of agents (AGENTS.md)"
+  options: ["Développement libre", "Rôles et périmètres d'écriture explicites"]
+  choice: "Rôles explicites"
+  reasons: "Projet ambitieux mené par agents : les périmètres évitent les conflits et les formules touchées sans revue."
+  impacts: "Toute PR doit déclarer son rôle."
+  status: decided
+  date: 2026-12-06
+  reversible: true
+
+- id: DEC-004
+  title: "Langage des registres et docs : français"
+  reasons: "Propriétaire francophone ; identifiants et code en anglais."
+  status: decided
+  date: 2026-12-06
+  reversible: true

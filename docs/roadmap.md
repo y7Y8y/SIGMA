@@ -1,0 +1,28 @@
+# Roadmap SIGMA BRVM
+
+Reprise de la feuille de route du CDC (§10.1), ajustée à l'architecture ADR-001. Une phase ne démarre que si ses dépendances sont livrées.
+
+| Phase | Objectif | Livrable / porte de sortie | Statut |
+|---|---|---|---|
+| 0 — Audit | Comprendre l'existant sans le modifier | [Rapport E1–E4](audit/phase0-audit.md) | ✅ |
+| 1 — Consolidation | Exigences, décisions, registres | Registres R1–R4 initiaux, ADR-001/002 | ✅ |
+| 2 — Socle | Monorepo, moteurs purs testés, site, CI, Pages | Fondation testée, déploiement vert | ✅ |
+| 3 — Données et documents | Sources BRVM, acquisition locale, extraction traçable | Chaîne `pipeline/` → `data/` avec provenance | À venir |
+| 4 — Référentiel et D1 | Dictionnaire financier, normalisation, contrôles réels | Jeux de référence et D1 testés sur données réelles | À venir |
+| 5 — D2–D5 | Qualité d'entreprise, valorisation, risques, adéquation | Méthodes versionnées, validées étape par étape | À venir |
+| 6 — Décisions | Synthèse explicable (Decision Engine) | Conclusions avec raisons, limites, « non évalué » | À venir |
+| 7 — Portefeuille et marché | Positions, transactions, performance (TWR/MWR), watchlists | Suivi — données personnelles en localStorage uniquement | À venir |
+| 8 — UX | Design system, états vides/partiels, accessibilité | Interface comprise et testée | À venir |
+| 9 — Validation et lancement | Sécurité, régression, exploitation | Acceptation contrôlée | À venir |
+
+## Règles de passage de phase
+
+1. CI verte (typecheck, tests, build).
+2. Registres à jour (R1 exigences, R2 décisions, R3 tests, R4 risques).
+3. Aucune méthode non calibrée ne produit de conclusion chiffrée : statut « non évalué » affiché à la place.
+
+## Prochain jalon proposé (Phase 3)
+
+- Inventaire réel des sources : publications BRVM.org, sites émetteurs, rapports annuels (formats, périodicités, accessibilité).
+- Schéma de provenance du document (source, URL, date d'acquisition, empreinte).
+- Pipeline PDF → JSON sur 2–3 émetteurs pilotes, avec taux d'extraction mesuré.

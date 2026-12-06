@@ -1,0 +1,34 @@
+# R4 — Registre des anomalies et risques
+- id: RISQ-001
+  severity: S3
+  title: "Seuils et méthodes non calibrés"
+  description: "Le CDC décrit des méthodes conceptuelles ; produire des conclusions chiffrées sans calibration serait forcer une conclusion."
+  treatment: "REQ-FIN-002 : registre des seuils avec statut de calibration ; sortie non évalué par défaut."
+  status: mitigated-by-design
+
+- id: RISQ-002
+  severity: S3
+  title: "Disponibilité et formats des sources BRVM invérifiés"
+  description: "Rien ne prouve encore l'accès stable aux publications (PDF émetteurs, BRVM.org), leur périodicité ni leur qualité d'extraction."
+  treatment: "Phase 3 : inventaire réel + mesure du taux d'extraction sur 2-3 émetteurs pilotes avant généralisation."
+  status: open
+
+- id: RISQ-003
+  severity: S2
+  title: "Périmètre V1 trop large pour une équipe d'agents"
+  treatment: "Découpage strict par phases avec portes de sortie ; registres obligatoires."
+  status: mitigated-by-design
+
+- id: RISQ-004
+  severity: S2
+  title: "Fuite de données patrimoniales personnelles"
+  description: "Dépôt public : toute position ou transaction réelle committée serait exposée."
+  treatment: "REQ-PORT-002 : portefeuille en localStorage uniquement ; revue de diff avant chaque commit."
+  status: open
+
+- id: RISQ-005
+  severity: S2
+  title: "Correspondances comptables SYSCOHADA/UMOA/CIMA non validées"
+  description: "Les équivalences entre référentiels du dictionnaire financier sont conceptuelles."
+  treatment: "Validation par spécialiste ou sources officielles avant d'utiliser une équivalence dans un calcul."
+  status: open
