@@ -53,3 +53,7 @@ valeurs strictement identiques sur les deux backends (ETIT 10/11, Sonatel 5/5),
 ~11× plus rapide, tokens plus propres. Docling et MinerU évalués et différés :
 dépendances lourdes injustifiées pour des PDF natifs texte ; à réévaluer si PDF
 scanné ou taux géométrique < 70 % sur un nouveau document.
+
+Camelot (2.2.0) également évalué empiriquement : stream = clustering similaire au
+nôtre mais sans couche sémantique ni checks ; lattice inopérant sur états sans
+lignes tracées. Non retenu (DEC-006), réévaluation ciblée si tableaux réglés.

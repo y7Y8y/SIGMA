@@ -51,7 +51,7 @@
   options: ["pdfplumber seul", "PyMuPDF principal + pdfplumber repli", "Docling ou MinerU (analyse documentaire ML)"]
   choice: "PyMuPDF principal + pdfplumber repli"
   reasons: "Valeurs strictement identiques sur les deux backends (ETIT 10/11, Sonatel 5/5) ; ~11× plus rapide (0,15 s vs 1,73 s sur Sonatel) ; tokens plus propres (nombres rarement coupés). Docling/MinerU non retenus : dépendances lourdes (torch, centaines de Mo) inutiles pour des PDF natifs texte déjà couverts à 91–100 %."
-  impacts: "--backend pymupdf|pdfplumber ; réévaluer Docling/MinerU si PDF scanné/image ou si le taux géométrique passe sous 70 % sur un nouveau document ; licence PyMuPDF AGPL-3 — usage privé OK, à réexaminer en cas de distribution (alternative BSD : pypdfium2)."
+  impacts: "--backend pymupdf|pdfplumber ; réévaluer Docling/MinerU si PDF scanné/image ou si le taux géométrique passe sous 70 % sur un nouveau document ; licence PyMuPDF AGPL-3 — usage privé OK, à réexaminer en cas de distribution (alternative BSD : pypdfium2). Camelot testé empiriquement (2.2.0) : mode stream ≈ notre clustering géométrique mais sans sémantique (libellés→concepts, devises, checks, confiance) et avec artefacts (colonne vide, précision 88,7 % sur ETIT) ; mode lattice inutile sur des états sans lignes tracées (standard BRVM) — non retenu, à réévaluer uniquement sur un document à tableaux réglés où la géométrie échoue."
   status: decided
   date: 2026-12-06
   reversible: true
