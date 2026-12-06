@@ -13,8 +13,16 @@
     "rate": "100%",
     "found": 11,
     "total": 11,
-    "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)"
+    "verification": {
+      "status": "human_verified",
+      "date": "2026-12-06",
+      "verifier": "propriétaire",
+      "method": "revue des 11 valeurs contre le PDF original (sonatel.sn), pages 20/23/27 — toutes conformes"
+    }
   },
+  "notes": [
+    "Convention de page : sourceRef.page = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document Sonatel est décalé de −1 (couverture non numérotée)."
+  ],
   "values": [
     {
       "id": "SNTS-revenue-2025",
