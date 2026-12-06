@@ -155,6 +155,8 @@ def main() -> None:
         "## Vérification humaine",
         "",
         f"Ouvrir le PDF original ({args.doc_id}, empreinte dans `data/documents/{args.doc_id}.json`) et vérifier les valeurs ci-dessus. Toute valeur vérifiée peut être requalifiée en enlevant la réserve.",
+        "",
+        "Convention : « Page » = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document peut différer (couverture non numérotée).",
     ]
     report.write_text("\n".join(lines) + "\n")
 

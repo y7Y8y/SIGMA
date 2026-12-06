@@ -26,7 +26,13 @@
 - id: TEST-PIPE-001
   requirement: REQ-DATA-001
   what: "Pilote Sonatel FY2025 : 11 concepts extraits des états financiers IFRS, taux 100 %, valeurs recoupées avec la synthèse du rapport, provenance sha256 + page."
-  how: "pipeline/extract.py sur originals/SNTS-FY2025-FR.pdf ; rapport data/extraction-reports/SNTS-FY2025-FR.md ; vérification humaine restante."
+  how: "pipeline/extract.py sur originals/SNTS-FY2025-FR.pdf ; rapport data/extraction-reports/SNTS-FY2025-FR.md ; vérification humaine effectuée par le propriétaire le 2026-12-06 (11/11 conformes, réserve levée)."
+  status: executed-passed
+
+- id: TEST-CONV-001
+  requirement: REQ-DATA-001
+  what: "Convention de pagination : sourceRef.page = position visionneuse PDF (base 1) ; le numéro imprimé du document Sonatel est décalé de −1 (couverture non numérotée)."
+  how: "Vérification croisée pypdf/visionneuse documentée dans le rapport d'extraction et data/statements/SNTS/2025.json (notes)."
   status: executed-passed
 
 - id: TEST-LIQ-001
