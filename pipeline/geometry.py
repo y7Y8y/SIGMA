@@ -24,6 +24,8 @@ NUM_TOKEN = re.compile(r"^\(?\d[\d.,\s]*\)?$")
 PURE_DIGITS = re.compile(r"^\d+$")
 INT_THOUSANDS = re.compile(r"^\(?(\d{1,3}(,\d{3})+|\d{4,})\)?$")
 DECIMAL = re.compile(r"^\(?(\d+)\.(\d{1,2})\)?$")
+PARTIAL_THOUSANDS = re.compile(r"^\(?\d{1,3}( \d{3})*$")
+DIGIT_GROUP = re.compile(r"^\d{3}\)?$")
 UNIT_WORDS = {"milliers", "millions"}
 CURRENCY_WORDS = {"$EU", "FCFA", "FCFA)"}
 YEAR_TOKEN = re.compile(r"^(19|20)\d{2}$")
@@ -86,27 +88,30 @@ NUM_FRAGMENT = re.compile(r"^[.,][\d,]+[.)]?$")
 NUM_CONTINUATION = re.compile(r"^\d[\d.,]*[.)]?$")
 
 
+def _extend_partial(prev_text: str, next_text: str) -> bool:
+    if YEAR_TOKEN.match(next_text):
+        return False
+    if NUM_FRAGMENT.match(next_text):
+        return True
+    if PARTIAL_THOUSANDS.match(prev_text) and DIGIT_GROUP.match(next_text):
+        return True
+    if PURE_DIGITS.match(prev_text) and len(prev_text) == 1 and NUM_CONTINUATION.match(next_text):
+        return True
+    return False
+
+
 def merge_number_tokens(words: list[dict]) -> list[dict]:
-    """Répare les nombres coupés par l'extraction : premier chiffre isolé (« 2 » + « ,097,113 »),
-    ou milliers séparés par une espace (« 3 420 »)."""
+    """Repare les nombres coupes par l'extracteur : premier chiffre isole, ou milliers separees par une espace."""
     merged = []
     for w in sorted(words, key=lambda w: w["x0"]):
         if merged:
             prev = merged[-1]
             gap = w["x0"] - prev["x1"]
-            if (
-                gap < 6
-                and PURE_DIGITS.match(prev["text"])
-                and 1 <= len(prev["text"]) <= 3
-            ):
-                if NUM_FRAGMENT.match(w["text"]) or (len(prev["text"]) == 1 and gap < 3 and NUM_CONTINUATION.match(w["text"])):
-                    prev["text"] = prev["text"] + w["text"]
-                    prev["x1"] = w["x1"]
-                    continue
-                if PURE_DIGITS.match(w["text"]) and len(w["text"]) == 3:
-                    prev["text"] = prev["text"] + " " + w["text"]
-                    prev["x1"] = w["x1"]
-                    continue
+            if gap < 6 and _extend_partial(prev["text"], w["text"]):
+                sep = "" if NUM_FRAGMENT.match(w["text"]) else " "
+                prev["text"] = prev["text"] + sep + w["text"]
+                prev["x1"] = w["x1"]
+                continue
         merged.append(dict(w))
     return merged
 
@@ -314,19 +319,38 @@ ETIT_SPECS = [
 ]
 
 
-def extract(pdf_path: Path, specs: list[ConceptSpec]) -> tuple[list[dict], list[dict]]:
+def iter_pages(pdf_path: Path, backend: str = "pymupdf"):
+    if backend == "pymupdf":
+        try:
+            import pymupdf
+        except ImportError:
+            backend = "pdfplumber"
+        else:
+            with pymupdf.open(pdf_path) as doc:
+                for i, page in enumerate(doc):
+                    words = [
+                        {"text": w[4], "x0": w[0], "x1": w[2], "top": w[1]}
+                        for w in page.get_text("words")
+                    ]
+                    yield i + 1, words
+                return
+    import pdfplumber
     with pdfplumber.open(pdf_path) as pdf:
-        pages = []
-        for idx, page in enumerate(pdf.pages):
-            words = page.extract_words()
-            geo = PageGeometry(
-                page_number=idx + 1,
-                lines=build_lines(words),
-                header_words=[w for w in words if w["text"] in UNIT_WORDS | CURRENCY_WORDS],
-            )
-            detect_columns(geo)
-            if geo.columns:
-                pages.append(geo)
+        for i, page in enumerate(pdf.pages):
+            yield i + 1, page.extract_words()
+
+
+def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") -> tuple[list[dict], list[dict]]:
+    pages = []
+    for page_number, words in iter_pages(pdf_path, backend):
+        geo = PageGeometry(
+            page_number=page_number,
+            lines=build_lines(words),
+            header_words=[w for w in words if w["text"] in UNIT_WORDS | CURRENCY_WORDS],
+        )
+        detect_columns(geo)
+        if geo.columns:
+            pages.append(geo)
 
     results_by_concept: dict[str, dict] = {}
     ordered: list[tuple[ConceptSpec, dict | None]] = []
@@ -370,9 +394,10 @@ def main() -> None:
     ap.add_argument("--doc-id", required=True)
     ap.add_argument("--company", required=True)
     ap.add_argument("--year", type=int, required=True)
+    ap.add_argument("--backend", default="pymupdf", choices=["pymupdf", "pdfplumber"])
     args = ap.parse_args()
 
-    values, missing = extract(Path(args.pdf), ETIT_SPECS)
+    values, missing = extract(Path(args.pdf), ETIT_SPECS, backend=args.backend)
     for r in values + missing:
         r["id"] = f"{r['id']}-{args.year}"
 

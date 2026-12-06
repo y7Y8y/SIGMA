@@ -45,3 +45,11 @@ Nouveau moteur `pipeline/geometry.py` basé sur la **géométrie** (pdfplumber) 
 - La vérification humaine (ADR-003) reste requise avant de lever la réserve
   `agent_extracted` ; les checks R1 automatisent le doute mais ne remplacent
   pas l'acceptation.
+
+## Mise à jour backend (2026-12-06, DEC-006)
+
+PyMuPDF devient le moteur de mots principal (pdfplumber en repli, `--backend`) :
+valeurs strictement identiques sur les deux backends (ETIT 10/11, Sonatel 5/5),
+~11× plus rapide, tokens plus propres. Docling et MinerU évalués et différés :
+dépendances lourdes injustifiées pour des PDF natifs texte ; à réévaluer si PDF
+scanné ou taux géométrique < 70 % sur un nouveau document.
