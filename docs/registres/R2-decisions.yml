@@ -55,3 +55,13 @@
   status: decided
   date: 2026-12-06
   reversible: true
+
+- id: DEC-007
+  title: "Évaluation de la « stack technologique cible » proposée par le propriétaire"
+  options: ["Adopter la stack cible complète (Next.js, FastAPI, PostgreSQL, LangGraph, MLflow, Sentry…)", "Filtre par ADR-001 : retenir ce qui sert la contrainte 0 € et le mono-utilisateur, différer le reste avec déclencheurs"]
+  choice: "Filtre par ADR-001"
+  reasons: "La stack cible suppose un serveur 24/7, une base de données gérée et une plateforme IA centralisée : incompatible avec 0 € récurrent, mono-utilisateur et ADR-004 (LLM = dernier recours R4, jamais source). Une migration Next.js/FastAPI/PostgreSQL serait une régression de complexité, pas un gain."
+  impacts: "Catalogue trié — déjà en place : PyMuPDF (DEC-006), GitHub Actions, Python, traçabilité/provenance (ADR-003), principes d'architecture (déjà nos règles R1-R4). Retenus avec déclencheur : DuckDB+Polars (analyse locale multi-sociétés, Phase 5+), pytest+Hypothesis (tests propriétés pipeline), ECharts+TradingView Lightweight Charts (visuels du site, Phase 8, licences Apache-2.0 compatibles static), Tailwind (Phase 8 design system), Playwright (uniquement si bfin.brvm.org exige du JS), Docker/Supabase/Cloudflare (options si hébergement devient nécessaire). Rejetés pour l'instant : FastAPI+SQLAlchemy+PostgreSQL/pgvector (serveur 24/7), stack IA centrale (LangGraph/LlamaIndex/LiteLLM/MLflow/Langfuse/Promptfoo — contredit ADR-004), monitoring Sentry/Grafana/Prometheus/OTel (site statique + CI : GitHub Actions suffit), OAuth/JWT/RBAC (un seul utilisateur ; sécurité = secrets absents du dépôt + localStorage, RISQ-004), dbt (pas d'entrepôt), Scrapy/Beautiful Soup (politique : fichiers publiés, pas de scraping), OCRmyPDF/Marker (PDF natifs texte, pas de scans à ce jour)."
+  status: decided
+  date: 2026-12-06
+  reversible: true
