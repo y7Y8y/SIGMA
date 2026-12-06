@@ -35,3 +35,13 @@
   status: decided
   date: 2026-12-06
   reversible: true
+
+- id: DEC-005
+  title: "Moteur d'extraction géométrique (ADR-005)"
+  options: ["Regex texte brut (parse.py)", "Géométrie pdfplumber + checks R1 + confiance"]
+  choice: "Géométrie"
+  reasons: "Les regex cassent sur les layouts variés (nombres coupés, filigranes, colonnes multiples bimonnaies). La géométrie détecte les colonnes par position et chaque valeur porte son score de confiance et ses checks."
+  impacts: "pipeline/geometry.py devient la voie principale pour les états tabulaires ; vérification humaine ADR-003 maintenue."
+  status: decided
+  date: 2026-12-06
+  reversible: true

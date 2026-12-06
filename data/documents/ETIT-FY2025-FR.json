@@ -1,0 +1,22 @@
+{
+  "id": "ETIT-FY2025-FR",
+  "type": "financial_statements",
+  "company": "ETIT",
+  "period": {
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "type": "FY"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20260413_-_etats_financiers_ifrs_-_exercice_2025_-_eti_tg.pdf",
+  "sha256": "ec2d5388b18c579a283c52882ae40d6b77ac6dd462ae20c895a9f64aad52d0f6",
+  "sizeBytes": 399199,
+  "publishedAt": "2026-04-13",
+  "acquiredAt": "2026-12-06",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

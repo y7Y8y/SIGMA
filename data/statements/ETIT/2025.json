@@ -1,0 +1,375 @@
+{
+  "company": "ETIT",
+  "year": 2025,
+  "period": {
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "type": "FY"
+  },
+  "document": "ETIT-FY2025-FR",
+  "extraction": {
+    "tool": "pipeline/geometry.py",
+    "engine": "geometry (pdfplumber) + checks R1 + confiance",
+    "date": "2026-12-06",
+    "rate": "91%",
+    "found": 10,
+    "total": 11,
+    "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)"
+  },
+  "values": [
+    {
+      "id": "ETIT-revenue-2025",
+      "concept": "revenue",
+      "value": 1424261,
+      "unit": "M XOF",
+      "priorYear": 1266559,
+      "valueUsd": 2448994,
+      "unitUsd": "k USD",
+      "priorYearUsd": 2086073,
+      "sourceRef": {
+        "page": 3
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "cross-currency-rate:pass",
+          "pnb-identity:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "cross-currency-rate",
+          "pass": true,
+          "detail": "taux implicite ≈ 582 FCFA/$EU"
+        },
+        {
+          "id": "pnb-identity",
+          "pass": true,
+          "detail": "820691 + 603570 = 1424261 vs 1424261"
+        }
+      ]
+    },
+    {
+      "id": "ETIT-operating-result-2025",
+      "concept": "operating_result",
+      "value": 465618,
+      "unit": "M XOF",
+      "priorYear": 401805,
+      "valueUsd": 800623,
+      "unitUsd": "k USD",
+      "priorYearUsd": 661789,
+      "sourceRef": {
+        "page": 3
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "cross-currency-rate:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "cross-currency-rate",
+          "pass": true,
+          "detail": "taux implicite ≈ 582 FCFA/$EU"
+        }
+      ]
+    },
+    {
+      "id": "ETIT-profit-before-tax-2025",
+      "concept": "profit_before_tax",
+      "value": 465782,
+      "unit": "M XOF",
+      "priorYear": 401850,
+      "valueUsd": 800905,
+      "unitUsd": "k USD",
+      "priorYearUsd": 661863,
+      "sourceRef": {
+        "page": 3
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "cross-currency-rate:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "cross-currency-rate",
+          "pass": true,
+          "detail": "taux implicite ≈ 582 FCFA/$EU"
+        }
+      ]
+    },
+    {
+      "id": "ETIT-tax-2025",
+      "concept": "income_tax",
+      "value": -116677,
+      "unit": "M XOF",
+      "priorYear": -99644,
+      "valueUsd": -200624,
+      "unitUsd": "k USD",
+      "priorYearUsd": -164118,
+      "sourceRef": {
+        "page": 3
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "cross-currency-rate:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "cross-currency-rate",
+          "pass": true,
+          "detail": "taux implicite ≈ 582 FCFA/$EU"
+        }
+      ]
+    },
+    {
+      "id": "ETIT-net-income-consolidated-2025",
+      "concept": "net_income_consolidated",
+      "value": 345523,
+      "unit": "M XOF",
+      "priorYear": 299708,
+      "valueUsd": 594122,
+      "unitUsd": "k USD",
+      "priorYearUsd": 493630,
+      "sourceRef": {
+        "page": 3
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "cross-currency-rate:pass",
+          "pbt-to-net-identity:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "cross-currency-rate",
+          "pass": true,
+          "detail": "taux implicite ≈ 582 FCFA/$EU"
+        },
+        {
+          "id": "pbt-to-net-identity",
+          "pass": true,
+          "detail": "465782 + (-116677) + (-3582) = 345523 vs 345523"
+        }
+      ]
+    },
+    {
+      "id": "ETIT-net-income-parent-2025",
+      "concept": "net_income_parent",
+      "value": 236781,
+      "unit": "M XOF",
+      "priorYear": 202287,
+      "valueUsd": 407141,
+      "unitUsd": "k USD",
+      "priorYearUsd": 333175,
+      "sourceRef": {
+        "page": 3
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "cross-currency-rate:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "cross-currency-rate",
+          "pass": true,
+          "detail": "taux implicite ≈ 582 FCFA/$EU"
+        }
+      ]
+    },
+    {
+      "id": "ETIT-eps-basic-2025",
+      "concept": "earnings_per_share_basic",
+      "value": 10,
+      "unit": "XOF/share",
+      "priorYear": 8,
+      "valueUsd": 1.68,
+      "unitUsd": "cents USD/share",
+      "priorYearUsd": 1.37,
+      "sourceRef": {
+        "page": 3
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "ETIT-equity-parent-2025",
+      "concept": "equity_parent",
+      "value": 1077652,
+      "unit": "M XOF",
+      "priorYear": 681298,
+      "valueUsd": 1931276,
+      "unitUsd": "k USD",
+      "priorYearUsd": 1079040,
+      "sourceRef": {
+        "page": 4
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "cross-currency-rate:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "cross-currency-rate",
+          "pass": true,
+          "detail": "taux implicite ≈ 558 FCFA/$EU"
+        }
+      ]
+    },
+    {
+      "id": "ETIT-equity-total-2025",
+      "concept": "equity_total",
+      "value": 1597846,
+      "unit": "M XOF",
+      "priorYear": 1133230,
+      "valueUsd": 2863523,
+      "unitUsd": "k USD",
+      "priorYearUsd": 1794802,
+      "sourceRef": {
+        "page": 4
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "cross-currency-rate:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "cross-currency-rate",
+          "pass": true,
+          "detail": "taux implicite ≈ 558 FCFA/$EU"
+        }
+      ]
+    },
+    {
+      "id": "ETIT-total-assets-2025",
+      "concept": "total_assets",
+      "value": 19243865,
+      "unit": "M XOF",
+      "priorYear": 17650776,
+      "valueUsd": 34487211,
+      "unitUsd": "k USD",
+      "priorYearUsd": 27955172,
+      "sourceRef": {
+        "page": 4
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "cross-currency-rate:pass",
+          "balance-identity:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "cross-currency-rate",
+          "pass": true,
+          "detail": "taux implicite ≈ 558 FCFA/$EU"
+        },
+        {
+          "id": "balance-identity",
+          "pass": true,
+          "detail": "actif 19243865 vs passif 19243865"
+        }
+      ]
+    }
+  ],
+  "notEvaluated": [
+    {
+      "id": "ETIT-dps-gross-proposed-2025",
+      "concept": "dividend_per_share_gross_proposed",
+      "status": "non évalué",
+      "reason": "libellé 'dividend_per_share_gross_proposed' absent des états du document"
+    }
+  ],
+  "notes": [
+    "Convention de page : sourceRef.page = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document peut différer.",
+    "Valeur principale en millions FCFA (= M XOF) ; valueUsd en milliers $EU quand le document fournit les deux monnaies."
+  ]
+}

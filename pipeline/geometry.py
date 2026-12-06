@@ -1,0 +1,445 @@
+"""Moteur d'extraction géométrique (pdfplumber) : lignes, colonnes, cohérence, confiance.
+
+Principe (ADR-004) :
+- les valeurs sont repérées par la géométrie (alignement des colonnes), pas par des
+  expressions régulières fragiles sur le texte brut ;
+- chaque valeur porte un score de confiance et les checks de cohérence internes (niveau R1)
+  qui l'ont validée ou invalidée ;
+- toute absence est déclarée « non évalué » avec sa raison — jamais devinée.
+"""
+
+import argparse
+import json
+import re
+import statistics
+from dataclasses import dataclass, field
+from datetime import datetime, timezone
+from pathlib import Path
+
+import pdfplumber
+
+ROOT = Path(__file__).resolve().parent.parent
+
+NUM_TOKEN = re.compile(r"^\(?\d[\d.,\s]*\)?$")
+PURE_DIGITS = re.compile(r"^\d+$")
+INT_THOUSANDS = re.compile(r"^\(?(\d{1,3}(,\d{3})+|\d{4,})\)?$")
+DECIMAL = re.compile(r"^\(?(\d+)\.(\d{1,2})\)?$")
+UNIT_WORDS = {"milliers", "millions"}
+CURRENCY_WORDS = {"$EU", "FCFA", "FCFA)"}
+YEAR_TOKEN = re.compile(r"^(19|20)\d{2}$")
+
+
+class ParseError(ValueError):
+    pass
+
+
+def parse_number(token: str) -> float:
+    s = token.strip()
+    negative = s.startswith("(") or s.endswith(")")
+    body = s.strip("()")
+    digits = re.sub(r"[^\d.]", "", body)
+    if INT_THOUSANDS.match(body) or (digits.isdigit() and "." not in digits):
+        value = float(int(digits.replace(".", "")))
+    elif DECIMAL.match(body):
+        value = float(body.replace(",", ""))
+    else:
+        raise ParseError(f"nombre illisible : {token!r}")
+    return -value if negative else value
+
+
+def usable_number(token: str) -> bool:
+    if not NUM_TOKEN.match(token):
+        return False
+    if YEAR_TOKEN.match(token):
+        return False
+    digits = re.sub(r"\D", "", token)
+    return len(digits) >= 3
+
+
+@dataclass
+class Line:
+    top: float
+    label: str
+    numbers: list[dict]  # [{token, x0, x1, cx}]
+
+
+@dataclass
+class ConceptSpec:
+    id: str
+    concept: str
+    label_pattern: str
+    unit: str
+    unit_usd: str | None = None
+    kind: str = "statement"  # statement | eps
+    check_only: bool = False
+
+
+@dataclass
+class PageGeometry:
+    page_number: int  # 1-based, position visionneuse
+    lines: list[Line]
+    header_words: list[dict] = field(default_factory=list)
+    columns: list[dict] = field(default_factory=list)  # [{cx, unit, currency}]
+
+
+NUM_FRAGMENT = re.compile(r"^[.,][\d,]+[.)]?$")
+NUM_CONTINUATION = re.compile(r"^\d[\d.,]*[.)]?$")
+
+
+def merge_number_tokens(words: list[dict]) -> list[dict]:
+    """Répare les nombres coupés par l'extraction : premier chiffre isolé (« 2 » + « ,097,113 »),
+    ou milliers séparés par une espace (« 3 420 »)."""
+    merged = []
+    for w in sorted(words, key=lambda w: w["x0"]):
+        if merged:
+            prev = merged[-1]
+            gap = w["x0"] - prev["x1"]
+            if (
+                gap < 6
+                and PURE_DIGITS.match(prev["text"])
+                and 1 <= len(prev["text"]) <= 3
+            ):
+                if NUM_FRAGMENT.match(w["text"]) or (len(prev["text"]) == 1 and gap < 3 and NUM_CONTINUATION.match(w["text"])):
+                    prev["text"] = prev["text"] + w["text"]
+                    prev["x1"] = w["x1"]
+                    continue
+                if PURE_DIGITS.match(w["text"]) and len(w["text"]) == 3:
+                    prev["text"] = prev["text"] + " " + w["text"]
+                    prev["x1"] = w["x1"]
+                    continue
+        merged.append(dict(w))
+    return merged
+
+
+def build_lines(words: list[dict], tol: float = 2.5) -> list[Line]:
+    rows: dict[float, list[dict]] = {}
+    for w in words:
+        key = min(rows, key=lambda k: abs(k - w["top"])) if rows else None
+        if key is not None and abs(key - w["top"]) <= tol:
+            rows[key].append(w)
+        else:
+            rows[w["top"]] = [w]
+    lines = []
+    for top in sorted(rows):
+        ws = merge_number_tokens(sorted(rows[top], key=lambda w: w["x0"]))
+        nums, label_words = [], []
+        for w in ws:
+            if NUM_TOKEN.match(w["text"]) and usable_number(w["text"]):
+                nums.append({"token": w["text"], "x0": w["x0"], "x1": w["x1"], "cx": (w["x0"] + w["x1"]) / 2})
+            else:
+                label_words.append(w["text"])
+        lines.append(Line(top=top, label=" ".join(label_words).strip(), numbers=nums))
+    return lines
+
+
+def detect_columns(page: PageGeometry) -> None:
+    stmt_tokens = [n for line in page.lines if len(line.numbers) >= 2 for n in line.numbers]
+    xs = sorted(n["cx"] for n in stmt_tokens)
+    if not xs:
+        return
+    currency_words = [w for w in page.header_words if w["text"] in CURRENCY_WORDS]
+    unit_words = [w for w in page.header_words if w["text"] in UNIT_WORDS]
+    expected = len(currency_words)
+    if expected >= 2 and len(xs) >= expected:
+        gaps = [(xs[i + 1] - xs[i], i) for i in range(len(xs) - 1)]
+        splits = sorted(i for g, i in sorted(gaps, reverse=True)[: expected - 1])
+        bounds = [float("-inf")] + [(xs[i] + xs[i + 1]) / 2 for i in splits] + [float("inf")]
+    else:
+        median_gap = statistics.median((b - a for a, b in zip(xs, xs[1:]))) or 1.0
+        bounds = [float("-inf")]
+        for a, b in zip(xs, xs[1:]):
+            if b - a > max(median_gap * 6, 40):
+                bounds.append((a + b) / 2)
+        bounds.append(float("inf"))
+    for lo, hi in zip(bounds, bounds[1:]):
+        members = [x for x in xs if lo <= x < hi]
+        if not members:
+            continue
+        cx = statistics.median(members)
+        currency, unit = "XOF", "millions"
+        if currency_words:
+            nearest = min(currency_words, key=lambda w: abs((w["x0"] + w["x1"]) / 2 - cx))
+            if abs((nearest["x0"] + nearest["x1"]) / 2 - cx) < 250:
+                currency = "USD" if "$EU" in nearest["text"] else "XOF"
+        if unit_words:
+            nearest_u = min(unit_words, key=lambda w: abs((w["x0"] + w["x1"]) / 2 - cx))
+            if abs((nearest_u["x0"] + nearest_u["x1"]) / 2 - cx) < 250:
+                unit = nearest_u["text"]
+        page.columns.append({"cx": cx, "unit": unit, "currency": currency})
+
+
+def column_index(page: PageGeometry, number: dict) -> int:
+    return min(range(len(page.columns)), key=lambda i: abs(page.columns[i]["cx"] - number["cx"]))
+
+
+def find_concept(page: PageGeometry, spec: ConceptSpec) -> dict | None:
+    rx = re.compile(spec.label_pattern, re.IGNORECASE)
+    per_share = "/share" in spec.unit
+    best = None
+    for line in page.lines:
+        if not rx.search(line.label) or len(line.numbers) < 2:
+            continue
+        if per_share and not re.search(r"par action|per share", line.label, re.IGNORECASE):
+            continue
+        cols: dict[int, list[dict]] = {}
+        for n in line.numbers:
+            cols.setdefault(column_index(page, n), []).append(n)
+        if len(cols) < 2:
+            continue
+        margin = max(
+            (abs(page.columns[i]["cx"] - n["cx"]) for i, ns in cols.items() for n in ns),
+            default=999.0,
+        )
+        candidate = {"line": line, "cols": cols, "margin": margin}
+        if best is None or margin < best["margin"]:
+            best = candidate
+    return best
+
+
+def value_from(candidate: dict, page: PageGeometry, spec: ConceptSpec) -> dict:
+    ncols = len(page.columns)
+    half = ncols // 2 if ncols >= 4 else 1
+    cols = candidate["cols"]
+    xof_cols = [i for i, c in enumerate(page.columns) if c["currency"] == "XOF"]
+    usd_cols = [i for i, c in enumerate(page.columns) if c["currency"] == "USD"]
+
+    def pick(col_ids, side):
+        for i in sorted(col_ids):
+            if (i < half) == (side == "current"):
+                return i
+        return None
+
+    def take(idx):
+        if idx is None or idx not in cols:
+            return None
+        tokens = sorted(cols[idx], key=lambda n: n["cx"])
+        return tokens[0]["token"] if tokens else None
+
+    xof_cur = pick(xof_cols, "current")
+    xof_prior = pick(xof_cols, "prior")
+    usd_cur = pick(usd_cols, "current")
+    usd_prior = pick(usd_cols, "prior")
+
+    tok = take(xof_cur)
+    if tok is None:
+        first_col = min(cols)
+        tok = sorted(cols[first_col], key=lambda n: n["cx"])[0]["token"]
+        xof_cur = first_col
+    value = parse_number(tok)
+    out = {"value": int(value) if float(value).is_integer() else value, "unit": spec.unit}
+    prior_tok = take(xof_prior) if xof_prior is not None and xof_prior != xof_cur else None
+    if prior_tok:
+        prior = parse_number(prior_tok)
+        out["priorYear"] = int(prior) if float(prior).is_integer() else prior
+    if usd_cur is not None and usd_cur in cols:
+        usd = parse_number(sorted(cols[usd_cur], key=lambda n: n["cx"])[0]["token"])
+        out["valueUsd"] = int(usd) if float(usd).is_integer() else usd
+        out["unitUsd"] = spec.unit_usd or "k USD"
+        if usd_prior is not None and usd_prior in cols:
+            usd_p = parse_number(sorted(cols[usd_prior], key=lambda n: n["cx"])[0]["token"])
+            out["priorYearUsd"] = int(usd_p) if float(usd_p).is_integer() else usd_p
+    return out
+
+
+def rate_check(spec: ConceptSpec, vals: dict) -> dict | None:
+    if spec.kind == "eps" or "valueUsd" not in vals or not vals.get("valueUsd"):
+        return None
+    rate = vals["value"] / vals["valueUsd"] * 1000
+    ok = 500 <= rate <= 700
+    return {"id": "cross-currency-rate", "pass": ok, "detail": f"taux implicite ≈ {rate:.0f} FCFA/$EU"}
+
+
+def label_unique_check(page: PageGeometry, spec: ConceptSpec) -> dict:
+    hits = sum(1 for l in page.lines if re.search(spec.label_pattern, l.label, re.IGNORECASE))
+    return {"id": "label-unique", "pass": hits == 1, "detail": f"{hits} ligne(s) candidate(s) sur la page"}
+
+
+def score_confidence(checks: list[dict], margin: float) -> dict:
+    passed = sum(1 for c in checks if c["pass"])
+    base = passed / len(checks) if checks else 0.0
+    score = max(0.0, min(1.0, base - min(margin, 40) / 400))
+    level = "high" if score >= 0.9 else ("medium" if score >= 0.7 else "low")
+    reasons = [f"{c['id']}:{'pass' if c['pass'] else 'fail'}" for c in checks]
+    return {"score": round(score, 2), "level": level, "reasons": reasons}
+
+
+def identity_checks(results_by_concept: dict[str, dict]) -> dict[str, list[dict]]:
+    extra: dict[str, list[dict]] = {}
+
+    def get(concept, field_name="value"):
+        r = results_by_concept.get(concept)
+        return r.get(field_name) if r else None
+
+    ta, tl = get("total_assets"), get("total_liabilities")
+    if ta is not None and tl is not None:
+        extra.setdefault("total_assets", []).append(
+            {"id": "balance-identity", "pass": ta == tl, "detail": f"actif {ta} vs passif {tl}"}
+        )
+    pbt, tax, disc, net = (
+        get("profit_before_tax"), get("income_tax"),
+        get("discontinued_operations"), get("net_income_consolidated"),
+    )
+    if None not in (pbt, tax, disc, net):
+        recomputed = pbt + tax + disc
+        extra.setdefault("net_income_consolidated", []).append(
+            {"id": "pbt-to-net-identity", "pass": recomputed == net,
+             "detail": f"{pbt} + ({tax}) + ({disc}) = {recomputed} vs {net}"}
+        )
+    nii, non_interest, revenue = get("net_interest_income"), get("non_interest_income"), get("revenue")
+    if None not in (nii, non_interest, revenue):
+        recomputed = nii + non_interest
+        extra.setdefault("revenue", []).append(
+            {"id": "pnb-identity", "pass": recomputed == revenue,
+             "detail": f"{nii} + {non_interest} = {recomputed} vs {revenue}"}
+        )
+    return extra
+
+
+ETIT_SPECS = [
+    ConceptSpec("ETIT-revenue", "revenue", r"Produit net bancaire", "M XOF", "k USD"),
+    ConceptSpec("ETIT-nii", "net_interest_income", r"Marge nette d['’]int[ée]r[êe]ts", "M XOF", "k USD", check_only=True),
+    ConceptSpec("ETIT-non-interest", "non_interest_income", r"Revenus hors int[ée]r[êe]ts", "M XOF", "k USD", check_only=True),
+    ConceptSpec("ETIT-operating-result", "operating_result", r"R[ée]sultat d['’]exploitation", "M XOF", "k USD"),
+    ConceptSpec("ETIT-profit-before-tax", "profit_before_tax", r"R[ée]sultat avant imp[ôo]ts", "M XOF", "k USD"),
+    ConceptSpec("ETIT-tax", "income_tax", r"Imp[ôo]ts sur le r[ée]sultat", "M XOF", "k USD"),
+    ConceptSpec("ETIT-discontinued", "discontinued_operations", r"Activit[ée]s arr[êe]t[ée]es", "M XOF", "k USD", check_only=True),
+    ConceptSpec("ETIT-net-income-consolidated", "net_income_consolidated", r"R[ée]sultat net consolid[ée]", "M XOF", "k USD"),
+    ConceptSpec("ETIT-net-income-parent", "net_income_parent", r"R[ée]sultat net, part du Groupe", "M XOF", "k USD"),
+    ConceptSpec("ETIT-eps-basic", "earnings_per_share_basic", r"R[ée]sultat de base par action", "XOF/share", "cents USD/share", kind="eps"),
+    ConceptSpec("ETIT-equity-parent", "equity_parent", r"Capitaux propres part du Groupe", "M XOF", "k USD"),
+    ConceptSpec("ETIT-equity-total", "equity_total", r"Total capitaux propres", "M XOF", "k USD"),
+    ConceptSpec("ETIT-total-assets", "total_assets", r"Total Actif", "M XOF", "k USD"),
+    ConceptSpec("ETIT-total-liabilities", "total_liabilities", r"Total Passif", "M XOF", "k USD", check_only=True),
+    ConceptSpec("ETIT-dps-gross-proposed", "dividend_per_share_gross_proposed", r"dividende", "XOF/share"),
+]
+
+
+def extract(pdf_path: Path, specs: list[ConceptSpec]) -> tuple[list[dict], list[dict]]:
+    with pdfplumber.open(pdf_path) as pdf:
+        pages = []
+        for idx, page in enumerate(pdf.pages):
+            words = page.extract_words()
+            geo = PageGeometry(
+                page_number=idx + 1,
+                lines=build_lines(words),
+                header_words=[w for w in words if w["text"] in UNIT_WORDS | CURRENCY_WORDS],
+            )
+            detect_columns(geo)
+            if geo.columns:
+                pages.append(geo)
+
+    results_by_concept: dict[str, dict] = {}
+    ordered: list[tuple[ConceptSpec, dict | None]] = []
+    for spec in specs:
+        found = None
+        for page in pages:
+            candidate = find_concept(page, spec)
+            if candidate:
+                vals = value_from(candidate, page, spec)
+                checks = [label_unique_check(page, spec)]
+                rc = rate_check(spec, vals)
+                if rc:
+                    checks.append(rc)
+                found = {"id": spec.id, "concept": spec.concept, **vals,
+                         "sourceRef": {"page": page.page_number},
+                         "checks": checks, "margin": candidate["margin"]}
+        ordered.append((spec, found))
+        if found:
+            results_by_concept[spec.concept] = found
+
+    extras = identity_checks(results_by_concept)
+    values, missing = [], []
+    for spec, found in ordered:
+        if found is None:
+            if not spec.check_only:
+                missing.append({"id": spec.id, "concept": spec.concept, "status": "non évalué",
+                                "reason": f"libellé {spec.concept!r} absent des états du document"})
+            continue
+        if spec.check_only:
+            continue
+        checks = found.pop("checks") + extras.get(spec.concept, [])
+        found["confidence"] = score_confidence(checks, found.pop("margin"))
+        found["checks"] = checks
+        values.append(found)
+    return values, missing
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description="Extraction géométrique avec confiance et checks R1 (ADR-004).")
+    ap.add_argument("--pdf", required=True)
+    ap.add_argument("--doc-id", required=True)
+    ap.add_argument("--company", required=True)
+    ap.add_argument("--year", type=int, required=True)
+    args = ap.parse_args()
+
+    values, missing = extract(Path(args.pdf), ETIT_SPECS)
+    for r in values + missing:
+        r["id"] = f"{r['id']}-{args.year}"
+
+    found = len(values)
+    total = found + len(missing)
+    rate = found / total * 100 if total else 0.0
+    now = datetime.now(timezone.utc).date().isoformat()
+
+    record = {
+        "company": args.company,
+        "year": args.year,
+        "period": {"start": f"{args.year}-01-01", "end": f"{args.year}-12-31", "type": "FY"},
+        "document": args.doc_id,
+        "extraction": {
+            "tool": "pipeline/geometry.py",
+            "engine": "geometry (pdfplumber) + checks R1 + confiance",
+            "date": now,
+            "rate": f"{rate:.0f}%",
+            "found": found,
+            "total": total,
+            "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)",
+        },
+        "values": values,
+        "notEvaluated": missing,
+        "notes": [
+            "Convention de page : sourceRef.page = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document peut différer.",
+            "Valeur principale en millions FCFA (= M XOF) ; valueUsd en milliers $EU quand le document fournit les deux monnaies.",
+        ],
+    }
+    out_dir = ROOT / "data" / "statements" / args.company
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / f"{args.year}.json").write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n")
+
+    lines = [
+        f"# Rapport d'extraction géométrique — {args.doc_id}",
+        "",
+        f"Date : {now} — outil : `pipeline/geometry.py` — **taux : {rate:.0f}% ({found}/{total})**",
+        "",
+        "| Concept | Valeur | Unité | USD | Page | Confiance | Checks |",
+        "|---|---|---|---|---|---|---|",
+    ]
+    for r in values:
+        usd = f"`{r['valueUsd']}`" if "valueUsd" in r else "—"
+        checks = ", ".join(f"{c['id']}:{'✓' if c['pass'] else '✗'}" for c in r["checks"])
+        lines.append(
+            f"| {r['concept']} | `{r['value']}` | {r['unit']} | {usd} | p.{r['sourceRef']['page']} "
+            f"| {r['confidence']['level']} ({r['confidence']['score']}) | {checks} |"
+        )
+    lines += ["", "## Non évalués (jamais devinés)", ""]
+    if missing:
+        for m in missing:
+            lines.append(f"- {m['concept']} — {m['reason']}")
+    else:
+        lines.append("- aucun")
+    lines += [
+        "",
+        "## Vérification humaine",
+        "",
+        f"Ouvrir le PDF original ({args.doc_id}, empreinte dans `data/documents/{args.doc_id}.json`) et vérifier les valeurs ci-dessus. Toute valeur vérifiée peut être requalifiée en enlevant la réserve.",
+        "",
+        "Convention : « Page » = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document peut différer (couverture non numérotée).",
+    ]
+    report = ROOT / "data" / "extraction-reports" / f"{args.doc_id}.md"
+    report.parent.mkdir(parents=True, exist_ok=True)
+    report.write_text("\n".join(lines) + "\n")
+    print(f"extraction géométrique : {found}/{total} ({rate:.0f}%) ; non évalués : {len(missing)}")
+
+
+if __name__ == "__main__":
+    main()
