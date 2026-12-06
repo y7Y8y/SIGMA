@@ -83,6 +83,33 @@
   source: "CDC §9"
   acceptance: "Workflows GitHub Actions en required checks."
 
+- id: REQ-DATA-004
+  title: "Mesure de liquidité avec provenance"
+  description: "La liquidité (valeur échangée moyenne/médiane, sessions, zéro-volume, fraîcheur) est mesurée depuis un flux horodaté avec source, autorité et empreinte — jamais déclarée à la main."
+  domain: data
+  priority: P1
+  status: developed
+  source: "ADR-003, Phase 4"
+  acceptance: "data/market/liquidity.json : 49/49 titres mesurés, 0 échec, bloc provenance + réserves explicites."
+
+- id: REQ-UNIV-001
+  title: "Règles de promotion/rétrogradation de l'univers"
+  description: "Trois tiers (core / watch / inactive) attribués par règles mesurées : liquidité, profondeur d'historique, zéro-volume, fraîcheur. Promotion sur signaux, rétrogradation à la mesure suivante. Dérivation du CDC, paramètre ajustable (coreSize = 15)."
+  domain: universe
+  priority: P1
+  status: developed
+  source: "Dérivation CDC Phase 4 — docs/univers-policy.md (statut : Proposé)"
+  acceptance: "classifyUniverse testé (TEST-UNIV-001) ; aucune donnée manquante devinée : classement inactive avec raison."
+
+- id: REQ-COV-001
+  title: "KPI de couverture contre les non évalués"
+  description: "Un taux de couverture mesuré (données analysables D2 sur l'univers priorisé) pilote le travail ; l'objectif de sortie de phase est ≥ 70 % de couverture D2."
+  domain: governance
+  priority: P1
+  status: planned
+  source: "Dérivation CDC (explicité face au risque « app pleine de non évalués »)"
+  acceptance: "Dashboard de couverture (Phase 8) lisant data/ ; en attendant, taux reporté dans les PR."
+
 - id: REQ-FIN-002
   title: "Calibration des seuils avant conclusion"
   description: "Aucun seuil/pondération non étalonné n'est utilisé pour produire une conclusion."

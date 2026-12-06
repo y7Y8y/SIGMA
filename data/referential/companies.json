@@ -1,0 +1,999 @@
+{
+  "meta": {
+    "date": "2026-12-06",
+    "count": 49,
+    "verifiedNames": [
+      "SNTS",
+      "ETIT"
+    ],
+    "rule": "Nom absent = non vérifié, jamais deviné (CDC : incertitude explicite). Compléter émetteur par émetteur depuis les pages officielles BRVM.",
+    "notes": [
+      "Moyenne et médiane sur les 63 dernières séances de valeur échangée (Close × Volume).",
+      "Volume nul = séance sans transaction : la moyenne seule masque l'illiquidité.",
+      "Réserve : source secondaire — recoupement officiel bfin.brvm.org à planifier (RISQ-006).",
+      "Split Sonatel 1→10 effectif 26/10/2026 : 100 000 000 → 1 000 000 000 titres."
+    ]
+  },
+  "companies": [
+    {
+      "ticker": "ABJC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 10912000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 3852,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 10532370,
+        "medianDailyTradedValueXOF": 9016700
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "BBGC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 50000000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 25,
+        "windowSessions": 25,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 201268724,
+        "medianDailyTradedValueXOF": 128440950
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "BICB",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 57759800,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 375,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 103572767,
+        "medianDailyTradedValueXOF": 58292095
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "BICC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 16666670,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 4063,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 23534804,
+        "medianDailyTradedValueXOF": 14812950
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "BNBC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 6624000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 3476,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 5755596,
+        "medianDailyTradedValueXOF": 4252100
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "BOAB",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 40561048,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 5466,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 48794261,
+        "medianDailyTradedValueXOF": 40524600
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "BOABF",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 44000000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 3464,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 52130452,
+        "medianDailyTradedValueXOF": 34783200
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "BOAC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 40000000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 3557,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 115405626,
+        "medianDailyTradedValueXOF": 102396525
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "BOAM",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 27450000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 2575,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 39883801,
+        "medianDailyTradedValueXOF": 31138170
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "BOAN",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 20800000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 4161,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 38475770,
+        "medianDailyTradedValueXOF": 31610565
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "BOAS",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 36000000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 2935,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 92381175,
+        "medianDailyTradedValueXOF": 77359620
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "CABC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 5920000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 3516,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 6576650,
+        "medianDailyTradedValueXOF": 4051890
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "CBIBF",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 32000000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 2330,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 45873218,
+        "medianDailyTradedValueXOF": 32944860
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "CFAC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 181371900,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 3311,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 4957993,
+        "medianDailyTradedValueXOF": 4501920
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "CIEC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 56000000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 5468,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 40698885,
+        "medianDailyTradedValueXOF": 32215680
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "ECOC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 55050600,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 2205,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 54357325,
+        "medianDailyTradedValueXOF": 36816000
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "ETIT",
+      "name": "Ecobank Transnational Incorporated (Togo) — vérifié via la page officielle BRVM 'Rapports sociétés cotées'",
+      "sector": "Services financiers",
+      "sharesOutstanding": 18084106722,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 4880,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 104279503,
+        "medianDailyTradedValueXOF": 66750950
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "FTSC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 14103740,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 5029,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 6483808,
+        "medianDailyTradedValueXOF": 5441650
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "LNBB",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 20000000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 466,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 25122984,
+        "medianDailyTradedValueXOF": 16710900
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "NEIC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 12765825,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 2318,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 7138472,
+        "medianDailyTradedValueXOF": 4723400
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "NSBC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 24734572,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 2178,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 82040081,
+        "medianDailyTradedValueXOF": 58926000
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "NTLC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 22070400,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 3867,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 20328256,
+        "medianDailyTradedValueXOF": 14365000
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "ONTBF",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 68000000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 3931,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 17200427,
+        "medianDailyTradedValueXOF": 13977825
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "ORAC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 150655350,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 951,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 74009719,
+        "medianDailyTradedValueXOF": 57371700
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "ORGT",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 69415031,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 1712,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 10885257,
+        "medianDailyTradedValueXOF": 9891000
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "PALC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 15459316,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 4803,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 30837608,
+        "medianDailyTradedValueXOF": 23195595
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "PRSC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 10240000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 2473,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 5130655,
+        "medianDailyTradedValueXOF": 2393765
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "SAFC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 11869750,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 1825,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 39354607,
+        "medianDailyTradedValueXOF": 23842530
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "SCRC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 19600000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 2407,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 26822199,
+        "medianDailyTradedValueXOF": 19882005
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "SDCC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 9000000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 4316,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 22346833,
+        "medianDailyTradedValueXOF": 19140030
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "SDSC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 54435300,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 3791,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 43868877,
+        "medianDailyTradedValueXOF": 39826990
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "SEMC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 25189600,
+      "liquidity": {
+        "lastSession": "2026-09-15",
+        "sessions": 2212,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 9142714,
+        "medianDailyTradedValueXOF": 6668460
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "SGBC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 31111110,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 4844,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 218272393,
+        "medianDailyTradedValueXOF": 179910500
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "SHEC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 63000000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 4968,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 12790092,
+        "medianDailyTradedValueXOF": 10437080
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "SIBC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 100000000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 2488,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 102045465,
+        "medianDailyTradedValueXOF": 82124280
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "SICC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 600000,
+      "liquidity": {
+        "lastSession": "2026-09-15",
+        "sessions": 1795,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 1092138,
+        "medianDailyTradedValueXOF": 526690
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "SIVC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 8734000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 4481,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 7893631,
+        "medianDailyTradedValueXOF": 6050300
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "SLBC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 16460840,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 2783,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 38602650,
+        "medianDailyTradedValueXOF": 17565275
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "SMBC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 7795200,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 3741,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 25951153,
+        "medianDailyTradedValueXOF": 14652000
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "SNTS",
+      "name": "Sonatel (Sénégal) — vérifié via sonatel.sn et les états financiers SNTS-FY2025-FR",
+      "sector": "Telecommunications",
+      "sharesOutstanding": 1000000000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 6538,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 1092817442,
+        "medianDailyTradedValueXOF": 809174000
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "SOGC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 21601840,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 4902,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 41104570,
+        "medianDailyTradedValueXOF": 15096900
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "SPHC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 25558005,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 5257,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 49658803,
+        "medianDailyTradedValueXOF": 27144400
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "STAC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 13440000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 2250,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 10442528,
+        "medianDailyTradedValueXOF": 9164390
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "STBC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 17955000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 4176,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 88058287,
+        "medianDailyTradedValueXOF": 55909035
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "SVOC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 835625,
+      "liquidity": {
+        "lastSession": "2019-05-10",
+        "sessions": 797,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 66589,
+        "medianDailyTradedValueXOF": 29000
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "TTLC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 62961600,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 4276,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 19750364,
+        "medianDailyTradedValueXOF": 14160360
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "TTLS",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 32577700,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 2867,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 13153499,
+        "medianDailyTradedValueXOF": 8332950
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "UNLC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 9183400,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 2815,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 1075827,
+        "medianDailyTradedValueXOF": 754000
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    },
+    {
+      "ticker": "UNXC",
+      "name": null,
+      "sector": null,
+      "sharesOutstanding": 20750000,
+      "liquidity": {
+        "lastSession": "2026-10-28",
+        "sessions": 3604,
+        "windowSessions": 63,
+        "zeroVolumeSessions": 0,
+        "avgDailyTradedValueXOF": 25179401,
+        "medianDailyTradedValueXOF": 20245680
+      },
+      "provenance": {
+        "source": "github.com/balletyanick/brvm-data (richbourse.com)",
+        "authority": "aggregator",
+        "measuredAt": "2026-12-06",
+        "windowSessions": 63
+      }
+    }
+  ]
+}
