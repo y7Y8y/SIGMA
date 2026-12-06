@@ -10,7 +10,7 @@
   severity: S3
   title: "Qualité d'extraction PDF non mesurée"
   description: "Sources officielles et agrégateurs vérifiées (docs/sources-inventaire.md) ; reste à mesurer le taux d'extraction réelle sur un pilote avant généralisation."
-  treatment: "Pilote Sonatel (SNTS) réalisé : 100 % (11/11 concepts). Reste : généralisation (Ecobank, industriel ivoirien) pour confirmer."
+  treatment: "Pilote Sonatel (SNTS) réalisé : 100 % (11/11 concepts). Moteur géométrique (ADR-005) validé sur le pire cas bancaire : Ecobank ETIT 10/11 (10 valeurs confiance high, identités comptables vérifiées). Reste : un industriel ivoirien pour confirmer."
   status: mitigated-partially
 
 - id: RISQ-003

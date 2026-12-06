@@ -47,6 +47,12 @@
   how: "Vitest — engines/tests/universe.test.ts (6 cas)"
   status: executed-passed
 
+- id: TEST-GEO-001
+  requirement: REQ-DATA-001
+  what: "Moteur géométrique : pilote pire cas Ecobank ETIT (4 colonnes bimonnaies, document condensé BRVM) — 10/11 concepts, 10 valeurs confiance « high », identités bilan/résultat/PNB et taux implicite vérifiés, dividende absent déclaré non évalué. Régression Sonatel : 5/5 valeurs identiques aux valeurs vérifiées."
+  how: "pipeline/geometry.py sur originals/ETIT-FY2025-FR.pdf ; rapport data/extraction-reports/ETIT-FY2025-FR.md ; régression croisée contre data/statements/SNTS/2025.json (valeurs human_verified)."
+  status: executed-passed
+
 - id: TEST-CI-001
   requirement: REQ-OPS-001
   what: "CI : typecheck + tests + build sur toute PR."
