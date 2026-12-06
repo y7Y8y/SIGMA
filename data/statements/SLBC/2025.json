@@ -1,0 +1,195 @@
+{
+  "company": "SLBC",
+  "year": 2025,
+  "period": {
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "type": "FY"
+  },
+  "document": "SLBC-FY2025-FR",
+  "extraction": {
+    "tool": "pipeline/geometry.py",
+    "engine": "geometry (pymupdf/pdfplumber) + exercices par tokens d'années + checks R1 + confiance",
+    "date": "2026-12-06",
+    "rate": "75%",
+    "found": 6,
+    "total": 8,
+    "verification": {
+      "status": "human_verified",
+      "date": "2026-12-06",
+      "verifier": "propriétaire",
+      "method": "revue des 6 valeurs contre le PDF original (brvm.org), page 1 — toutes conformes"
+    }
+  },
+  "values": [
+    {
+      "id": "SLBC-revenue-2025",
+      "concept": "revenue",
+      "value": 378123,
+      "unit": "M XOF",
+      "priorYear": 309722,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SLBC-operating-result-2025",
+      "concept": "operating_result",
+      "value": 65165,
+      "unit": "M XOF",
+      "priorYear": 34735,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SLBC-tax-2025",
+      "concept": "income_tax",
+      "value": 16188,
+      "unit": "M XOF",
+      "priorYear": 8143,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SLBC-net-income-2025",
+      "concept": "net_income",
+      "value": 45781,
+      "unit": "M XOF",
+      "priorYear": 21472,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SLBC-equity-total-2025",
+      "concept": "equity_total",
+      "value": 195142,
+      "unit": "M XOF",
+      "priorYear": 169443,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SLBC-total-assets-2025",
+      "concept": "total_assets",
+      "value": 339517,
+      "unit": "M XOF",
+      "priorYear": 307546,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "balance-identity:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "balance-identity",
+          "pass": true,
+          "detail": "actif 339517 vs passif 339517"
+        }
+      ]
+    }
+  ],
+  "notEvaluated": [
+    {
+      "id": "SLBC-eps-basic-2025",
+      "concept": "earnings_per_share_basic",
+      "status": "non évalué",
+      "reason": "libellé 'earnings_per_share_basic' absent des états du document"
+    },
+    {
+      "id": "SLBC-dps-gross-proposed-2025",
+      "concept": "dividend_per_share_gross_proposed",
+      "status": "non évalué",
+      "reason": "libellé 'dividend_per_share_gross_proposed' absent des états du document"
+    }
+  ],
+  "notes": [
+    "Convention de page : sourceRef.page = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document peut différer.",
+    "Valeur principale en millions FCFA (= M XOF) ; valueUsd en milliers $EU quand le document fournit les deux monnaies.",
+    "Exercices attribués aux colonnes par les tokens d'années de la page (ordre 2024|2025 ou 2025|2024 géré) ; repli sur la position des colonnes si aucune année détectée."
+  ]
+}

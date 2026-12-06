@@ -8,7 +8,7 @@ Reprise de la feuille de route du CDC (§10.1), ajustée à l'architecture ADR-0
 | 1 — Consolidation | Exigences, décisions, registres | Registres R1–R4 initiaux, ADR-001/002 | ✅ |
 | 2 — Socle | Monorepo, moteurs purs testés, site, CI, Pages | Fondation testée, déploiement vert | ✅ |
 | 3 — Données et documents | Sources BRVM, acquisition locale, extraction traçable | Chaîne `pipeline/` → `data/` avec provenance | ✅ Pilote Sonatel : 100 % (11/11 concepts) ; généralisation à Ecobank + 1 industriel en Phase 4 |
-| 4 — Référentiel et D1 | Dictionnaire financier, normalisation, contrôles réels | Jeux de référence et D1 testés sur données réelles | 🔵 En cours — référentiel 49 tickers mesuré (liquidité 49/49), moteur de classification d'univers testé (44/44), parseur géométrique (ADR-005) : pilote Ecobank 10/11, régression Sonatel 5/5 |
+| 4 — Référentiel et D1 | Dictionnaire financier, normalisation, contrôles réels | Jeux de référence et D1 testés sur données réelles | 🔵 En cours — référentiel 49 tickers mesuré (liquidité 49/49), moteur de classification d'univers testé (44/44), parseur géométrique (ADR-005) : pilotes Ecobank 10/11 et Solibra 6/6, régression Sonatel 5/5 |
 | 5 — D2–D5 | Qualité d'entreprise, valorisation, risques, adéquation | Méthodes versionnées, validées étape par étape | À venir |
 | 6 — Décisions | Synthèse explicable (Decision Engine) | Conclusions avec raisons, limites, « non évalué » | À venir |
 | 7 — Portefeuille et marché | Positions, transactions, performance (TWR/MWR), watchlists | Suivi — données personnelles en localStorage uniquement | À venir |

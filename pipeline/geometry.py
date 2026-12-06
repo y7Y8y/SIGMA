@@ -1,4 +1,5 @@
-"""Moteur d'extraction géométrique (pdfplumber) : lignes, colonnes, cohérence, confiance.
+"""Moteur d'extraction géométrique (pymupdf, repli pdfplumber) : lignes, colonnes,
+exercices, cohérence, confiance.
 
 Principe (ADR-004) :
 - les valeurs sont repérées par la géométrie (alignement des colonnes), pas par des
@@ -82,6 +83,8 @@ class PageGeometry:
     lines: list[Line]
     header_words: list[dict] = field(default_factory=list)
     columns: list[dict] = field(default_factory=list)  # [{cx, unit, currency}]
+    year_words: list[dict] = field(default_factory=list)  # tokens d'années bruts
+    years: dict[int, int] = field(default_factory=dict)  # index de colonne -> exercice
 
 
 NUM_FRAGMENT = re.compile(r"^[.,][\d,]+[.)]?$")
@@ -108,7 +111,7 @@ def merge_number_tokens(words: list[dict]) -> list[dict]:
             prev = merged[-1]
             gap = w["x0"] - prev["x1"]
             if gap < 6 and _extend_partial(prev["text"], w["text"]):
-                sep = "" if NUM_FRAGMENT.match(w["text"]) else " "
+                sep = " " if PARTIAL_THOUSANDS.match(prev["text"]) and DIGIT_GROUP.match(w["text"]) else ""
                 prev["text"] = prev["text"] + sep + w["text"]
                 prev["x1"] = w["x1"]
                 continue
@@ -177,6 +180,36 @@ def column_index(page: PageGeometry, number: dict) -> int:
     return min(range(len(page.columns)), key=lambda i: abs(page.columns[i]["cx"] - number["cx"]))
 
 
+YEAR_RADIUS = 150.0
+
+
+def detect_years(page: PageGeometry) -> None:
+    """Associe a chaque colonne l'exercice du token d'annee le plus proche en x.
+
+    Gère l'ordre inverse des colonnes (ex. SLBC : 2024 | 2025) ; les colonnes sans
+    token a proximite restent non assignees et retombent sur l'heuristique halves.
+    """
+    for i, col in enumerate(page.columns):
+        near = [
+            w for w in page.year_words
+            if abs((w["x0"] + w["x1"]) / 2 - col["cx"]) <= YEAR_RADIUS
+        ]
+        if near:
+            nearest = min(near, key=lambda w: abs((w["x0"] + w["x1"]) / 2 - col["cx"]))
+            page.years[i] = int(nearest["text"])
+
+
+def year_pair(page: PageGeometry) -> tuple[int | None, int | None]:
+    """(exercice courant, exercice precedent) ; courant = annee max detectee."""
+    if not page.years:
+        return None, None
+    found = set(page.years.values())
+    current = max(found)
+    smaller = [y for y in found if y < current]
+    prior = current - 1 if current - 1 in found else (min(smaller) if smaller else None)
+    return current, prior
+
+
 def find_concept(page: PageGeometry, spec: ConceptSpec) -> dict | None:
     rx = re.compile(spec.label_pattern, re.IGNORECASE)
     per_share = "/share" in spec.unit
@@ -207,23 +240,28 @@ def value_from(candidate: dict, page: PageGeometry, spec: ConceptSpec) -> dict:
     cols = candidate["cols"]
     xof_cols = [i for i, c in enumerate(page.columns) if c["currency"] == "XOF"]
     usd_cols = [i for i, c in enumerate(page.columns) if c["currency"] == "USD"]
+    cur_year, prior_year = year_pair(page)
 
-    def pick(col_ids, side):
+    def pick(col_ids, year, side):
+        if year is not None:
+            for i in sorted(col_ids):
+                if page.years.get(i) == year:
+                    return i
         for i in sorted(col_ids):
             if (i < half) == (side == "current"):
                 return i
         return None
+
+    xof_cur = pick(xof_cols, cur_year, "current")
+    xof_prior = pick(xof_cols, prior_year, "prior")
+    usd_cur = pick(usd_cols, cur_year, "current")
+    usd_prior = pick(usd_cols, prior_year, "prior")
 
     def take(idx):
         if idx is None or idx not in cols:
             return None
         tokens = sorted(cols[idx], key=lambda n: n["cx"])
         return tokens[0]["token"] if tokens else None
-
-    xof_cur = pick(xof_cols, "current")
-    xof_prior = pick(xof_cols, "prior")
-    usd_cur = pick(usd_cols, "current")
-    usd_prior = pick(usd_cols, "prior")
 
     tok = take(xof_cur)
     if tok is None:
@@ -255,7 +293,10 @@ def rate_check(spec: ConceptSpec, vals: dict) -> dict | None:
 
 
 def label_unique_check(page: PageGeometry, spec: ConceptSpec) -> dict:
-    hits = sum(1 for l in page.lines if re.search(spec.label_pattern, l.label, re.IGNORECASE))
+    hits = sum(
+        1 for l in page.lines
+        if len(l.numbers) >= 2 and re.search(spec.label_pattern, l.label, re.IGNORECASE)
+    )
     return {"id": "label-unique", "pass": hits == 1, "detail": f"{hits} ligne(s) candidate(s) sur la page"}
 
 
@@ -319,6 +360,21 @@ ETIT_SPECS = [
 ]
 
 
+SLBC_SPECS = [
+    ConceptSpec("SLBC-revenue", "revenue", r"CHIFFRE D'AFFAIRES", "M XOF"),
+    ConceptSpec("SLBC-operating-result", "operating_result", r"R[ée]SULTAT D'EXPLOITATION", "M XOF"),
+    ConceptSpec("SLBC-tax", "income_tax", r"Imp[ôo]ts sur le r[ée]sultat", "M XOF"),
+    ConceptSpec("SLBC-net-income", "net_income", r"BENEFICE NET", "M XOF"),
+    ConceptSpec("SLBC-equity-total", "equity_total", r"^Capitaux propres", "M XOF"),
+    ConceptSpec("SLBC-total-assets", "total_assets", r"Total Actif", "M XOF"),
+    ConceptSpec("SLBC-total-liabilities", "total_liabilities", r"Total Passif", "M XOF", check_only=True),
+    ConceptSpec("SLBC-eps-basic", "earnings_per_share_basic", r"(b[ée]n[ée]fice|r[ée]sultat) par action", "XOF/share", kind="eps"),
+    ConceptSpec("SLBC-dps-gross-proposed", "dividend_per_share_gross_proposed", r"dividende", "XOF/share", kind="eps"),
+]
+
+SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS}
+
+
 def iter_pages(pdf_path: Path, backend: str = "pymupdf"):
     if backend == "pymupdf":
         try:
@@ -347,8 +403,10 @@ def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") 
             page_number=page_number,
             lines=build_lines(words),
             header_words=[w for w in words if w["text"] in UNIT_WORDS | CURRENCY_WORDS],
+            year_words=[w for w in words if YEAR_TOKEN.match(w["text"])],
         )
         detect_columns(geo)
+        detect_years(geo)
         if geo.columns:
             pages.append(geo)
 
@@ -356,10 +414,15 @@ def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") 
     ordered: list[tuple[ConceptSpec, dict | None]] = []
     for spec in specs:
         found = None
+        unreadable = False
         for page in pages:
             candidate = find_concept(page, spec)
             if candidate:
-                vals = value_from(candidate, page, spec)
+                try:
+                    vals = value_from(candidate, page, spec)
+                except ParseError:
+                    unreadable = True
+                    continue
                 checks = [label_unique_check(page, spec)]
                 rc = rate_check(spec, vals)
                 if rc:
@@ -367,17 +430,22 @@ def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") 
                 found = {"id": spec.id, "concept": spec.concept, **vals,
                          "sourceRef": {"page": page.page_number},
                          "checks": checks, "margin": candidate["margin"]}
-        ordered.append((spec, found))
+        ordered.append((spec, found, unreadable))
         if found:
             results_by_concept[spec.concept] = found
 
     extras = identity_checks(results_by_concept)
     values, missing = [], []
-    for spec, found in ordered:
+    for spec, found, unreadable in ordered:
         if found is None:
             if not spec.check_only:
+                reason = (
+                    f"ligne {spec.concept!r} trouvée mais nombre illisible après fusion des tokens"
+                    if unreadable
+                    else f"libellé {spec.concept!r} absent des états du document"
+                )
                 missing.append({"id": spec.id, "concept": spec.concept, "status": "non évalué",
-                                "reason": f"libellé {spec.concept!r} absent des états du document"})
+                                "reason": reason})
             continue
         if spec.check_only:
             continue
@@ -397,7 +465,9 @@ def main() -> None:
     ap.add_argument("--backend", default="pymupdf", choices=["pymupdf", "pdfplumber"])
     args = ap.parse_args()
 
-    values, missing = extract(Path(args.pdf), ETIT_SPECS, backend=args.backend)
+    if args.company not in SPECS:
+        ap.error(f"société inconnue : {args.company} (connues : {', '.join(sorted(SPECS))})")
+    values, missing = extract(Path(args.pdf), SPECS[args.company], backend=args.backend)
     for r in values + missing:
         r["id"] = f"{r['id']}-{args.year}"
 
@@ -413,7 +483,7 @@ def main() -> None:
         "document": args.doc_id,
         "extraction": {
             "tool": "pipeline/geometry.py",
-            "engine": "geometry (pdfplumber) + checks R1 + confiance",
+            "engine": "geometry (pymupdf/pdfplumber) + exercices par tokens d'années + checks R1 + confiance",
             "date": now,
             "rate": f"{rate:.0f}%",
             "found": found,
@@ -425,6 +495,7 @@ def main() -> None:
         "notes": [
             "Convention de page : sourceRef.page = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document peut différer.",
             "Valeur principale en millions FCFA (= M XOF) ; valueUsd en milliers $EU quand le document fournit les deux monnaies.",
+            "Exercices attribués aux colonnes par les tokens d'années de la page (ordre 2024|2025 ou 2025|2024 géré) ; repli sur la position des colonnes si aucune année détectée.",
         ],
     }
     out_dir = ROOT / "data" / "statements" / args.company
