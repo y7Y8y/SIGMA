@@ -8,9 +8,9 @@
 
 - id: RISQ-002
   severity: S3
-  title: "Disponibilité et formats des sources BRVM invérifiés"
-  description: "Rien ne prouve encore l'accès stable aux publications (PDF émetteurs, BRVM.org), leur périodicité ni leur qualité d'extraction."
-  treatment: "Phase 3 : inventaire réel + mesure du taux d'extraction sur 2-3 émetteurs pilotes avant généralisation."
+  title: "Qualité d'extraction PDF non mesurée"
+  description: "Sources officielles et agrégateurs vérifiées (docs/sources-inventaire.md) ; reste à mesurer le taux d'extraction réelle sur un pilote avant généralisation."
+  treatment: "Pilote Sonatel (SNTS) : extraction PDF → JSON avec taux mesuré, vérification humaine valeur par valeur."
   status: open
 
 - id: RISQ-003
@@ -31,4 +31,18 @@
   title: "Correspondances comptables SYSCOHADA/UMOA/CIMA non validées"
   description: "Les équivalences entre référentiels du dictionnaire financier sont conceptuelles."
   treatment: "Validation par spécialiste ou sources officielles avant d'utiliser une équivalence dans un calcul."
+  status: open
+
+- id: RISQ-006
+  severity: S2
+  title: "Dépendance à un agrégateur communautaire (brvm-data)"
+  description: "Le flux de cours de travail dépend d'un dépôt communautaire qui a déjà connu une disparition de prédécesseur (brvm-data-public supprimé en 2026)."
+  treatment: "Recoupement périodique contre bfin.brvm.org (officielle) ; conservation des CSV acquis avec empreinte ; alternative sikafinance/brvmdata.com documentée."
+  status: mitigated-by-design
+
+- id: RISQ-007
+  severity: S2
+  title: "Événements sur titres non traités (fractionnement Sonatel 26/10/2026, 1→10)"
+  description: "Un fractionnement invalide les comparaisons de cours et de BPA si l'historique n'est pas ajusté explicitement."
+  treatment: "Référentiel d'événements sur titres (splits, dividendes, suspensions) alimenté avant tout calcul multi-années en Phase 4."
   status: open

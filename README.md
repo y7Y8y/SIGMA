@@ -44,7 +44,8 @@ npm run dev -w site
 - [x] Phase 0 — Audit du dépôt ([docs/audit/phase0-audit.md](docs/audit/phase0-audit.md))
 - [x] Phase 1 — Consolidation : ADRs, registres, roadmap
 - [x] Phase 2 — Socle : monorepo, moteurs testés, site, CI, Pages
-- [ ] Phase 3 — Chaîne documentaire (sources, acquisition, extraction traçable)
+- [x] Phase 3 (1/2) — Inventaire des sources vérifié ([docs/sources-inventaire.md](docs/sources-inventaire.md), ADR-003 provenance)
+- [ ] Phase 3 (2/2) — Pipeline d'extraction pilote (Sonatel)
 - [ ] Phase 4 — Référentiel financier et D1 sur données réelles
 - Voir [docs/roadmap.md](docs/roadmap.md) pour la suite.
 
