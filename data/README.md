@@ -22,4 +22,4 @@ data/
 └── market/<ticker>/prices.json     # historique de cours (source datée)
 ```
 
-Le répertoire est vide au socle : aucune donnée BRVM réelle n'a encore été acquise et qualifiée.
+Première donnée acquise : **Sonatel FY2025** (`documents/SNTS-FY2025-FR.json`, `statements/SNTS/2025.json`, [rapport d'extraction](extraction-reports/SNTS-FY2025-FR.md)) — valeurs en réserve de vérification humaine.

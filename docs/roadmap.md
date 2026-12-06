@@ -7,7 +7,7 @@ Reprise de la feuille de route du CDC (§10.1), ajustée à l'architecture ADR-0
 | 0 — Audit | Comprendre l'existant sans le modifier | [Rapport E1–E4](audit/phase0-audit.md) | ✅ |
 | 1 — Consolidation | Exigences, décisions, registres | Registres R1–R4 initiaux, ADR-001/002 | ✅ |
 | 2 — Socle | Monorepo, moteurs purs testés, site, CI, Pages | Fondation testée, déploiement vert | ✅ |
-| 3 — Données et documents | Sources BRVM, acquisition locale, extraction traçable | Chaîne `pipeline/` → `data/` avec provenance | En cours — [inventaire vérifié](sources-inventaire.md), [ADR-003](decisions/ADR-003-provenance-acquisition.md) ; pilote Sonatel à venir |
+| 3 — Données et documents | Sources BRVM, acquisition locale, extraction traçable | Chaîne `pipeline/` → `data/` avec provenance | ✅ Pilote Sonatel : 100 % (11/11 concepts) ; généralisation à Ecobank + 1 industriel en Phase 4 |
 | 4 — Référentiel et D1 | Dictionnaire financier, normalisation, contrôles réels | Jeux de référence et D1 testés sur données réelles | À venir |
 | 5 — D2–D5 | Qualité d'entreprise, valorisation, risques, adéquation | Méthodes versionnées, validées étape par étape | À venir |
 | 6 — Décisions | Synthèse explicable (Decision Engine) | Conclusions avec raisons, limites, « non évalué » | À venir |

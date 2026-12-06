@@ -1,0 +1,22 @@
+{
+  "id": "SNTS-FY2025-FR",
+  "type": "financial_statements",
+  "company": "SNTS",
+  "period": {
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "type": "FY"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://sonatel.sn/wp-content/uploads/2026/03/BRVM-FY-2025-FR-VF.pdf",
+  "sha256": "7adcc2719664c8a1c2294e991fb568b1f23b9fffe0ca7afdb98496cf863306ca",
+  "sizeBytes": 1385999,
+  "publishedAt": "2026-02-16",
+  "acquiredAt": "2026-12-06",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "sonatel.sn",
+    "authority": "official"
+  }
+}
