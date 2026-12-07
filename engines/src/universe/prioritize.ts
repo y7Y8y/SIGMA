@@ -12,7 +12,8 @@ export interface StockLiquidity {
 export type Tier = "core" | "watch" | "inactive";
 
 export interface PrioritizeOptions {
-  coreSize?: number;
+  /** Part (0 < x <= 1) des volumes du marché devant être couverte par le cœur. */
+  coreCoverage?: number;
   today?: string;
   maxLastSessionAgeDays?: number;
   maxZeroVolumeRatio?: number;
@@ -43,7 +44,7 @@ export function classifyUniverse(
   stocks: readonly StockLiquidity[],
   options: PrioritizeOptions = {},
 ): UniverseClassification {
-  const coreSize = options.coreSize ?? 15;
+  const coreCoverage = options.coreCoverage ?? 0.8;
   const maxZeroVolumeRatio = options.maxZeroVolumeRatio ?? 0.1;
   const minWindowSessions = options.minWindowSessions ?? 40;
   const maxLastSessionAgeDays = options.maxLastSessionAgeDays ?? 30;
@@ -83,12 +84,24 @@ export function classifyUniverse(
     .filter((s) => s.tier === "watch")
     .sort((a, b) => (b.medianDailyTradedValueXOF ?? 0) - (a.medianDailyTradedValueXOF ?? 0));
 
-  const coreTickers = new Set(active.slice(0, coreSize).map((s) => s.ticker));
+  const volumes = active.map((s) => Math.max(s.medianDailyTradedValueXOF ?? 0, 0));
+  const totalVolume = volumes.reduce((sum, v) => sum + v, 0);
+  let cumulative = 0;
+  const coreCount =
+    totalVolume > 0
+      ? volumes.findIndex((v) => (cumulative += v) >= coreCoverage * totalVolume) + 1
+      : 0;
+
+  const coreTickers = new Set(active.slice(0, coreCount).map((s) => s.ticker));
+  let coreVolume = 0;
   for (const stock of active) {
     if (coreTickers.has(stock.ticker)) {
+      coreVolume += Math.max(stock.medianDailyTradedValueXOF ?? 0, 0);
+      const coveragePct =
+        totalVolume > 0 ? ((coreVolume / totalVolume) * 100).toFixed(1).replace(".", ",") : "0";
       stock.tier = "core";
       stock.reasons = [
-        `liquidité médiane ${(stock.medianDailyTradedValueXOF ?? 0).toLocaleString("fr-FR")} XOF/jour : dans le cœur`,
+        `liquidité médiane ${(stock.medianDailyTradedValueXOF ?? 0).toLocaleString("fr-FR")} XOF/jour : dans le cœur (couverture cumulée ${coveragePct} % des volumes du marché)`,
       ];
     }
   }

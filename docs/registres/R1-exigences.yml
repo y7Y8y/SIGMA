@@ -94,7 +94,7 @@
 
 - id: REQ-UNIV-001
   title: "Règles de promotion/rétrogradation de l'univers"
-  description: "Trois tiers (core / watch / inactive) attribués par règles mesurées : liquidité, profondeur d'historique, zéro-volume, fraîcheur. Promotion sur signaux, rétrogradation à la mesure suivante. Dérivation du CDC, paramètre ajustable (coreSize = 15)."
+  description: "Trois tiers (core / watch / inactive) attribués par règles mesurées : liquidité, profondeur d'historique, zéro-volume, fraîcheur. Promotion sur signaux, rétrogradation à la mesure suivante. Dérivation du CDC ; cœur défini par couverture de liquidité — plus petit ensemble couvrant ≥ 80 % des volumes du marché (DEC-008)."
   domain: universe
   priority: P1
   status: developed

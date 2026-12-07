@@ -36,8 +36,8 @@
 - id: RISQ-006
   severity: S2
   title: "Dépendance à un agrégateur communautaire (brvm-data)"
-  description: "Le flux de cours de travail dépend d'un dépôt communautaire qui a déjà connu une disparition de prédécesseur (brvm-data-public supprimé en 2026)."
-  treatment: "Recoupement périodique contre bfin.brvm.org (officielle) ; conservation des CSV acquis avec empreinte ; alternative sikafinance/brvmdata.com documentée. Baseline mesurée disponible : data/market/liquidity.json (49/49 titres, 2026-12-06) sert de référence de recoupement."
+  description: "Le flux de cours de travail dépend d'un dépôt communautaire qui a déjà connu une disparition de prédécesseur (brvm-data-public supprimé en 2026). Constat du 2026-12-07 : la source agrégateur était arrêtée au 2026-10-28 (39 jours de silence) — l'alerte de fraîcheur du moteur d'univers a détecté l'arrêt."
+  treatment: "Recoupement effectué contre bfin.brvm.org (officielle) : acquisition par séance via le portail B-FIN (pipeline/market.py, postback ASP.NET, 6909 séances disponibles depuis 1998, dernière = 2026-12-04) ; clôtures 1940/1980 identiques à l'agrégateur (40 écarts = SNTS avant fractionnement, historique ajusté par l'agrégateur). La source officielle devient la référence pour la liquidité (pipeline/liquidity.py --source bfin) ; brvm-data reste flux de travail pour l'historique profond (OHLCV 1998+) ; alternative sikafinance/brvmdata.com documentée."
   status: mitigated-by-design
 
 - id: RISQ-008

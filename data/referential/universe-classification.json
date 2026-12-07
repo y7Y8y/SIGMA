@@ -1,0 +1,367 @@
+{
+  "meta": {
+    "date": "2026-12-07",
+    "liquidityDate": "2026-12-07",
+    "rule": "core = plus petit ensemble de titres actifs dont la liquidité médiane cumulée couvre >= 80 % des volumes du marché (DEC-008) ; inactive = historique < 40 séances, > 10 % zéro-volume, dernière séance > 30 j, ou données absentes",
+    "thresholds": {
+      "coreCoverage": 0.8,
+      "maxZeroVolumeRatio": 0.1,
+      "minWindowSessions": 40,
+      "maxLastSessionAgeDays": 30,
+      "windowSessions": 63
+    },
+    "source": {
+      "name": "bfin.brvm.org (portail B-FIN, BRVM)",
+      "authority": "official",
+      "url": "https://bfin.brvm.org/Activites_marche.aspx",
+      "liquiditySha256": "a46392ea6aab4292547d7faae0a853ff91fee3fb4bd2b05fbe24660527985b0b"
+    },
+    "counts": {
+      "core": 13,
+      "watch": 32,
+      "inactive": 4
+    },
+    "notes": [
+      "Source officielle bfin.brvm.org, fenêtre de 63 séances (2026-08-31 → 2026-12-04) — recoupement vs brvm-data : 1940/1980 clôtures identiques, 40 écarts = SNTS avant fractionnement 1→10 (brvm-data ajuste l'historique).",
+      "Règle appliquée et testée (TEST-UNIV-001) ; seuils inscrits dans docs/registres/seuils.yml (DEC-008)."
+    ]
+  },
+  "tiers": {
+    "core": [
+      {
+        "ticker": "BICB",
+        "medianDailyTradedValueXOF": 32906235,
+        "tier": "core",
+        "reasons": [
+          "liquidité médiane 32 906 235 XOF/jour : dans le cœur (couverture cumulée 75,4 % des volumes du marché)"
+        ]
+      },
+      {
+        "ticker": "BOAC",
+        "medianDailyTradedValueXOF": 81778780,
+        "tier": "core",
+        "reasons": [
+          "liquidité médiane 81 778 780 XOF/jour : dans le cœur (couverture cumulée 57,2 % des volumes du marché)"
+        ]
+      },
+      {
+        "ticker": "BOAS",
+        "medianDailyTradedValueXOF": 47322930,
+        "tier": "core",
+        "reasons": [
+          "liquidité médiane 47 322 930 XOF/jour : dans le cœur (couverture cumulée 69,5 % des volumes du marché)"
+        ]
+      },
+      {
+        "ticker": "CIEC",
+        "medianDailyTradedValueXOF": 30727580,
+        "tier": "core",
+        "reasons": [
+          "liquidité médiane 30 727 580 XOF/jour : dans le cœur (couverture cumulée 80,4 % des volumes du marché)"
+        ]
+      },
+      {
+        "ticker": "ECOC",
+        "medianDailyTradedValueXOF": 32768890,
+        "tier": "core",
+        "reasons": [
+          "liquidité médiane 32 768 890 XOF/jour : dans le cœur (couverture cumulée 77,1 % des volumes du marché)"
+        ]
+      },
+      {
+        "ticker": "ETIT",
+        "medianDailyTradedValueXOF": 55684032,
+        "tier": "core",
+        "reasons": [
+          "liquidité médiane 55 684 032 XOF/jour : dans le cœur (couverture cumulée 64,1 % des volumes du marché)"
+        ]
+      },
+      {
+        "ticker": "NSBC",
+        "medianDailyTradedValueXOF": 42809160,
+        "tier": "core",
+        "reasons": [
+          "liquidité médiane 42 809 160 XOF/jour : dans le cœur (couverture cumulée 71,8 % des volumes du marché)"
+        ]
+      },
+      {
+        "ticker": "ORAC",
+        "medianDailyTradedValueXOF": 53665575,
+        "tier": "core",
+        "reasons": [
+          "liquidité médiane 53 665 575 XOF/jour : dans le cœur (couverture cumulée 67,0 % des volumes du marché)"
+        ]
+      },
+      {
+        "ticker": "SDSC",
+        "medianDailyTradedValueXOF": 34264800,
+        "tier": "core",
+        "reasons": [
+          "liquidité médiane 34 264 800 XOF/jour : dans le cœur (couverture cumulée 73,6 % des volumes du marché)"
+        ]
+      },
+      {
+        "ticker": "SGBC",
+        "medianDailyTradedValueXOF": 138818225,
+        "tier": "core",
+        "reasons": [
+          "liquidité médiane 138 818 225 XOF/jour : dans le cœur (couverture cumulée 52,9 % des volumes du marché)"
+        ]
+      },
+      {
+        "ticker": "SIBC",
+        "medianDailyTradedValueXOF": 73244800,
+        "tier": "core",
+        "reasons": [
+          "liquidité médiane 73 244 800 XOF/jour : dans le cœur (couverture cumulée 61,1 % des volumes du marché)"
+        ]
+      },
+      {
+        "ticker": "SNTS",
+        "medianDailyTradedValueXOF": 851874210,
+        "tier": "core",
+        "reasons": [
+          "liquidité médiane 851 874 210 XOF/jour : dans le cœur (couverture cumulée 45,5 % des volumes du marché)"
+        ]
+      },
+      {
+        "ticker": "STBC",
+        "medianDailyTradedValueXOF": 31288220,
+        "tier": "core",
+        "reasons": [
+          "liquidité médiane 31 288 220 XOF/jour : dans le cœur (couverture cumulée 78,8 % des volumes du marché)"
+        ]
+      }
+    ],
+    "watch": [
+      {
+        "ticker": "ABJC",
+        "medianDailyTradedValueXOF": 4718110,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "BICC",
+        "medianDailyTradedValueXOF": 10243195,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "BNBC",
+        "medianDailyTradedValueXOF": 1716915,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "BOAB",
+        "medianDailyTradedValueXOF": 25274900,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "BOABF",
+        "medianDailyTradedValueXOF": 20787480,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "BOAM",
+        "medianDailyTradedValueXOF": 24202580,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "BOAN",
+        "medianDailyTradedValueXOF": 28135190,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "CABC",
+        "medianDailyTradedValueXOF": 2762140,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "CBIBF",
+        "medianDailyTradedValueXOF": 27324420,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "CFAC",
+        "medianDailyTradedValueXOF": 2997065,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "FTSC",
+        "medianDailyTradedValueXOF": 4319205,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "LNBB",
+        "medianDailyTradedValueXOF": 10117575,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "NEIC",
+        "medianDailyTradedValueXOF": 3106815,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "NTLC",
+        "medianDailyTradedValueXOF": 11212885,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "ONTBF",
+        "medianDailyTradedValueXOF": 11766145,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "ORGT",
+        "medianDailyTradedValueXOF": 5789610,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "PALC",
+        "medianDailyTradedValueXOF": 21911920,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "PRSC",
+        "medianDailyTradedValueXOF": 1959200,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "SAFC",
+        "medianDailyTradedValueXOF": 13295430,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "SCRC",
+        "medianDailyTradedValueXOF": 17844225,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "SDCC",
+        "medianDailyTradedValueXOF": 13791870,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "SHEC",
+        "medianDailyTradedValueXOF": 7239730,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "SIVC",
+        "medianDailyTradedValueXOF": 3344960,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "SLBC",
+        "medianDailyTradedValueXOF": 13030810,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "SMBC",
+        "medianDailyTradedValueXOF": 13037970,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "SOGC",
+        "medianDailyTradedValueXOF": 8961925,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "SPHC",
+        "medianDailyTradedValueXOF": 18388195,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "STAC",
+        "medianDailyTradedValueXOF": 8379215,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "TTLC",
+        "medianDailyTradedValueXOF": 8907950,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "TTLS",
+        "medianDailyTradedValueXOF": 9269595,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "UNLC",
+        "medianDailyTradedValueXOF": 420500,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "UNXC",
+        "medianDailyTradedValueXOF": 12270805,
+        "tier": "watch",
+        "reasons": []
+      }
+    ],
+    "inactive": [
+      {
+        "ticker": "BBGC",
+        "medianDailyTradedValueXOF": 69855570,
+        "tier": "inactive",
+        "reasons": [
+          "11/63 séances sans transaction sur la fenêtre"
+        ]
+      },
+      {
+        "ticker": "SEMC",
+        "medianDailyTradedValueXOF": 0,
+        "tier": "inactive",
+        "reasons": [
+          "58/63 séances sans transaction sur la fenêtre",
+          "dernière séance il y a 83 jours : titre décoté ou suspendu ?"
+        ]
+      },
+      {
+        "ticker": "SICC",
+        "medianDailyTradedValueXOF": 0,
+        "tier": "inactive",
+        "reasons": [
+          "58/63 séances sans transaction sur la fenêtre",
+          "dernière séance il y a 83 jours : titre décoté ou suspendu ?"
+        ]
+      },
+      {
+        "ticker": "SVOC",
+        "medianDailyTradedValueXOF": 0,
+        "tier": "inactive",
+        "reasons": [
+          "63/63 séances sans transaction sur la fenêtre"
+        ]
+      }
+    ]
+  }
+}

@@ -65,3 +65,13 @@
   status: decided
   date: 2026-12-06
   reversible: true
+
+- id: DEC-008
+  title: "Taille du cœur définie par couverture de liquidité (80 %) au lieu d'un compte fixe"
+  options: ["Compte fixe (coreSize = 15)", "Couverture de liquidité : plus petit ensemble de titres actifs couvrant >= 80 % des volumes du marché"]
+  choice: "Couverture de liquidité"
+  reasons: "Le compte fixe 15 était un défaut posé sans règle (univers-policy.md le documentait comme dérive assumée). La couverture fait du nombre de titres du cœur un résultat mesuré du marché plutôt qu'une entrée : le seul paramètre (80 %) est un ratio lié à l'objectif — au-delà, on entre dans des titres où exécuter une position coûte plus cher qu'elle ne rapporte. Rien n'est exclu : les actifs hors cœur restent en surveillance (watch) avec promotion sur signaux."
+  impacts: "PrioritizeOptions.coreSize supprimé au profit de coreCoverage (0,8 par défaut) ; 8 cas de test ; seuils inscrits dans docs/registres/seuils.yml (REQ-FIN-002) ; application aux données réelles bloquée en l'état — source de liquidité arrêtée au 2026-10-28 (alerte RISQ-006, recoupement officiel requis)."
+  status: decided
+  date: 2026-12-07
+  reversible: true

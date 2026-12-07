@@ -1,12 +1,12 @@
 # Politique d'univers — surveillance, priorisation, promotion
 
-Statut : **Spécifié** (implémentation : `engines/src/universe/prioritize.ts`, testée). Dérive assumée du CDC : le CDC définit trois univers (§1.5) sans chiffre ; la « taille du cœur » (15 par défaut) est un paramètre de priorisation du travail, **pas une exclusion** — ajustable via le registre R2.
+Statut : **Spécifié** (implémentation : `engines/src/universe/prioritize.ts`, testée). Dérive assumée du CDC : le CDC définit trois univers (§1.5) sans chiffre. Le cœur est défini par **couverture de liquidité** : plus petit ensemble de titres actifs couvrant ≥ 80 % des volumes du marché (DEC-008) — le nombre de titres est un résultat mesuré, pas une entrée ; le ratio est inscrit au registre des seuils (REQ-FIN-002). Le cœur borne le travail d'analyse profonde, **c'est une priorisation, pas une exclusion**.
 
 ## Les trois tiers
 
 | Tier | Contenu | Traitement |
 |---|---|---|
-| `core` (cœur, ~15 par défaut) | Titres actifs les plus liquides (médiane de valeur échangée) | Analyse D2–D5 en profondeur, précalculée |
+| `core` (cœur, couverture ≥ 80 % des volumes) | Plus petit ensemble de titres actifs couvrant ≥ 80 % des volumes du marché (médiane de valeur échangée) | Analyse D2–D5 en profondeur, précalculée |
 | `watch` (surveillance active) | Titres actifs hors cœur | Surveillance complète : cours, mouvements, publications, dividendes |
 | `inactive` (dormants) | Décotés, suspendus, historiques trop courts, données insuffisantes | Surveillance minimale ; raison affichée ; réactivation automatique possible |
 
@@ -25,9 +25,9 @@ Statut : **Spécifié** (implémentation : `engines/src/universe/prioritize.ts`,
 
 ## Règles de rétrogradation
 
-- Un titre du cœur dont la liquidité médiane sort du top `coreSize` ou déclenche un critère d'inactivité est rétrogradé à la prochaine mesure, avec la raison enregistrée.
+- Un titre du cœur qui ne fait plus partie du plus petit ensemble couvrant ≥ 80 % des volumes, ou qui déclenche un critère d'inactivité, est rétrogradé à la prochaine mesure, avec la raison enregistrée.
 
 ## Mesure
 
-- Source de liquidité : `data/market/liquidity.json` (fenêtre 63 séances, source secondaire avec réserve de recoupement — RISQ-006).
+- Source de liquidité : `data/market/liquidity.json` — **portail officiel bfin.brvm.org** (`pipeline/market.py`, fenêtre 63 séances fraîches, valeur échangée telle que publiée par la cote, non recalculée). La source agrégée `brvm-data` n'est plus la référence de mesure ; elle est conservée pour l'historique profond OHLCV (depuis 1998) avec réserve de recoupement — le recoupement officiel a été effectué (R3 : TEST-LIQ-001 ; 40 écarts tous expliqués par le fractionnement SNTS 1→10).
 - Recalcul à chaque mise à jour du référentiel ; l'historique des classifications est conservé (aucun effacement).

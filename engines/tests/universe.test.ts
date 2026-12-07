@@ -13,15 +13,52 @@ function stock(overrides: Partial<StockLiquidity> = {}): StockLiquidity {
 }
 
 describe("classifyUniverse", () => {
-  it("place les titres les plus liquides dans le cœur, taille respectée", () => {
-    const stocks = Array.from({ length: 20 }, (_, i) =>
-      stock({ ticker: `T${String(i).padStart(2, "0")}`, medianDailyTradedValueXOF: (20 - i) * 1_000_000 }),
+  it("le cœur est le plus petit ensemble couvrant 80 % des volumes", () => {
+    const stocks = [
+      stock({ ticker: "T1", medianDailyTradedValueXOF: 45_000_000 }),
+      stock({ ticker: "T2", medianDailyTradedValueXOF: 30_000_000 }),
+      stock({ ticker: "T3", medianDailyTradedValueXOF: 15_000_000 }),
+      stock({ ticker: "T4", medianDailyTradedValueXOF: 10_000_000 }),
+    ];
+    const r = classifyUniverse(stocks, { today: "2026-12-06" });
+    expect(r.core.map((s) => s.ticker)).toEqual(["T1", "T2", "T3"]);
+    expect(r.watch.map((s) => s.ticker)).toEqual(["T4"]);
+    expect(r.core[2]?.reasons[0]).toContain("90,0 %");
+  });
+
+  it("un titre dominant forme à lui seul le cœur", () => {
+    const stocks = [
+      stock({ ticker: "BIG", medianDailyTradedValueXOF: 100_000_000 }),
+      stock({ ticker: "S1", medianDailyTradedValueXOF: 1_000_000 }),
+      stock({ ticker: "S2", medianDailyTradedValueXOF: 1_000_000 }),
+    ];
+    const r = classifyUniverse(stocks, { today: "2026-12-06" });
+    expect(r.core.map((s) => s.ticker)).toEqual(["BIG"]);
+    expect(r.watch.map((s) => s.ticker)).toEqual(["S1", "S2"]);
+  });
+
+  it("la couverture cible est paramétrable", () => {
+    const stocks = [
+      stock({ ticker: "T1", medianDailyTradedValueXOF: 45_000_000 }),
+      stock({ ticker: "T2", medianDailyTradedValueXOF: 30_000_000 }),
+      stock({ ticker: "T3", medianDailyTradedValueXOF: 15_000_000 }),
+      stock({ ticker: "T4", medianDailyTradedValueXOF: 10_000_000 }),
+    ];
+    const r = classifyUniverse(stocks, { coreCoverage: 0.5, today: "2026-12-06" });
+    expect(r.core.map((s) => s.ticker)).toEqual(["T1", "T2"]);
+    expect(r.watch.map((s) => s.ticker)).toEqual(["T3", "T4"]);
+  });
+
+  it("aucun volume mesurable : cœur vide, titres actifs en watch", () => {
+    const r = classifyUniverse(
+      [
+        stock({ ticker: "Z1", medianDailyTradedValueXOF: 0 }),
+        stock({ ticker: "Z2", medianDailyTradedValueXOF: 0 }),
+      ],
+      { today: "2026-12-06" },
     );
-    const r = classifyUniverse(stocks, { coreSize: 15, today: "2026-12-06" });
-    expect(r.core).toHaveLength(15);
-    expect(r.watch).toHaveLength(5);
-    expect(r.core[0]?.ticker).toBe("T00");
-    expect(r.core[14]?.ticker).toBe("T14");
+    expect(r.core).toHaveLength(0);
+    expect(r.watch.map((s) => s.ticker)).toEqual(["Z1", "Z2"]);
   });
 
   it("déclasse un titre à trop nombreuses séances sans transaction", () => {
@@ -70,7 +107,7 @@ describe("classifyUniverse", () => {
       stock({ ticker: "B", medianDailyTradedValueXOF: 300 }),
       stock({ ticker: "C", medianDailyTradedValueXOF: 200 }),
     ];
-    const r = classifyUniverse(stocks, { coreSize: 2, today: "2026-12-06" });
+    const r = classifyUniverse(stocks, { today: "2026-12-06" });
     expect(r.core.map((s) => s.ticker)).toEqual(["B", "C"]);
     expect(r.watch.map((s) => s.ticker)).toEqual(["A"]);
   });
