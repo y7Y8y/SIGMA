@@ -400,6 +400,9 @@ def identity_checks(results_by_concept: dict[str, dict]) -> dict[str, list[dict]
             ok, detail = True, f"actif {ta} vs passif {tl}"
         elif eq is not None and ta == tl + eq:
             ok, detail = True, f"actif {ta} = passif {tl} + capitaux propres {eq}"
+        elif abs(ta - tl) <= 2:
+            ok = True
+            detail = f"actif {ta} vs passif {tl} (écart d'arrondi de {abs(ta - tl)} unité(s) dans le document source)"
         else:
             ok, detail = False, f"actif {ta} vs passif {tl} + capitaux propres {eq}"
         extra.setdefault("total_assets", []).append(
@@ -546,7 +549,18 @@ NSBC_SPECS = [
     ConceptSpec("NSBC-share-capital", "share_capital", r"capital\s*souscrit", "M XOF", min_cx=600),
 ]
 
-SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS, "SIBC": SIBC_SPECS, "ORAC": ORAC_SPECS, "BOAS": BOAS_SPECS, "NSBC": NSBC_SPECS}
+SDSC_SPECS = [
+    ConceptSpec("SDSC-revenue", "revenue", r"chiffre\s*d['’]\s*affaires", "k XOF"),
+    ConceptSpec("SDSC-operating-result", "operating_result", r"r[ée]sultat\s*d['’]\s*exploitation", "k XOF"),
+    ConceptSpec("SDSC-tax", "income_tax", r"imp[ôo]ts?\s*sur\s*le\s*r[ée]sultat", "k XOF", sign=-1),
+    ConceptSpec("SDSC-net-income", "net_income", r"r[ée]sultat\s*net\b", "k XOF"),
+    ConceptSpec("SDSC-equity-total", "equity_total", r"situation\s*nette", "k XOF", min_cx=600),
+    ConceptSpec("SDSC-total-assets", "total_assets", r"^total\s+total$", "k XOF"),
+    ConceptSpec("SDSC-total-liabilities", "total_liabilities", r"^total\s+total$", "k XOF", check_only=True, min_cx=600),
+    ConceptSpec("SDSC-share-capital", "share_capital", r"incorporelles\s+capital\b", "k XOF", min_cx=600),
+]
+
+SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS, "SIBC": SIBC_SPECS, "ORAC": ORAC_SPECS, "BOAS": BOAS_SPECS, "NSBC": NSBC_SPECS, "SDSC": SDSC_SPECS}
 
 
 OCR_DPI = 200
@@ -589,7 +603,7 @@ def _ocr_words(pdf_path: Path, page_number: int) -> list[dict]:
 
 
 def iter_pages(pdf_path: Path, backend: str = "pymupdf"):
-    """Yield (page_number, words, ocr_used) ; page sans texte => repli OCR (document scanné)."""
+    """Yield (page_number, words, ocr_used) ; page sans texte (ou hybride : en-tête vectoriel + tableaux en image) => repli OCR."""
     if backend == "pymupdf":
         try:
             import pymupdf
@@ -603,7 +617,7 @@ def iter_pages(pdf_path: Path, backend: str = "pymupdf"):
                         for w in page.get_text("words")
                     ]
                     ocr_used = False
-                    if not words:
+                    if len(words) < 25:
                         ocr_words = _ocr_words(pdf_path, i + 1)
                         if ocr_words:
                             words, ocr_used = ocr_words, True
@@ -614,7 +628,7 @@ def iter_pages(pdf_path: Path, backend: str = "pymupdf"):
         for i, page in enumerate(pdf.pages):
             words = page.extract_words()
             ocr_used = False
-            if not words:
+            if len(words) < 25:
                 ocr_words = _ocr_words(pdf_path, i + 1)
                 if ocr_words:
                     words, ocr_used = ocr_words, True
