@@ -21,12 +21,12 @@ import pdfplumber
 
 ROOT = Path(__file__).resolve().parent.parent
 
-NUM_TOKEN = re.compile(r"^\(?\d[\d.,\s]*\)?$")
+NUM_TOKEN = re.compile(r"^[-(]?\d[\d.,\s]*\)?$")
 DECIMAL_COMMA = re.compile(r"^\(?\d{1,3},\d{1,2}\)?$")
 PURE_DIGITS = re.compile(r"^\d+$")
-INT_THOUSANDS = re.compile(r"^\(?(\d{1,3}(,\d{3})+|\d{4,})\)?$")
-DECIMAL = re.compile(r"^\(?(\d+)\.(\d{1,2})\)?$")
-PARTIAL_THOUSANDS = re.compile(r"^\(?\d{1,3}( \d{3})*$")
+INT_THOUSANDS = re.compile(r"^[-(]?(\d{1,3}(,\d{3})+|\d{4,})\)?$")
+DECIMAL = re.compile(r"^[-(]?(\d+)\.(\d{1,2})\)?$")
+PARTIAL_THOUSANDS = re.compile(r"^[-(]?\d{1,3}( \d{3})*$")
 DIGIT_GROUP = re.compile(r"^\d{3}\)?$")
 UNIT_WORDS = {"milliers", "millions"}
 CURRENCY_WORDS = {"$EU", "FCFA", "FCFA)"}
@@ -39,8 +39,8 @@ class ParseError(ValueError):
 
 def parse_number(token: str, comma_decimal: bool = False) -> float:
     s = token.strip()
-    negative = s.startswith("(") or s.endswith(")")
-    body = s.strip("()")
+    negative = s.startswith(("-", "(")) or s.endswith(")")
+    body = s.strip("()-")
     digits = re.sub(r"[^\d.]", "", body)
     if comma_decimal and re.fullmatch(r"\d{1,3},\d{3}", body):
         value = float(body.replace(",", "."))
@@ -64,6 +64,21 @@ def usable_number(token: str) -> bool:
     return len(digits) >= 3
 
 
+HEADER_YEAR = re.compile(r"^(?:dec|d[ée]c)[.\-]*(\d{4}|\d{2})$", re.IGNORECASE)
+
+
+def year_words_of(words: list[dict]) -> list[dict]:
+    """Tokens d'années : années seules (2025) et en-têtes de colonnes du type
+    « déc-24 », « Dec.-25 » (millésimes sur deux chiffres)."""
+    out = [w for w in words if YEAR_TOKEN.match(w["text"])]
+    for w in words:
+        m = HEADER_YEAR.match(w["text"])
+        if m:
+            yy = m.group(1)
+            out.append({"text": yy if len(yy) == 4 else f"20{yy}", "x0": w["x0"], "x1": w["x1"]})
+    return out
+
+
 @dataclass
 class Line:
     top: float
@@ -81,6 +96,7 @@ class ConceptSpec:
     unit_usd: str | None = None
     kind: str = "statement"  # statement | eps
     check_only: bool = False
+    min_cx: float | None = None  # région horizontale (tables jumelles côte à côte)
 
 
 @dataclass
@@ -227,14 +243,16 @@ def find_concept(page: PageGeometry, spec: ConceptSpec) -> dict | None:
         if not rx.search(line.label):
             continue
         nums = sorted(line.numbers + line.minor_numbers, key=lambda n: n["cx"]) if per_share else line.numbers
+        if spec.min_cx is not None:
+            nums = [n for n in nums if n["cx"] >= spec.min_cx]
         if per_share and not re.search(r"par action|per share", line.label, re.IGNORECASE):
             continue
-        if len(nums) < 2:
+        if len(nums) < (1 if per_share else 2):
             continue
         cols: dict[int, list[dict]] = {}
         for n in nums:
             cols.setdefault(column_index(page, n), []).append(n)
-        if len(cols) < 2:
+        if len(cols) < (1 if per_share else 2):
             continue
         margin = max(
             (abs(page.columns[i]["cx"] - n["cx"]) for i, ns in cols.items() for n in ns),
@@ -257,6 +275,9 @@ def value_from(candidate: dict, page: PageGeometry, spec: ConceptSpec) -> dict:
 
     def pick(col_ids, year, side):
         if year is not None:
+            for i in sorted(col_ids):
+                if page.years.get(i) == year and i in cols:
+                    return i
             for i in sorted(col_ids):
                 if page.years.get(i) == year:
                     return i
@@ -307,14 +328,21 @@ def rate_check(spec: ConceptSpec, vals: dict) -> dict | None:
 
 def label_unique_check(page: PageGeometry, spec: ConceptSpec) -> dict:
     per_share = "/share" in spec.unit
+    min_nums = 1 if per_share else 2
 
     def line_numbers(l: Line) -> list[dict]:
         return sorted(l.numbers + l.minor_numbers, key=lambda n: n["cx"]) if per_share else l.numbers
 
-    hits = sum(
-        1 for l in page.lines
-        if len(line_numbers(l)) >= 2 and re.search(spec.label_pattern, l.label, re.IGNORECASE)
-    )
+    candidates = [
+        l for l in page.lines
+        if len(line_numbers(l)) >= min_nums and re.search(spec.label_pattern, l.label, re.IGNORECASE)
+    ]
+    hits = len(candidates)
+    if hits > 1:
+        signatures = {tuple(n["token"] for n in line_numbers(l)) for l in candidates}
+        if len(signatures) == 1:
+            return {"id": "label-unique", "pass": True,
+                    "detail": f"{hits} lignes candidates, valeurs identiques (ex. actif/passif)"}
     return {"id": "label-unique", "pass": hits == 1, "detail": f"{hits} ligne(s) candidate(s) sur la page"}
 
 
@@ -409,7 +437,20 @@ SNTS_SPECS = [
     ConceptSpec("SNTS-dps-gross", "dividend_per_share_gross_proposed", r"dividende", "XOF/share", kind="eps"),
 ]
 
-SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS}
+SGBC_SPECS = [
+    ConceptSpec("SGBC-revenue", "revenue", r"produit net bancaire", "M XOF"),
+    ConceptSpec("SGBC-operating-result", "operating_result", r"r[ée]sultat d['’]exploitation", "M XOF"),
+    ConceptSpec("SGBC-profit-before-tax", "profit_before_tax", r"r[ée]sultat avant imp[ôo]t", "M XOF"),
+    ConceptSpec("SGBC-tax", "income_tax", r"imp[ôo]ts? sur les b[ée]n[ée]fices", "M XOF"),
+    ConceptSpec("SGBC-net-income", "net_income", r"r[ée]sultat net$", "M XOF"),
+    ConceptSpec("SGBC-equity-total", "equity_total", r"capitaux propres et ressources assimil[ée]es", "M XOF"),
+    ConceptSpec("SGBC-total-assets", "total_assets", r"^total\b", "M XOF"),
+    ConceptSpec("SGBC-total-liabilities", "total_liabilities", r"^total\b", "M XOF", check_only=True),
+    ConceptSpec("SGBC-share-capital", "share_capital", r"capital souscrit", "M XOF", min_cx=450),
+    ConceptSpec("SGBC-dps-gross-proposed", "dividend_per_share_gross_proposed", r"dividende brut par action", "XOF/share", kind="eps"),
+]
+
+SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS}
 
 
 def iter_pages(pdf_path: Path, backend: str = "pymupdf"):
@@ -441,7 +482,7 @@ def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") 
             page_number=page_number,
             lines=build_lines(words),
             header_words=[w for w in words if w["text"] in UNIT_WORDS | CURRENCY_WORDS],
-            year_words=[w for w in words if YEAR_TOKEN.match(w["text"])],
+            year_words=year_words_of(words),
             comma_is_decimal=any(
                 re.fullmatch(r"\(?\d{1,3}( \d{3})+\)?", n["token"])
                 for line in geo_lines for n in line.numbers
@@ -554,8 +595,12 @@ def main() -> None:
 
     if existing:
         prev = existing.get("extraction", {}).get("verification")
-        if isinstance(prev, dict) and prev.get("status") == "human_verified" and existing.get("values") == values:
-            record["extraction"]["verification"] = prev
+        if isinstance(prev, dict) and prev.get("status") == "human_verified":
+            def core(v):
+                return {k: v.get(k) for k in ("concept", "value", "priorYear", "valueUsd", "priorYearUsd", "unit")}
+            prev_cores = [core(v) for v in existing.get("values", [])]
+            if prev_cores == [core(v) for v in values]:
+                record["extraction"]["verification"] = prev
         prev_notes = existing.get("notes", [])
         record["notes"] = prev_notes + [n for n in record["notes"] if n not in prev_notes]
 

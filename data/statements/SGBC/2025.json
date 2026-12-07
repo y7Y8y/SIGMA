@@ -1,0 +1,248 @@
+{
+  "company": "SGBC",
+  "year": 2025,
+  "period": {
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "type": "FY"
+  },
+  "document": "SGBC-FY2025-FR",
+  "extraction": {
+    "tool": "pipeline/geometry.py",
+    "engine": "geometry (pymupdf/pdfplumber) + exercices par tokens d'années + décimales à virgule per-share + checks R1 + confiance",
+    "date": "2026-12-07",
+    "rate": "100%",
+    "found": 9,
+    "total": 9,
+    "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)"
+  },
+  "values": [
+    {
+      "id": "SGBC-revenue-2025",
+      "concept": "revenue",
+      "value": 276048,
+      "unit": "M XOF",
+      "priorYear": 263207,
+      "sourceRef": {
+        "page": 4
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SGBC-operating-result-2025",
+      "concept": "operating_result",
+      "value": 122245,
+      "unit": "M XOF",
+      "priorYear": 127248,
+      "sourceRef": {
+        "page": 4
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SGBC-profit-before-tax-2025",
+      "concept": "profit_before_tax",
+      "value": 126507,
+      "unit": "M XOF",
+      "priorYear": 127561,
+      "sourceRef": {
+        "page": 4
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SGBC-tax-2025",
+      "concept": "income_tax",
+      "value": -25155,
+      "unit": "M XOF",
+      "priorYear": -26333,
+      "sourceRef": {
+        "page": 4
+      },
+      "confidence": {
+        "score": 0.98,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SGBC-net-income-2025",
+      "concept": "net_income",
+      "value": 101352,
+      "unit": "M XOF",
+      "priorYear": 101228,
+      "sourceRef": {
+        "page": 4
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SGBC-equity-total-2025",
+      "concept": "equity_total",
+      "value": 495113,
+      "unit": "M XOF",
+      "priorYear": 451721,
+      "sourceRef": {
+        "page": 4
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SGBC-total-assets-2025",
+      "concept": "total_assets",
+      "value": 3769174,
+      "unit": "M XOF",
+      "priorYear": 3614195,
+      "sourceRef": {
+        "page": 4
+      },
+      "confidence": {
+        "score": 0.96,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "balance-identity:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "balance-identity",
+          "pass": true,
+          "detail": "actif 3769174 vs passif 3769174"
+        }
+      ]
+    },
+    {
+      "id": "SGBC-share-capital-2025",
+      "concept": "share_capital",
+      "value": 20004,
+      "unit": "M XOF",
+      "priorYear": 20004,
+      "sourceRef": {
+        "page": 4
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SGBC-dps-gross-proposed-2025",
+      "concept": "dividend_per_share_gross_proposed",
+      "value": 2606,
+      "unit": "XOF/share",
+      "sourceRef": {
+        "page": 4
+      },
+      "confidence": {
+        "score": 0.92,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    }
+  ],
+  "notEvaluated": [],
+  "notes": [
+    "Convention de page : sourceRef.page = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document peut différer.",
+    "Valeur principale en millions FCFA (= M XOF) ; valueUsd en milliers $EU quand le document fournit les deux monnaies.",
+    "Exercices attribués aux colonnes par les tokens d'années de la page (ordre 2024|2025 ou 2025|2024 géré) ; repli sur la position des colonnes si aucune année détectée."
+  ]
+}
