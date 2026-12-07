@@ -534,7 +534,19 @@ BOAS_SPECS = [
     ConceptSpec("BOAS-share-capital", "share_capital", r"capital\s*souscrit", "M XOF"),
 ]
 
-SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS, "SIBC": SIBC_SPECS, "ORAC": ORAC_SPECS, "BOAS": BOAS_SPECS}
+NSBC_SPECS = [
+    ConceptSpec("NSBC-revenue", "revenue", r"produit\s*net\s*bancaire", "M XOF"),
+    ConceptSpec("NSBC-operating-result", "operating_result", r"r[ée]sultat\s*d['’]exploitation", "M XOF"),
+    ConceptSpec("NSBC-profit-before-tax", "profit_before_tax", r"r[ée]sultat\s*avant\s*imp[ôo]t", "M XOF"),
+    ConceptSpec("NSBC-tax", "income_tax", r"imp[ôo]ts?\s*sur\s*les\s*b[ée]n[ée]fices", "M XOF"),
+    ConceptSpec("NSBC-net-income", "net_income", r"r[ée]sultat\s*net\b", "M XOF"),
+    ConceptSpec("NSBC-equity-total", "equity_total", r"capitaux\s*propres\s+et\s*ressources\s+assimil[ée]es", "M XOF", min_cx=600),
+    ConceptSpec("NSBC-total-assets", "total_assets", r"total\s*de\s*l['’]\s*actif", "M XOF"),
+    ConceptSpec("NSBC-total-liabilities", "total_liabilities", r"total\s*passif", "M XOF", check_only=True),
+    ConceptSpec("NSBC-share-capital", "share_capital", r"capital\s*souscrit", "M XOF", min_cx=600),
+]
+
+SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS, "SIBC": SIBC_SPECS, "ORAC": ORAC_SPECS, "BOAS": BOAS_SPECS, "NSBC": NSBC_SPECS}
 
 
 OCR_DPI = 200
