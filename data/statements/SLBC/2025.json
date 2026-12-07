@@ -10,7 +10,7 @@
   "extraction": {
     "tool": "pipeline/geometry.py",
     "engine": "geometry (pymupdf/pdfplumber) + exercices par tokens d'années + checks R1 + confiance",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "rate": "75%",
     "found": 6,
     "total": 8,

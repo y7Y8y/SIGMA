@@ -29,3 +29,20 @@ Si aucun niveau ne lève le doute : **« non évalué » avec la raison**, et la
 1. Aucun niveau ne peut inventer : une valeur absente de toutes les sources reste absente.
 2. Une résolution R3/R4 marque la donnée avec sa réserve (contrat D1 `usable_with_reserves`) tant que le recoupement n'est pas double.
 3. Le taux de résolution par niveau est mesuré et publié dans le rapport de couverture — si R4 (IA) résout trop de valeurs, c'est un signal d'alerte qualité, pas une victoire.
+
+## Mise à jour : recoupement inter-documents (2026-12-07)
+
+Nouveau check R1 automatisé (`pipeline/crosscheck.py`) : la valeur de l'exercice N
+imprimée dans le document FY(N) doit égaler le comparatif publié dans le document
+FY(N+1). Deux documents officiels indépendants qui concordent constituent la
+meilleure preuve disponible sans humain — premier backfill Sonatel FY2024 :
+7 concordances exactes sur 9 comparaisons contre les valeurs human_verified du FY2025.
+
+Conséquence sur le protocole de vérification (proposition, à valider par le
+propriétaire) : la revue humaine exhaustive par document est remplacée par
+(1) la vérification ciblée des écarts signalés par le recoupement et (2) un
+échantillon aléatoire par document. Le statut `human_verified` (ADR-003) reste
+réservé à l'acceptation humaine ; une valeur corroborée par deux documents mais
+non relue garde sa réserve `agent_extracted` avec la preuve de concordance jointe.
+Un document sans document ultérieur à recouper (dernier exercice publié) conserve
+la revue exhaustive comme aujourd'hui.
