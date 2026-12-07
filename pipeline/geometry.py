@@ -220,22 +220,16 @@ def detect_columns(page: PageGeometry) -> None:
         return
     currency_words = [w for w in page.header_words if w["text"] in CURRENCY_WORDS]
     unit_words = [w for w in page.header_words if w["text"] in UNIT_WORDS]
-    expected = len(currency_words)
-    if expected >= 2:
-        centers = [(w["x0"] + w["x1"]) / 2 for w in currency_words]
-        if max(centers) - min(centers) <= 150:
-            expected = 0
-    if expected >= 2 and len(xs) >= expected:
-        gaps = [(xs[i + 1] - xs[i], i) for i in range(len(xs) - 1)]
-        splits = sorted(i for g, i in sorted(gaps, reverse=True)[: expected - 1])
-        bounds = [float("-inf")] + [(xs[i] + xs[i + 1]) / 2 for i in splits] + [float("inf")]
-    else:
-        median_gap = statistics.median((b - a for a, b in zip(xs, xs[1:]))) or 1.0
-        bounds = [float("-inf")]
-        for a, b in zip(xs, xs[1:]):
-            if b - a > max(median_gap * 6, 20):
-                bounds.append((a + b) / 2)
-        bounds.append(float("inf"))
+    # Découpage par écarts entre centres de nombres : les captions de devise
+    # d'en-tête (ex. « ...de FCFA » répétées dans des titres CIEC p.3 ou
+    # empilées SIBC) ne fiabilisent pas un compte de colonnes — la branche qui
+    # s'en servait produisait des fusions de colonnes 2025/2024.
+    median_gap = statistics.median((b - a for a, b in zip(xs, xs[1:]))) or 1.0
+    bounds = [float("-inf")]
+    for a, b in zip(xs, xs[1:]):
+        if b - a > max(median_gap * 6, 20):
+            bounds.append((a + b) / 2)
+    bounds.append(float("inf"))
     for lo, hi in zip(bounds, bounds[1:]):
         members = [x for x in xs if lo <= x < hi]
         if not members:
@@ -646,7 +640,21 @@ STBC_SPECS = [
     ConceptSpec("STBC-share-capital", "share_capital", r"\bcapital$", "XOF", min_cx=400),
 ]
 
-SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS, "SIBC": SIBC_SPECS, "ORAC": ORAC_SPECS, "BOAS": BOAS_SPECS, "NSBC": NSBC_SPECS, "SDSC": SDSC_SPECS, "BICB": BICB_SPECS, "ECOC": ECOC_SPECS, "STBC": STBC_SPECS}
+CIEC_SPECS = [
+    ConceptSpec("CIEC-revenue", "revenue", r"^produits\s+des\s+activit[ée]s\s+ordinaires\b", "M XOF"),
+    ConceptSpec("CIEC-operating-result", "operating_result", r"^r[ée]sultat\s+op[ée]rationnel\s+\.", "M XOF"),
+    ConceptSpec("CIEC-profit-before-tax", "profit_before_tax", r"^r[ée]sultat\s+avant\s+imp[oô]t\b", "M XOF"),
+    ConceptSpec("CIEC-tax", "income_tax", r"^imp[oô]t\s+sur\s+les\s+b[ée]n[ée]fices\b", "M XOF"),
+    ConceptSpec("CIEC-net-income-consolidated", "net_income_consolidated", r"^r[ée]sultat\s+net\s+de\s+l['’]exercice\s+en\b", "M XOF"),
+    ConceptSpec("CIEC-net-income-parent", "net_income_parent", r"^r[ée]sultat\s+net\s+-\s+part\s+du\s+groupe\b", "M XOF"),
+    ConceptSpec("CIEC-eps-basic", "earnings_per_share_basic", r"^r[ée]sultat\s+par\s+action\s+en\s+fcfa\b", "XOF/share", kind="eps"),
+    ConceptSpec("CIEC-total-assets", "total_assets", r"^total\s+actif\b", "M XOF"),
+    ConceptSpec("CIEC-total-liabilities", "total_liabilities", r"\btotal\s+passif\b", "M XOF"),
+    ConceptSpec("CIEC-equity-total", "equity_total", r"total\s+des\s+capitaux\s+propres\b", "M XOF", min_cx=400),
+    ConceptSpec("CIEC-share-capital", "share_capital", r"^capital$", "M XOF"),
+]
+
+SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS, "SIBC": SIBC_SPECS, "ORAC": ORAC_SPECS, "BOAS": BOAS_SPECS, "NSBC": NSBC_SPECS, "SDSC": SDSC_SPECS, "BICB": BICB_SPECS, "ECOC": ECOC_SPECS, "STBC": STBC_SPECS, "CIEC": CIEC_SPECS}
 
 
 OCR_DPI = 200
