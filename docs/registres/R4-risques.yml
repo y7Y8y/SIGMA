@@ -53,3 +53,10 @@
   description: "Un fractionnement invalide les comparaisons de cours et de BPA si l'historique n'est pas ajusté explicitement."
   treatment: "Référentiel d'événements sur titres (splits, dividendes, suspensions) alimenté avant tout calcul multi-années en Phase 4."
   status: open
+
+- id: RISQ-009
+  severity: S2
+  title: "Retraitements entre publications officielles d'un même émetteur"
+  description: "Deux documents officiels peuvent imprimer des chiffres différents pour le même exercice : les comparatifs 2024 du rapport Ecobank FY2025 diffèrent de la synthèse certifiée FY2024 sur 8 postes (produit net bancaire 1 266 559 vs 1 268 402 M FCFA, BPA 8,00 vs 8,2 cents $EU…). Une moyenne ou un calcul multi-années mélangeant les deux sources serait incohérent."
+  treatment: "Recoupement inter-documents automatisé (pipeline/crosscheck.py, TEST-XDOC-001) ; chaque JSON enregistre ce que son document imprime ; tout écart est documenté et la règle d'usage (document le plus récent prévaut en comparatif) est proposée à la validation du propriétaire (ADR-004)."
+  status: mitigated-by-design

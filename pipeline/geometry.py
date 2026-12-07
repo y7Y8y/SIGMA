@@ -22,6 +22,7 @@ import pdfplumber
 ROOT = Path(__file__).resolve().parent.parent
 
 NUM_TOKEN = re.compile(r"^\(?\d[\d.,\s]*\)?$")
+DECIMAL_COMMA = re.compile(r"^\(?\d{1,3},\d{1,2}\)?$")
 PURE_DIGITS = re.compile(r"^\d+$")
 INT_THOUSANDS = re.compile(r"^\(?(\d{1,3}(,\d{3})+|\d{4,})\)?$")
 DECIMAL = re.compile(r"^\(?(\d+)\.(\d{1,2})\)?$")
@@ -36,12 +37,16 @@ class ParseError(ValueError):
     pass
 
 
-def parse_number(token: str) -> float:
+def parse_number(token: str, comma_decimal: bool = False) -> float:
     s = token.strip()
     negative = s.startswith("(") or s.endswith(")")
     body = s.strip("()")
     digits = re.sub(r"[^\d.]", "", body)
-    if INT_THOUSANDS.match(body) or (digits.isdigit() and "." not in digits):
+    if comma_decimal and re.fullmatch(r"\d{1,3},\d{3}", body):
+        value = float(body.replace(",", "."))
+    elif DECIMAL_COMMA.match(body):
+        value = float(body.replace(",", "."))
+    elif INT_THOUSANDS.match(body) or (digits.isdigit() and "." not in digits and "," not in body):
         value = float(int(digits.replace(".", "")))
     elif DECIMAL.match(body):
         value = float(body.replace(",", ""))
@@ -64,6 +69,7 @@ class Line:
     top: float
     label: str
     numbers: list[dict]  # [{token, x0, x1, cx}]
+    minor_numbers: list[dict] = field(default_factory=list)  # décimales < 3 chiffres (8,2), per-share uniquement
 
 
 @dataclass
@@ -85,6 +91,7 @@ class PageGeometry:
     columns: list[dict] = field(default_factory=list)  # [{cx, unit, currency}]
     year_words: list[dict] = field(default_factory=list)  # tokens d'années bruts
     years: dict[int, int] = field(default_factory=dict)  # index de colonne -> exercice
+    comma_is_decimal: bool = False  # page à milliers espaçés => virgule = décimale (1,355 = 1.355)
 
 
 NUM_FRAGMENT = re.compile(r"^[.,][\d,]+[.)]?$")
@@ -130,13 +137,15 @@ def build_lines(words: list[dict], tol: float = 2.5) -> list[Line]:
     lines = []
     for top in sorted(rows):
         ws = merge_number_tokens(sorted(rows[top], key=lambda w: w["x0"]))
-        nums, label_words = [], []
+        nums, minors, label_words = [], [], []
         for w in ws:
             if NUM_TOKEN.match(w["text"]) and usable_number(w["text"]):
                 nums.append({"token": w["text"], "x0": w["x0"], "x1": w["x1"], "cx": (w["x0"] + w["x1"]) / 2})
+            elif NUM_TOKEN.match(w["text"]) and DECIMAL_COMMA.match(w["text"]):
+                minors.append({"token": w["text"], "x0": w["x0"], "x1": w["x1"], "cx": (w["x0"] + w["x1"]) / 2})
             else:
                 label_words.append(w["text"])
-        lines.append(Line(top=top, label=" ".join(label_words).strip(), numbers=nums))
+        lines.append(Line(top=top, label=" ".join(label_words).strip(), numbers=nums, minor_numbers=minors))
     return lines
 
 
@@ -215,12 +224,15 @@ def find_concept(page: PageGeometry, spec: ConceptSpec) -> dict | None:
     per_share = "/share" in spec.unit
     best = None
     for line in page.lines:
-        if not rx.search(line.label) or len(line.numbers) < 2:
+        if not rx.search(line.label):
             continue
+        nums = sorted(line.numbers + line.minor_numbers, key=lambda n: n["cx"]) if per_share else line.numbers
         if per_share and not re.search(r"par action|per share", line.label, re.IGNORECASE):
             continue
+        if len(nums) < 2:
+            continue
         cols: dict[int, list[dict]] = {}
-        for n in line.numbers:
+        for n in nums:
             cols.setdefault(column_index(page, n), []).append(n)
         if len(cols) < 2:
             continue
@@ -241,6 +253,7 @@ def value_from(candidate: dict, page: PageGeometry, spec: ConceptSpec) -> dict:
     xof_cols = [i for i, c in enumerate(page.columns) if c["currency"] == "XOF"]
     usd_cols = [i for i, c in enumerate(page.columns) if c["currency"] == "USD"]
     cur_year, prior_year = year_pair(page)
+    comma_decimal = spec.kind == "eps" and page.comma_is_decimal
 
     def pick(col_ids, year, side):
         if year is not None:
@@ -268,18 +281,18 @@ def value_from(candidate: dict, page: PageGeometry, spec: ConceptSpec) -> dict:
         first_col = min(cols)
         tok = sorted(cols[first_col], key=lambda n: n["cx"])[0]["token"]
         xof_cur = first_col
-    value = parse_number(tok)
+    value = parse_number(tok, comma_decimal=comma_decimal)
     out = {"value": int(value) if float(value).is_integer() else value, "unit": spec.unit}
     prior_tok = take(xof_prior) if xof_prior is not None and xof_prior != xof_cur else None
     if prior_tok:
-        prior = parse_number(prior_tok)
+        prior = parse_number(prior_tok, comma_decimal=comma_decimal)
         out["priorYear"] = int(prior) if float(prior).is_integer() else prior
     if usd_cur is not None and usd_cur in cols:
-        usd = parse_number(sorted(cols[usd_cur], key=lambda n: n["cx"])[0]["token"])
+        usd = parse_number(sorted(cols[usd_cur], key=lambda n: n["cx"])[0]["token"], comma_decimal=comma_decimal)
         out["valueUsd"] = int(usd) if float(usd).is_integer() else usd
         out["unitUsd"] = spec.unit_usd or "k USD"
         if usd_prior is not None and usd_prior in cols:
-            usd_p = parse_number(sorted(cols[usd_prior], key=lambda n: n["cx"])[0]["token"])
+            usd_p = parse_number(sorted(cols[usd_prior], key=lambda n: n["cx"])[0]["token"], comma_decimal=comma_decimal)
             out["priorYearUsd"] = int(usd_p) if float(usd_p).is_integer() else usd_p
     return out
 
@@ -293,9 +306,14 @@ def rate_check(spec: ConceptSpec, vals: dict) -> dict | None:
 
 
 def label_unique_check(page: PageGeometry, spec: ConceptSpec) -> dict:
+    per_share = "/share" in spec.unit
+
+    def line_numbers(l: Line) -> list[dict]:
+        return sorted(l.numbers + l.minor_numbers, key=lambda n: n["cx"]) if per_share else l.numbers
+
     hits = sum(
         1 for l in page.lines
-        if len(l.numbers) >= 2 and re.search(spec.label_pattern, l.label, re.IGNORECASE)
+        if len(line_numbers(l)) >= 2 and re.search(spec.label_pattern, l.label, re.IGNORECASE)
     )
     return {"id": "label-unique", "pass": hits == 1, "detail": f"{hits} ligne(s) candidate(s) sur la page"}
 
@@ -316,10 +334,16 @@ def identity_checks(results_by_concept: dict[str, dict]) -> dict[str, list[dict]
         r = results_by_concept.get(concept)
         return r.get(field_name) if r else None
 
-    ta, tl = get("total_assets"), get("total_liabilities")
+    ta, tl, eq = get("total_assets"), get("total_liabilities"), get("equity_total")
     if ta is not None and tl is not None:
+        if ta == tl:
+            ok, detail = True, f"actif {ta} vs passif {tl}"
+        elif eq is not None and ta == tl + eq:
+            ok, detail = True, f"actif {ta} = passif {tl} + capitaux propres {eq}"
+        else:
+            ok, detail = False, f"actif {ta} vs passif {tl} + capitaux propres {eq}"
         extra.setdefault("total_assets", []).append(
-            {"id": "balance-identity", "pass": ta == tl, "detail": f"actif {ta} vs passif {tl}"}
+            {"id": "balance-identity", "pass": ok, "detail": detail}
         )
     pbt, tax, disc, net = (
         get("profit_before_tax"), get("income_tax"),
@@ -412,11 +436,16 @@ def iter_pages(pdf_path: Path, backend: str = "pymupdf"):
 def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") -> tuple[list[dict], list[dict]]:
     pages = []
     for page_number, words in iter_pages(pdf_path, backend):
+        geo_lines = build_lines(words)
         geo = PageGeometry(
             page_number=page_number,
             lines=build_lines(words),
             header_words=[w for w in words if w["text"] in UNIT_WORDS | CURRENCY_WORDS],
             year_words=[w for w in words if YEAR_TOKEN.match(w["text"])],
+            comma_is_decimal=any(
+                re.fullmatch(r"\(?\d{1,3}( \d{3})+\)?", n["token"])
+                for line in geo_lines for n in line.numbers
+            ),
         )
         detect_columns(geo)
         detect_years(geo)
@@ -496,7 +525,7 @@ def main() -> None:
         "document": args.doc_id,
         "extraction": {
             "tool": "pipeline/geometry.py",
-            "engine": "geometry (pymupdf/pdfplumber) + exercices par tokens d'années + checks R1 + confiance",
+            "engine": "geometry (pymupdf/pdfplumber) + exercices par tokens d'années + décimales à virgule per-share + checks R1 + confiance",
             "date": now,
             "rate": f"{rate:.0f}%",
             "found": found,

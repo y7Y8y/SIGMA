@@ -1,0 +1,22 @@
+{
+  "id": "ETIT-FY2024-FR",
+  "type": "financial_statements",
+  "company": "ETIT",
+  "period": {
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "type": "FY"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20250328_-_etats_financiers_certifies_par_les_commissaires_aux_comptes_-_exercice_2024_-_eti_tg.pdf",
+  "sha256": "ebc521320c7bcc57131517e56611ff4a9d4985e0b85e51f2da5809d4c9a8bb3d",
+  "sizeBytes": 683187,
+  "publishedAt": "2025-03-28",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

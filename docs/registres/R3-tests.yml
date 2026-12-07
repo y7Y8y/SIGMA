@@ -61,8 +61,14 @@
 
 - id: TEST-XDOC-001
   requirement: REQ-DATA-001
-  what: "Recoupement inter-documents (pipeline/crosscheck.py) : la valeur de l'exercice N dans le document FY(N) doit égaler le comparatif du document FY(N+1). Backfill Sonatel FY2024 : 7 concordances exactes sur 9 comparaisons contre les valeurs human_verified du FY2025 ; 1 écart source documenté (résultat d'exploitation 2024 : 619 524 imprimé dans le FY2024 p.25 vs 619 523 en comparatif du FY2025 p.20 — les deux PDF officiels diffèrent, chaque JSON enregistre ce que son document imprime) ; EPS absent du périmètre géométrique du FY2024 (libellé sur la ligne précédente — continuation multi-lignes à implémenter)."
-  how: "pipeline/crosscheck.py --company SNTS → data/extraction-reports/crosscheck-SNTS.md ; confrontation des PDF originaux pymupdf pour trancher la nature de l'écart."
+  what: "Recoupement inter-documents (pipeline/crosscheck.py) : la valeur de l'exercice N dans le document FY(N) doit égaler le comparatif du document FY(N+1). Sonatel FY2024 : 7 concordances exactes sur 9, 1 écart source documenté (résultat d'exploitation 2024 : 619 524 imprimé dans le FY2024 p.25 vs 619 523 en comparatif du FY2025 p.20 — les deux PDF officiels diffèrent). Solibra FY2024 : 6/6 concordances exactes. Ecobank FY2024 : 2/10 concordances, 8 écarts source documentés — les comparatifs 2024 du rapport FY2025 diffèrent systématiquement de la synthèse certifiée FY2024 (ex. produit net bancaire 1 266 559 vs 1 268 402 ; BPA 8,00 vs 8,2 cents $EU) : retraitements entre publications officielles, chaque JSON enregistre ce que son document imprime (voir RISQ-009)."
+  how: "pipeline/crosscheck.py --company SNTS|ETIT|SLBC → data/extraction-reports/crosscheck-*.md ; confrontation des PDF originaux pymupdf pour trancher la nature des écarts."
+  status: executed-passed
+
+- id: TEST-BACK-001
+  requirement: REQ-DATA-001
+  what: "Backfill des émetteurs core à profondeur maximale du publié : base FY2023–FY2025 complète pour Sonatel (11 valeurs FY2025 vérifiées ; FY2024 8/10), Ecobank (10/11 FY2025 vérifiées ; FY2024 10/11) et Solibra (6/8 FY2025 vérifiées ; FY2024 6/8 — synthèse SYSCOHADA 1 page, ordre direct 2024|2023 cette année) ; valeurs manquantes déclarées non évaluées avec raison, jamais devinées ; ré-exécution du moteur sans perte des statuts human_verified ni changement de valeur (les deux backends)."
+  how: "pipeline/geometry.py sur originals/{SNTS,ETIT,SLBC}-FY202{4,5}-FR.pdf ; rapports data/extraction-reports/ ; régressions in-memory pymupdf/pdfplumber contre les JSON committés. Vérification humaine effectuée par le propriétaire le 2026-12-07 (ETIT FY2024 10/10, SLBC FY2024 6/6 conformes, réserves levées)."
   status: executed-passed
 
 - id: TEST-CI-001

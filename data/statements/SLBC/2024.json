@@ -1,0 +1,195 @@
+{
+  "company": "SLBC",
+  "year": 2024,
+  "period": {
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "type": "FY"
+  },
+  "document": "SLBC-FY2024-FR",
+  "extraction": {
+    "tool": "pipeline/geometry.py",
+    "engine": "geometry (pymupdf/pdfplumber) + exercices par tokens d'années + décimales à virgule per-share + checks R1 + confiance",
+    "date": "2026-12-07",
+    "rate": "75%",
+    "found": 6,
+    "total": 8,
+    "verification": {
+      "status": "human_verified",
+      "date": "2026-12-07",
+      "verifier": "propriétaire",
+      "method": "revue des 6 valeurs contre le PDF original (brvm.org), page 1 — toutes conformes"
+    }
+  },
+  "values": [
+    {
+      "id": "SLBC-revenue-2024",
+      "concept": "revenue",
+      "value": 309722,
+      "unit": "M XOF",
+      "priorYear": 311395,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SLBC-operating-result-2024",
+      "concept": "operating_result",
+      "value": 34735,
+      "unit": "M XOF",
+      "priorYear": 16807,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SLBC-tax-2024",
+      "concept": "income_tax",
+      "value": 8143,
+      "unit": "M XOF",
+      "priorYear": 3750,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SLBC-net-income-2024",
+      "concept": "net_income",
+      "value": 21472,
+      "unit": "M XOF",
+      "priorYear": 15078,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SLBC-equity-total-2024",
+      "concept": "equity_total",
+      "value": 169443,
+      "unit": "M XOF",
+      "priorYear": 152909,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SLBC-total-assets-2024",
+      "concept": "total_assets",
+      "value": 307546,
+      "unit": "M XOF",
+      "priorYear": 327698,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 0.98,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "balance-identity:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "balance-identity",
+          "pass": true,
+          "detail": "actif 307546 vs passif 307546"
+        }
+      ]
+    }
+  ],
+  "notEvaluated": [
+    {
+      "id": "SLBC-eps-basic-2024",
+      "concept": "earnings_per_share_basic",
+      "status": "non évalué",
+      "reason": "libellé 'earnings_per_share_basic' absent des états du document"
+    },
+    {
+      "id": "SLBC-dps-gross-proposed-2024",
+      "concept": "dividend_per_share_gross_proposed",
+      "status": "non évalué",
+      "reason": "libellé 'dividend_per_share_gross_proposed' absent des états du document"
+    }
+  ],
+  "notes": [
+    "Convention de page : sourceRef.page = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document peut différer.",
+    "Valeur principale en millions FCFA (= M XOF) ; valueUsd en milliers $EU quand le document fournit les deux monnaies.",
+    "Exercices attribués aux colonnes par les tokens d'années de la page (ordre 2024|2025 ou 2025|2024 géré) ; repli sur la position des colonnes si aucune année détectée."
+  ]
+}
