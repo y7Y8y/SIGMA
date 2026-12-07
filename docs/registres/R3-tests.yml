@@ -82,3 +82,9 @@
   what: "Command Center : états vides explicites, aucune métrique inventée."
   how: "Revue UI manuelle (à automatiser en Phase 8)."
   status: executed-passed
+
+- id: TEST-CAT-001
+  requirement: REQ-DATA-001
+  what: "Catalogue typé des publications (pipeline/catalogue.py) : pages officielles brvm.org uniquement, parsing par ligne de tableau, typologie contrôlée (un intitulé non reconnu reste « autre », jamais deviné), dédoublonnage (titre, URL), date de publication issue du nom de fichier. Résultat : Sonatel 103, Ecobank ETIT 106, Solibra 73 publications (282 au total), 0 ligne sans PDF, facettes de type capturées sur chaque page. Incohérences du site BRVM signalées dans `anomalies`, jamais corrigées : 2 libellés ONATEL et 1 type non reconnu (Sonatel) ; 2 fichiers « ECOBANK CI », 1 « ECOBANK GROUP » et 4 libellés sans pays (Ecobank ETIT) ; fichier « SUCRIVOIRE » (erratum AGM) et « Projet Rapport… » 2016 (Solibra)."
+  how: "python3 pipeline/catalogue.py --company SNTS|ETIT|SLBC → data/publications/{SNTS,ETIT,SLBC}.json ; annuaire officiel des 75 émetteurs via --list."
+  status: executed-passed
