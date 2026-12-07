@@ -1,0 +1,22 @@
+{
+  "id": "ECOC-FY2018-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "ECOC",
+  "period": {
+    "type": "FY",
+    "start": "2018-01-01",
+    "end": "2018-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20190401_-_etats_financiers_2018_-_ecobank_ci.pdf",
+  "sha256": "60773e13d396db69a685888dc9a21c545cc6f17cc083b8d3ed9c564cee842449",
+  "sizeBytes": 537162,
+  "publishedAt": "2019-04-01",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

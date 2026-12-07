@@ -1,0 +1,22 @@
+{
+  "id": "STBC-FY2008-FR",
+  "type": "etats_financiers_annuels",
+  "company": "STBC",
+  "period": {
+    "type": "FY",
+    "start": "2008-01-01",
+    "end": "2008-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20090225_-_efp_-_sitab_ci_-_exercice_2008.pdf",
+  "sha256": "d2ed544e0ce0e4ed9b5081d888b6bc6f9818640b720da8e27b8439d1b002b846",
+  "sizeBytes": 72419,
+  "publishedAt": "2009-02-25",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

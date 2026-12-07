@@ -1,0 +1,22 @@
+{
+  "id": "ETIT-FY2016-FR",
+  "type": "etats_financiers_annuels",
+  "company": "ETIT",
+  "period": {
+    "type": "FY",
+    "start": "2016-01-01",
+    "end": "2016-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20161028_-_etats_financiers_au_30_septembre_2016_-_ecobank_trans._incorp._tg.pdf",
+  "sha256": "4101602e50e6d7de358b7159b7dbc8e2a0c5f9e1959095dac63fde6da7d2852a",
+  "sizeBytes": 228968,
+  "publishedAt": "2016-10-28",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

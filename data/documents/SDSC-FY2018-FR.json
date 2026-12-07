@@ -1,0 +1,22 @@
+{
+  "id": "SDSC-FY2018-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SDSC",
+  "period": {
+    "type": "FY",
+    "start": "2018-01-01",
+    "end": "2018-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20190502_-_etats_financiers_exercice_2018_-_btl.pdf",
+  "sha256": "1d0123ec87162b00506fe9b4052a0c5d5db27aee4cbf320d436abc42c9e7ba1e",
+  "sizeBytes": 2271855,
+  "publishedAt": "2019-05-02",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

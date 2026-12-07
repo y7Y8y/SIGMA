@@ -1,0 +1,22 @@
+{
+  "id": "CIEC-FY2012-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "CIEC",
+  "period": {
+    "type": "FY",
+    "start": "2012-01-01",
+    "end": "2012-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20130405_-_efp_-_cie_ci_-_exercice_2012.pdf",
+  "sha256": "a5f497cec080001dcf2c7612df69f86017e8dc8bba59f38d01b6323e1219ddf7",
+  "sizeBytes": 15321,
+  "publishedAt": "2013-04-05",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

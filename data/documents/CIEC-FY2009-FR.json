@@ -1,0 +1,22 @@
+{
+  "id": "CIEC-FY2009-FR",
+  "type": "etats_financiers_annuels",
+  "company": "CIEC",
+  "period": {
+    "type": "FY",
+    "start": "2009-01-01",
+    "end": "2009-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20100429_-_efp_-_cie_ci_-_exercice_2009.pdf",
+  "sha256": "ffe86e02dddcefb35bd9d636c32bcd62f87cbef450839e35d571ed19f6912d96",
+  "sizeBytes": 12841,
+  "publishedAt": "2010-04-29",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

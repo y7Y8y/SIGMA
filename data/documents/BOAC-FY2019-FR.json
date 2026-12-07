@@ -1,0 +1,22 @@
+{
+  "id": "BOAC-FY2019-FR",
+  "type": "etats_financiers_annuels",
+  "company": "BOAC",
+  "period": {
+    "type": "FY",
+    "start": "2019-01-01",
+    "end": "2019-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20200424_-_etats_financiers_exercice_2019_-_bank_of_africa_ci.pdf",
+  "sha256": "367077d13d7bc67231c4614bf104f6618ad0acc14d3177eee4e47f71b1a7fa68",
+  "sizeBytes": 314350,
+  "publishedAt": "2020-04-24",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

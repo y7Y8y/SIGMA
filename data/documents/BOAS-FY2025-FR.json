@@ -1,0 +1,22 @@
+{
+  "id": "BOAS-FY2025-FR",
+  "type": "etats_financiers_annuels",
+  "company": "BOAS",
+  "period": {
+    "type": "FY",
+    "start": "2025-01-01",
+    "end": "2025-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20260317_-_etats_financiers_-_exercice_2025_-_boa_sn.pdf",
+  "sha256": "2f0747f66c10a120de26a26d0d5d260125a80e4a9024dc77dac96e16c6fcfd51",
+  "sizeBytes": 492453,
+  "publishedAt": "2026-03-17",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

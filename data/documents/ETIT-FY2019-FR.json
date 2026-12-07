@@ -1,0 +1,22 @@
+{
+  "id": "ETIT-FY2019-FR",
+  "type": "etats_financiers_annuels",
+  "company": "ETIT",
+  "period": {
+    "type": "FY",
+    "start": "2019-01-01",
+    "end": "2019-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20200323_-_etats_financiers_exercice_2019_-_eti_tg.pdf",
+  "sha256": "aba0049a003d6f1e44405e0ffc5d5ea4c5e2068a8a734e0a8ad29424645f57e5",
+  "sizeBytes": 2872943,
+  "publishedAt": "2020-03-23",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

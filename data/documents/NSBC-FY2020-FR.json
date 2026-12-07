@@ -1,0 +1,22 @@
+{
+  "id": "NSBC-FY2020-FR",
+  "type": "etats_financiers_annuels",
+  "company": "NSBC",
+  "period": {
+    "type": "FY",
+    "start": "2020-01-01",
+    "end": "2020-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20210507_-_etats_financiers_-_exercice_2020_-nsia_banque_ci.pdf",
+  "sha256": "a311aa7725604150abaf8b98aed58fd56b236f098b38e7ced53b549c3cab68fc",
+  "sizeBytes": 1832739,
+  "publishedAt": "2021-05-07",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

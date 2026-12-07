@@ -1,0 +1,22 @@
+{
+  "id": "STBC-FY2025-FR-B",
+  "type": "etats_financiers_annuels",
+  "company": "STBC",
+  "period": {
+    "type": "FY",
+    "start": "2025-01-01",
+    "end": "2025-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20250721_-_etats_financiers_individuels_syscohada_-_sitab_ci_annule_remplace_le_precedent.pdf",
+  "sha256": "6d42f23f0d8cda899297f05fcfef97d70765c8e46fb8c6fb3d2457d971160636",
+  "sizeBytes": 132389,
+  "publishedAt": "2025-07-21",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

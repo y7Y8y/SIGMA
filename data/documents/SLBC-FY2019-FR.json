@@ -1,0 +1,22 @@
+{
+  "id": "SLBC-FY2019-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SLBC",
+  "period": {
+    "type": "FY",
+    "start": "2019-01-01",
+    "end": "2019-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20200911_-_solibra_etats_2019_publication_ago_septembre_2020_002.pdf",
+  "sha256": "924fa626d395e69d9247c630945e65d9035511807f12e243fa416253aedeeac3",
+  "sizeBytes": 10580,
+  "publishedAt": "2020-09-11",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

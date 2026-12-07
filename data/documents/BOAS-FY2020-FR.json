@@ -1,0 +1,22 @@
+{
+  "id": "BOAS-FY2020-FR",
+  "type": "etats_financiers_annuels",
+  "company": "BOAS",
+  "period": {
+    "type": "FY",
+    "start": "2020-01-01",
+    "end": "2020-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20210311_-_etats_financiers_exercice_2020_-_boa_sn.pdf",
+  "sha256": "eb83600a5ab6c89a1994ee9ebe81b11750a3cdcf2e90f9d8c351731bfc239435",
+  "sizeBytes": 1400868,
+  "publishedAt": "2021-03-11",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

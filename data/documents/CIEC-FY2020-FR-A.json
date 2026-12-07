@@ -1,0 +1,22 @@
+{
+  "id": "CIEC-FY2020-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "CIEC",
+  "period": {
+    "type": "FY",
+    "start": "2020-01-01",
+    "end": "2020-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20210604_-_etats_financiers_consolides_ifrs_exercice_2020_-_cie_ci_0.pdf",
+  "sha256": "95213e702675c08d712c4977fe8a91be2644b2b0883d6b4cf27c8f96eb1b2db5",
+  "sizeBytes": 93232,
+  "publishedAt": "2021-06-04",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

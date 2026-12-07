@@ -1,0 +1,22 @@
+{
+  "id": "ETIT-FY2009-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "ETIT",
+  "period": {
+    "type": "FY",
+    "start": "2009-01-01",
+    "end": "2009-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20100430_-_efp_-_ecobank_tg_-_exercice_2009.pdf",
+  "sha256": "1557f760ba7f10c81da230575b7f254f93c8838637dfbae6754af74cc71303d8",
+  "sizeBytes": 169956,
+  "publishedAt": "2010-04-30",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

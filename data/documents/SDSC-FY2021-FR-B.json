@@ -1,0 +1,22 @@
+{
+  "id": "SDSC-FY2021-FR-B",
+  "type": "etats_financiers_annuels",
+  "company": "SDSC",
+  "period": {
+    "type": "FY",
+    "start": "2021-01-01",
+    "end": "2021-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20210701_-_btl_ci_2020_-_comptes_individuels_ifrs_-_rapport_general_des_cac.pdf",
+  "sha256": "4df93e792a25db7b7e6fe69ae48baebf7f570da5dbff1c299fa7a81ecc2ee9a7",
+  "sizeBytes": 727155,
+  "publishedAt": "2021-07-01",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

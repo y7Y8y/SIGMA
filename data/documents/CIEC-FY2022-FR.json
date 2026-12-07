@@ -1,0 +1,22 @@
+{
+  "id": "CIEC-FY2022-FR",
+  "type": "etats_financiers_synthese",
+  "company": "CIEC",
+  "period": {
+    "type": "FY",
+    "start": "2022-01-01",
+    "end": "2022-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/etats_financiers_de_synthese_cie.pdf",
+  "sha256": "0e989ae98d3af27fa9c4dbcb5520570225a8f485edca2df5eff81787bc7e1362",
+  "sizeBytes": 2309940,
+  "publishedAt": "",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

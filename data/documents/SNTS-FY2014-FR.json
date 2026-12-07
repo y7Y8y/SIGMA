@@ -1,0 +1,22 @@
+{
+  "id": "SNTS-FY2014-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SNTS",
+  "period": {
+    "type": "FY",
+    "start": "2014-01-01",
+    "end": "2014-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20150218_-_efc_-_sonatel_sn_-_exercice_2014.pdf",
+  "sha256": "b4e1f2e7ca9ea86d6460af9c632153fbae2977d4bdba6883e35832cbe783d21d",
+  "sizeBytes": 952365,
+  "publishedAt": "2015-02-18",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

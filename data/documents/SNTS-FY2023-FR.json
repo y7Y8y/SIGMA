@@ -1,0 +1,22 @@
+{
+  "id": "SNTS-FY2023-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SNTS",
+  "period": {
+    "type": "FY",
+    "start": "2023-01-01",
+    "end": "2023-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20240222_-_etats_financiers_-_exercice_2023_-_sonatel_sn.pdf",
+  "sha256": "b687360df23964d97c5e912fa96598dbee06cb55ce62f284290633869dca656e",
+  "sizeBytes": 1411165,
+  "publishedAt": "2024-02-22",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

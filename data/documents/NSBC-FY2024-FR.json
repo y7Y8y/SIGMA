@@ -1,0 +1,22 @@
+{
+  "id": "NSBC-FY2024-FR",
+  "type": "etats_financiers_annuels",
+  "company": "NSBC",
+  "period": {
+    "type": "FY",
+    "start": "2024-01-01",
+    "end": "2024-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20250325_-_etats_financiers_certifies_par_les_commissaires_aux_comptes_-_exercice_2024_-_nsia_banque_ci.pdf",
+  "sha256": "b52b131a9707a265554a2173382abba4f7c8d51ed8f2df314cb23479a33010f8",
+  "sizeBytes": 1515738,
+  "publishedAt": "2025-03-25",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

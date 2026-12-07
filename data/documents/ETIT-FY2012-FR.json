@@ -1,0 +1,22 @@
+{
+  "id": "ETIT-FY2012-FR",
+  "type": "etats_financiers_annuels",
+  "company": "ETIT",
+  "period": {
+    "type": "FY",
+    "start": "2012-01-01",
+    "end": "2012-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20130712_-_efa_-_ecobank_tg_-_exercice_2012.pdf",
+  "sha256": "52ad3397b31934a5bb51986c8f6c797f3a887f7be6cb9bf4b315e50c1d82407d",
+  "sizeBytes": 153060,
+  "publishedAt": "2013-07-12",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

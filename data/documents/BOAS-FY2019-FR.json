@@ -1,0 +1,22 @@
+{
+  "id": "BOAS-FY2019-FR",
+  "type": "etats_financiers_annuels",
+  "company": "BOAS",
+  "period": {
+    "type": "FY",
+    "start": "2019-01-01",
+    "end": "2019-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20200512_-_etats_financiers_exercice_2019_-_boa_senegal.pdf",
+  "sha256": "62abd750dd563de6b5aad90a965a6115e6aef79e09b70139e96399b2c07759cb",
+  "sizeBytes": 1371482,
+  "publishedAt": "2020-05-12",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

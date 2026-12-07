@@ -1,0 +1,22 @@
+{
+  "id": "SNTS-FY2025-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "SNTS",
+  "period": {
+    "type": "FY",
+    "start": "2025-01-01",
+    "end": "2025-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20260216_-_etats_financiers_2025_et_attestation_des_cac_-_sonatel_sn.pdf",
+  "sha256": "7adcc2719664c8a1c2294e991fb568b1f23b9fffe0ca7afdb98496cf863306ca",
+  "sizeBytes": 1385999,
+  "publishedAt": "2026-02-16",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "SLBC-FY2022-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SLBC",
+  "period": {
+    "type": "FY",
+    "start": "2022-01-01",
+    "end": "2022-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20230512_-_etats_financiers_exercice_2022_-_solibra_ci.pdf",
+  "sha256": "1ac35f5546c4ae71505ef19b87790325cc03427d96ed2ececbc45f13887cf1f5",
+  "sizeBytes": 32981,
+  "publishedAt": "2023-05-12",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

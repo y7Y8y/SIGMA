@@ -1,0 +1,22 @@
+{
+  "id": "CIEC-FY2022-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "CIEC",
+  "period": {
+    "type": "FY",
+    "start": "2022-01-01",
+    "end": "2022-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20230427_-_etats_financiers_ifrs_exercice_2022_-_cie_ci.pdf",
+  "sha256": "87d3cbdb8e972f269aaeb28f691d5c6b5676c583c7b2030b8305160e0ee0336a",
+  "sizeBytes": 181662,
+  "publishedAt": "2023-04-27",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

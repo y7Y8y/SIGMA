@@ -1,0 +1,22 @@
+{
+  "id": "SGBC-FY2009-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SGBC",
+  "period": {
+    "type": "FY",
+    "start": "2009-01-01",
+    "end": "2009-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20100831_-_efa_-_sgb_ci_-_exercice_2009.pdf",
+  "sha256": "3a02a5ef9627d6289d53587b1bd057ad92f59a2bf3d1e480ca821c8c57999ec7",
+  "sizeBytes": 16067,
+  "publishedAt": "2010-08-31",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

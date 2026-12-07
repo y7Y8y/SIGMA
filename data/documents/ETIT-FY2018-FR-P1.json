@@ -1,0 +1,22 @@
+{
+  "id": "ETIT-FY2018-FR-P1",
+  "type": "etats_financiers_annuels",
+  "company": "ETIT",
+  "period": {
+    "type": "FY",
+    "start": "2018-01-01",
+    "end": "2018-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20190329_-_etats_financiers_2018_-_ecobank_tg_1.pdf",
+  "sha256": "6236dde784b9648b4d96ddf26acea99bb506c31eb4c4807812e7f41a52bd4335",
+  "sizeBytes": 1602099,
+  "publishedAt": "2019-03-29",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "SDSC-FY2008-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SDSC",
+  "period": {
+    "type": "FY",
+    "start": "2008-01-01",
+    "end": "2008-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20090602_-_efp_-_bollore_transport_logistics_ci_-_exercice_2008_sda_ci.pdf",
+  "sha256": "51af395ef3e2c2836e1cf5751507d6f5b9a5265475f61e9ccb861faa9f855df3",
+  "sizeBytes": 88766,
+  "publishedAt": "2009-06-02",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

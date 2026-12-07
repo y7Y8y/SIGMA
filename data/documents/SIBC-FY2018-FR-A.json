@@ -1,0 +1,22 @@
+{
+  "id": "SIBC-FY2018-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "SIBC",
+  "period": {
+    "type": "FY",
+    "start": "2018-01-01",
+    "end": "2018-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20190415_-_etats_financiers_exercice_2018_-_sib_ci_annule_et_remplace_celui_du_12-04-2019.pdf",
+  "sha256": "ce6d1a4d35c6aaa450ef99b6bcd4884bbd446e2c263c3d36a3898aea3bb80583",
+  "sizeBytes": 1291686,
+  "publishedAt": "2019-04-15",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

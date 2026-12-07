@@ -1,0 +1,22 @@
+{
+  "id": "SLBC-FY2014-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SLBC",
+  "period": {
+    "type": "FY",
+    "start": "2014-01-01",
+    "end": "2014-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20150603_-_efp_-_solibra_ci_-_exercice_2014.pdf",
+  "sha256": "ecbddae1e01372830ceb47b33e2e250bcd4a182694eb885f3ba06e5b8a6335d1",
+  "sizeBytes": 71227,
+  "publishedAt": "2015-06-03",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "CIEC-FY2005-FR",
+  "type": "etats_financiers_annuels",
+  "company": "CIEC",
+  "period": {
+    "type": "FY",
+    "start": "2005-01-01",
+    "end": "2005-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20090915_-_efp_-_cie_ci_-_exercice_2005.pdf",
+  "sha256": "5a2032806d5878c4001245df9142b29359094bd0d9248d7ff9b4cfb03de98e0e",
+  "sizeBytes": 12746,
+  "publishedAt": "2009-09-15",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

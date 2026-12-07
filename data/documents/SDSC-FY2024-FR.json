@@ -1,0 +1,22 @@
+{
+  "id": "SDSC-FY2024-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SDSC",
+  "period": {
+    "type": "FY",
+    "start": "2024-01-01",
+    "end": "2024-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20250829_-_etats_financiers_et_rapport_des_cac_-_exercice_2024_-_africa_global_logistics_ci.pdf",
+  "sha256": "f93a16cd99855f59e83061a3bce6881a275913273737c69825b8ea42bee2d485",
+  "sizeBytes": 15336451,
+  "publishedAt": "2025-08-29",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

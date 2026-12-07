@@ -1,0 +1,22 @@
+{
+  "id": "SDSC-FY2016-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SDSC",
+  "period": {
+    "type": "FY",
+    "start": "2016-01-01",
+    "end": "2016-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20170428-etats_financier_exercice_2016-_bollore.pdf",
+  "sha256": "e22928dc4db82a65b2e86594e4f63ad82e890949ff1d2721e5f2a58cf6182612",
+  "sizeBytes": 208296,
+  "publishedAt": "",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

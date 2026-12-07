@@ -1,0 +1,22 @@
+{
+  "id": "ORAC-FY2023-FR",
+  "type": "etats_financiers_annuels",
+  "company": "ORAC",
+  "period": {
+    "type": "FY",
+    "start": "2023-01-01",
+    "end": "2023-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20240221_-_resultats_financiers_consolides_2023_-_orange_ci.pdf",
+  "sha256": "87666ebc525670272c36c8d9c0f831cfafe326c0536aa957e7da20e863ba105c",
+  "sizeBytes": 924646,
+  "publishedAt": "2024-02-21",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

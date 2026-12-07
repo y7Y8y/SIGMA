@@ -1,0 +1,22 @@
+{
+  "id": "CIEC-FY2003-FR",
+  "type": "etats_financiers_annuels",
+  "company": "CIEC",
+  "period": {
+    "type": "FY",
+    "start": "2003-01-01",
+    "end": "2003-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20090915_-_efa_-_cie_ci_-_exercice_2003.pdf",
+  "sha256": "0dd1dce80483c60ccf2464553419c17fd11c897f7d52fcf2f1a78bd2313a25bb",
+  "sizeBytes": 60968,
+  "publishedAt": "2009-09-15",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

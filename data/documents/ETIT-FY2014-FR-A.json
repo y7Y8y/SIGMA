@@ -1,0 +1,22 @@
+{
+  "id": "ETIT-FY2014-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "ETIT",
+  "period": {
+    "type": "FY",
+    "start": "2014-01-01",
+    "end": "2014-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20150420_-_efp_-_ecobank_tg_-_exercice_2014.pdf",
+  "sha256": "ade8d7d93f302112487f3230953a9131e5fdc451b7ff7289dae359782fc23873",
+  "sizeBytes": 398644,
+  "publishedAt": "2015-04-20",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

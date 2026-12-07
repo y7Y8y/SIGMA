@@ -1,0 +1,22 @@
+{
+  "id": "SGBC-FY2016-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SGBC",
+  "period": {
+    "type": "FY",
+    "start": "2016-01-01",
+    "end": "2016-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20170425-_etats_financier_exercice_2016-_sgbci.pdf",
+  "sha256": "aa346039c477cd5188b1e7950e719acb45334cd95f8137eb1788d0b34dc924b6",
+  "sizeBytes": 379833,
+  "publishedAt": "",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

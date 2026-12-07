@@ -1,0 +1,22 @@
+{
+  "id": "CIEC-FY2014-FR",
+  "type": "etats_financiers_annuels",
+  "company": "CIEC",
+  "period": {
+    "type": "FY",
+    "start": "2014-01-01",
+    "end": "2014-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20150310_-_efp_-_cie_ci_-_exercice_2014.pdf",
+  "sha256": "f4269be8d85da997b03c96150524c9337c383e437383f3e7a2f19eedd117ff6f",
+  "sizeBytes": 23939,
+  "publishedAt": "2015-03-10",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

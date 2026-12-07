@@ -1,0 +1,22 @@
+{
+  "id": "SNTS-FY2004-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "SNTS",
+  "period": {
+    "type": "FY",
+    "start": "2004-01-01",
+    "end": "2004-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20050429_-_efp_-_sonatel_sn_-_exercice_2004_0.pdf",
+  "sha256": "10a395d4879ecd10be69de5405b67a42682e09b54e71ca074abafe382c291a09",
+  "sizeBytes": 126208,
+  "publishedAt": "2005-04-29",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "SDSC-FY2011-FR-C",
+  "type": "etats_financiers_annuels",
+  "company": "SDSC",
+  "period": {
+    "type": "FY",
+    "start": "2011-01-01",
+    "end": "2011-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20110730_-_efa_-_bollore_transport_logistics_ci_-_exercice_2011.pdf",
+  "sha256": "55eb13cedef0c8a2a17e8421dc238270f6f8a5f1c244dcf61be30c2fdb512b63",
+  "sizeBytes": 30535,
+  "publishedAt": "2011-07-30",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

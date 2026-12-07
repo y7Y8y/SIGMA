@@ -1,0 +1,22 @@
+{
+  "id": "SNTS-FY2007-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SNTS",
+  "period": {
+    "type": "FY",
+    "start": "2007-01-01",
+    "end": "2007-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20080313_-_efp_-_sonatel_sn_-_exercice_2007.pdf",
+  "sha256": "6475f80aebe58bbeb620e93d004cafe9f652ebe9752be0264c1b67f6d50767a1",
+  "sizeBytes": 88672,
+  "publishedAt": "2008-03-13",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

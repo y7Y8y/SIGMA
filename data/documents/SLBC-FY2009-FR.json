@@ -1,0 +1,22 @@
+{
+  "id": "SLBC-FY2009-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SLBC",
+  "period": {
+    "type": "FY",
+    "start": "2009-01-01",
+    "end": "2009-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20101015_-_efa_-_solibra_ci_-_exercice_2009.pdf",
+  "sha256": "bcfad1e8b4eabf809ca067d974e59149d306929e6a29da6fb64be4665bee806f",
+  "sizeBytes": 83219,
+  "publishedAt": "2010-10-15",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

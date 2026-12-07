@@ -1,0 +1,22 @@
+{
+  "id": "NSBC-FY2021-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "NSBC",
+  "period": {
+    "type": "FY",
+    "start": "2021-01-01",
+    "end": "2021-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20220401_-_etats_financiers_exercice_2021_-_nsia_banque_ci.pdf",
+  "sha256": "14c973172307e8e20ecadde4d566f5a871bd957f43349c8c1137f6bd2b593858",
+  "sizeBytes": 1793625,
+  "publishedAt": "2022-04-01",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

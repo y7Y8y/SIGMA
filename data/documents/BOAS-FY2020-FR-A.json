@@ -1,0 +1,22 @@
+{
+  "id": "BOAS-FY2020-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "BOAS",
+  "period": {
+    "type": "FY",
+    "start": "2020-01-01",
+    "end": "2020-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20200602_-_rapport_de_lassemblee_generale_ordinaire_et_etats_financiers_certifies_et_approuves_-_boa_sn.pdf",
+  "sha256": "77d68120e0bb971cf0003bc609b481efe81f1b2a8aa8ffa277e7dff8c3bad519",
+  "sizeBytes": 1545541,
+  "publishedAt": "2020-06-02",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

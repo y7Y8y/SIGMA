@@ -1,0 +1,22 @@
+{
+  "id": "CIEC-FY2010-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "CIEC",
+  "period": {
+    "type": "FY",
+    "start": "2010-01-01",
+    "end": "2010-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20110526_-_efp_-_cie_ci_-_exercice_2010.pdf",
+  "sha256": "3256a273f8ef6204b5c74bb5dbf4e6f07ef82376db3bc41f12f6dd5a8305b43f",
+  "sizeBytes": 15686,
+  "publishedAt": "2011-05-26",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

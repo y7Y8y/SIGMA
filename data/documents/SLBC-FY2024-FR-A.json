@@ -1,0 +1,22 @@
+{
+  "id": "SLBC-FY2024-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "SLBC",
+  "period": {
+    "type": "FY",
+    "start": "2024-01-01",
+    "end": "2024-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20250509_-_erratum_-_avis_de_convocation_-_assemblee_generale_ordinaire_-_solibra_ci_1.pdf",
+  "sha256": "cba6fd5288bc003b552ede5410c6743716800b526201b9eb4c147485b17602f3",
+  "sizeBytes": 155186,
+  "publishedAt": "2025-05-09",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

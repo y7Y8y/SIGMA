@@ -1,0 +1,22 @@
+{
+  "id": "ETIT-FY2006-FR",
+  "type": "etats_financiers_annuels",
+  "company": "ETIT",
+  "period": {
+    "type": "FY",
+    "start": "2006-01-01",
+    "end": "2006-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20090915_-_efp_-_ecobank_tg_-_exercice_2006.pdf",
+  "sha256": "d16628cc661dfd5d7ed50b85ab823f76fff9a1880103d215541dfc67a6f7fc4c",
+  "sizeBytes": 161614,
+  "publishedAt": "2009-09-15",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

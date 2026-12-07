@@ -1,0 +1,22 @@
+{
+  "id": "ECOC-FY2020-FR",
+  "type": "etats_financiers_annuels",
+  "company": "ECOC",
+  "period": {
+    "type": "FY",
+    "start": "2020-01-01",
+    "end": "2020-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20210324_-_etats_financiers_exercice_2020_-_ecobank_ci.pdf",
+  "sha256": "a23f889d80329e172f48bfa7e418756c3e09879d081e9735be9b1558e35f21e6",
+  "sizeBytes": 260969,
+  "publishedAt": "2021-03-24",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

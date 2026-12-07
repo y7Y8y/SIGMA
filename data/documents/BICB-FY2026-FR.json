@@ -1,0 +1,22 @@
+{
+  "id": "BICB-FY2026-FR",
+  "type": "etats_financiers_annuels",
+  "company": "BICB",
+  "period": {
+    "type": "FY",
+    "start": "2026-01-01",
+    "end": "2026-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20260921_-_rapport_dactivites_et_etats_financiers_ifrs_-_1er_semestre_2026_-_biic_bn.pdf",
+  "sha256": "7f35bd7b74cfb4c78aec91b4921683c5a3ea934402d4f6618fa3efb4f8b2148f",
+  "sizeBytes": 1224529,
+  "publishedAt": "2026-09-21",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

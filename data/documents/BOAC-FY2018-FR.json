@@ -1,0 +1,22 @@
+{
+  "id": "BOAC-FY2018-FR",
+  "type": "etats_financiers_annuels",
+  "company": "BOAC",
+  "period": {
+    "type": "FY",
+    "start": "2018-01-01",
+    "end": "2018-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20190329_-_boaci_-_etats_financiers_2018_provisoires.pdf",
+  "sha256": "00cfe7db4b09fa131a19a297c251cf6f373efc8242b20e75f5dbf648203d68b1",
+  "sizeBytes": 382381,
+  "publishedAt": "2019-03-29",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

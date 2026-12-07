@@ -1,0 +1,22 @@
+{
+  "id": "ORAC-FY2025-FR",
+  "type": "etats_financiers_annuels",
+  "company": "ORAC",
+  "period": {
+    "type": "FY",
+    "start": "2025-01-01",
+    "end": "2025-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20260608_-_etats_financiers_approuves_-_exercice_2025_-_orange_ci.pdf",
+  "sha256": "29b2f803402875999a4b3d12a6cc0044976914c28aec5e184018e5844f5e703c",
+  "sizeBytes": 546549,
+  "publishedAt": "2026-06-08",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

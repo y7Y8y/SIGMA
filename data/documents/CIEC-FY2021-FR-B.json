@@ -1,0 +1,22 @@
+{
+  "id": "CIEC-FY2021-FR-B",
+  "type": "etats_financiers_annuels",
+  "company": "CIEC",
+  "period": {
+    "type": "FY",
+    "start": "2021-01-01",
+    "end": "2021-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20220429_-_etats_financiers_syscohada_exercice_2021_-_cie.pdf",
+  "sha256": "ec4d03eec17bf74f72c27eba1a47366a670ed5e9d14b26e811e57156b6e60024",
+  "sizeBytes": 79126,
+  "publishedAt": "2022-04-29",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

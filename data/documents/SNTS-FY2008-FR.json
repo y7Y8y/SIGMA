@@ -1,0 +1,22 @@
+{
+  "id": "SNTS-FY2008-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SNTS",
+  "period": {
+    "type": "FY",
+    "start": "2008-01-01",
+    "end": "2008-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20090320_-_efa_-_sonatel_sn_-_exercice_2008.pdf",
+  "sha256": "9256bed45e863c0a61f7c09444d3bdcf438039eb4c4dfabd2064b3fe31011402",
+  "sizeBytes": 1622242,
+  "publishedAt": "2009-03-20",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

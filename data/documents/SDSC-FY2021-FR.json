@@ -1,0 +1,22 @@
+{
+  "id": "SDSC-FY2021-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SDSC",
+  "period": {
+    "type": "FY",
+    "start": "2021-01-01",
+    "end": "2021-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20220427_-_etats_financiers_exercice_2021_-_bollore_transport_logistics_ci.pdf",
+  "sha256": "cd032bd08f6a4c88d12bbcef297385e9c29f696a130cc1b038c8c072e0e9ee46",
+  "sizeBytes": 2446591,
+  "publishedAt": "2022-04-27",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

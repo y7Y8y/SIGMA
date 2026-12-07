@@ -1,0 +1,22 @@
+{
+  "id": "BOAC-FY2023-FR",
+  "type": "etats_financiers_annuels",
+  "company": "BOAC",
+  "period": {
+    "type": "FY",
+    "start": "2023-01-01",
+    "end": "2023-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20240314_-_etats_financiers_-_exercice_2023_-_boa_ci.pdf",
+  "sha256": "1ba814aa3947cb1dd28a70805e337f4a635d15e3c4c783d00a9817332612ac5d",
+  "sizeBytes": 231112,
+  "publishedAt": "2024-03-14",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

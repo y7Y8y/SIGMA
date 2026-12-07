@@ -1,0 +1,22 @@
+{
+  "id": "CIEC-FY2018-FR",
+  "type": "etats_financiers_annuels",
+  "company": "CIEC",
+  "period": {
+    "type": "FY",
+    "start": "2018-01-01",
+    "end": "2018-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20190524_-_etats_financiers_exercice_2018_-_cie_ci_v2.pdf",
+  "sha256": "495978b19c8c1ce547a86a7bcc76eea9481276736c39e3fbaf5716aa954add21",
+  "sizeBytes": 459506,
+  "publishedAt": "2019-05-24",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

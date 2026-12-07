@@ -1,0 +1,22 @@
+{
+  "id": "SNTS-FY2009-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SNTS",
+  "period": {
+    "type": "FY",
+    "start": "2009-01-01",
+    "end": "2009-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20100225_-_efp_-_sonatel_sn_-_exercice_2009.pdf",
+  "sha256": "1bf4a31ff3d476106bfad4c1b6b8e54ad933068e8220f691d69693cec7ed415b",
+  "sizeBytes": 529548,
+  "publishedAt": "2010-02-25",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

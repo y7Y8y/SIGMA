@@ -1,0 +1,22 @@
+{
+  "id": "BOAS-FY2016-FR",
+  "type": "etats_financiers_annuels",
+  "company": "BOAS",
+  "period": {
+    "type": "FY",
+    "start": "2016-01-01",
+    "end": "2016-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20170321_-_etats_financiers_exercice_2016_-_boa_senegal.pdf",
+  "sha256": "2902d1ed5b325d5a761eee1a1fb05561b640293e28b0980a32b3476b6310f437",
+  "sizeBytes": 28456,
+  "publishedAt": "2017-03-21",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

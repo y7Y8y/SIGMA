@@ -1,0 +1,22 @@
+{
+  "id": "ETIT-FY2010-FR",
+  "type": "etats_financiers_annuels",
+  "company": "ETIT",
+  "period": {
+    "type": "FY",
+    "start": "2010-01-01",
+    "end": "2010-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20110810_-_efa_-_ecobank_tg_-_exercice_2010.pdf",
+  "sha256": "1c3b4d3dd10ca071d95f59086ded54eb8ddf473b0ff7da306aa06147034e62b0",
+  "sizeBytes": 169596,
+  "publishedAt": "2011-08-10",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}
