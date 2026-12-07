@@ -1,0 +1,234 @@
+{
+  "company": "SNTS",
+  "year": 2024,
+  "period": {
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "type": "FY"
+  },
+  "document": "SNTS-FY2024-FR",
+  "extraction": {
+    "tool": "pipeline/geometry.py",
+    "engine": "geometry (pymupdf/pdfplumber) + exercices par tokens d'années + checks R1 + confiance",
+    "date": "2026-12-07",
+    "rate": "80%",
+    "found": 8,
+    "total": 10,
+    "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)"
+  },
+  "values": [
+    {
+      "id": "SNTS-revenue-2024",
+      "concept": "revenue",
+      "value": 1776443,
+      "unit": "M XOF",
+      "priorYear": 1620701,
+      "sourceRef": {
+        "page": 25
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SNTS-operating-result-2024",
+      "concept": "operating_result",
+      "value": 619524,
+      "unit": "M XOF",
+      "priorYear": 515709,
+      "sourceRef": {
+        "page": 25
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SNTS-net-income-consolidated-2024",
+      "concept": "net_income_consolidated",
+      "value": 393662,
+      "unit": "M XOF",
+      "priorYear": 331748,
+      "sourceRef": {
+        "page": 26
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SNTS-net-income-parent-2024",
+      "concept": "net_income_parent",
+      "value": 328750,
+      "unit": "M XOF",
+      "priorYear": 279448,
+      "sourceRef": {
+        "page": 25
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SNTS-equity-total-2024",
+      "concept": "equity_total",
+      "value": 1274638,
+      "unit": "M XOF",
+      "priorYear": 1065724,
+      "sourceRef": {
+        "page": 28
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SNTS-equity-parent-2024",
+      "concept": "equity_parent",
+      "value": 1050347,
+      "unit": "M XOF",
+      "priorYear": 879511,
+      "sourceRef": {
+        "page": 28
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SNTS-total-assets-2024",
+      "concept": "total_assets",
+      "value": 3105287,
+      "unit": "M XOF",
+      "priorYear": 2573858,
+      "sourceRef": {
+        "page": 28
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SNTS-share-capital-2024",
+      "concept": "share_capital",
+      "value": 50000,
+      "unit": "M XOF",
+      "priorYear": 50000,
+      "sourceRef": {
+        "page": 28
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    }
+  ],
+  "notEvaluated": [
+    {
+      "id": "SNTS-eps-basic-2024",
+      "concept": "earnings_per_share_basic",
+      "status": "non évalué",
+      "reason": "libellé 'earnings_per_share_basic' absent des états du document"
+    },
+    {
+      "id": "SNTS-dps-gross-2024",
+      "concept": "dividend_per_share_gross_proposed",
+      "status": "non évalué",
+      "reason": "libellé 'dividend_per_share_gross_proposed' absent des états du document"
+    }
+  ],
+  "notes": [
+    "Écart inter-documents documenté (crosscheck-SNTS.md) : cette ligne operating_result imprime 619 524 (p.25) alors que le comparatif du document FY2025 indique 619 523 (p.20) — les deux PDF officiels diffèrent ; convention proposée : le document le plus récent prévaut en comparatif.",
+    "Exercices 2024 et 2023 attribués par tokens d'années ; le document présente 3 colonnes (2024 | 2023 | 2022).",
+    "Convention de page : sourceRef.page = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document peut différer.",
+    "Valeur principale en millions FCFA (= M XOF) ; valueUsd en milliers $EU quand le document fournit les deux monnaies.",
+    "Exercices attribués aux colonnes par les tokens d'années de la page (ordre 2024|2025 ou 2025|2024 géré) ; repli sur la position des colonnes si aucune année détectée."
+  ]
+}

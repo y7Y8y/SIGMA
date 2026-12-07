@@ -1,6 +1,6 @@
 # Rapport d'extraction géométrique — SLBC-FY2025-FR
 
-Date : 2026-12-06 — outil : `pipeline/geometry.py` — **taux : 75% (6/8)**
+Date : 2026-12-07 — outil : `pipeline/geometry.py` — **taux : 75% (6/8)**
 
 | Concept | Valeur | Unité | USD | Page | Confiance | Checks |
 |---|---|---|---|---|---|---|
@@ -22,4 +22,4 @@ Ouvrir le PDF original (SLBC-FY2025-FR, empreinte dans `data/documents/SLBC-FY20
 
 Convention : « Page » = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document peut différer (couverture non numérotée).
 
-> Vérification humaine effectuée par le propriétaire le 2026-12-06 : toutes les valeurs conformes au PDF original, réserve `agent_extracted` levée (`human_verified`).
+> Vérification humaine effectuée par propriétaire le 2026-12-06 : revue des 6 valeurs contre le PDF original (brvm.org), page 1 — toutes conformes, réserve `agent_extracted` levée (`human_verified`).

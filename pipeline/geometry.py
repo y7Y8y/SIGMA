@@ -372,7 +372,20 @@ SLBC_SPECS = [
     ConceptSpec("SLBC-dps-gross-proposed", "dividend_per_share_gross_proposed", r"dividende", "XOF/share", kind="eps"),
 ]
 
-SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS}
+SNTS_SPECS = [
+    ConceptSpec("SNTS-revenue", "revenue", r"Chiffre d['’]affaires", "M XOF"),
+    ConceptSpec("SNTS-operating-result", "operating_result", r"R[ée]sultat d['’]exploitation", "M XOF"),
+    ConceptSpec("SNTS-net-income-consolidated", "net_income_consolidated", r"R[ée]sultat net de l['’]ensemble consolid[ée]", "M XOF"),
+    ConceptSpec("SNTS-net-income-parent", "net_income_parent", r"maison m[èe]re", "M XOF"),
+    ConceptSpec("SNTS-eps-basic", "earnings_per_share_basic", r"par actions", "XOF/share", kind="eps"),
+    ConceptSpec("SNTS-equity-total", "equity_total", r"Total capitaux propres", "M XOF"),
+    ConceptSpec("SNTS-equity-parent", "equity_parent", r"Capitaux propres attribuables aux propri[ée]taires de la soci[ée]t[ée] m[èe]re", "M XOF"),
+    ConceptSpec("SNTS-total-assets", "total_assets", r"Total du passif et des capitaux propres", "M XOF"),
+    ConceptSpec("SNTS-share-capital", "share_capital", r"^Capital social", "M XOF"),
+    ConceptSpec("SNTS-dps-gross", "dividend_per_share_gross_proposed", r"dividende", "XOF/share", kind="eps"),
+]
+
+SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS}
 
 
 def iter_pages(pdf_path: Path, backend: str = "pymupdf"):
@@ -498,9 +511,26 @@ def main() -> None:
             "Exercices attribués aux colonnes par les tokens d'années de la page (ordre 2024|2025 ou 2025|2024 géré) ; repli sur la position des colonnes si aucune année détectée.",
         ],
     }
+
     out_dir = ROOT / "data" / "statements" / args.company
     out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / f"{args.year}.json").write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n")
+    out_path = out_dir / f"{args.year}.json"
+
+    existing = None
+    if out_path.exists():
+        try:
+            existing = json.loads(out_path.read_text())
+        except json.JSONDecodeError:
+            existing = None
+
+    if existing:
+        prev = existing.get("extraction", {}).get("verification")
+        if isinstance(prev, dict) and prev.get("status") == "human_verified" and existing.get("values") == values:
+            record["extraction"]["verification"] = prev
+        prev_notes = existing.get("notes", [])
+        record["notes"] = prev_notes + [n for n in record["notes"] if n not in prev_notes]
+
+    out_path.write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n")
 
     lines = [
         f"# Rapport d'extraction géométrique — {args.doc_id}",
@@ -531,6 +561,12 @@ def main() -> None:
         "",
         "Convention : « Page » = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document peut différer (couverture non numérotée).",
     ]
+    if isinstance(record["extraction"]["verification"], dict):
+        v = record["extraction"]["verification"]
+        lines += [
+            "",
+            f"> Vérification humaine effectuée par {v.get('verifier', 'propriétaire')} le {v.get('date', now)} : {v.get('method', 'valeurs conformes')}, réserve `agent_extracted` levée (`human_verified`).",
+        ]
     report = ROOT / "data" / "extraction-reports" / f"{args.doc_id}.md"
     report.parent.mkdir(parents=True, exist_ok=True)
     report.write_text("\n".join(lines) + "\n")
