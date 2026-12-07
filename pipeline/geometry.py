@@ -64,7 +64,7 @@ def usable_number(token: str) -> bool:
     return len(digits) >= 3
 
 
-HEADER_YEAR = re.compile(r"^(?:dec|d[ée]c)[.\-]*(\d{4}|\d{2})$", re.IGNORECASE)
+HEADER_YEAR = re.compile(r"^(?:dec|d[ée]c|31/12)[.\-/]*(\d{4}|\d{2})$", re.IGNORECASE)
 
 
 def year_words_of(words: list[dict]) -> list[dict]:
@@ -127,12 +127,17 @@ def _extend_partial(prev_text: str, next_text: str) -> bool:
 
 
 def merge_number_tokens(words: list[dict]) -> list[dict]:
-    """Repare les nombres coupes par l'extracteur : premier chiffre isole, ou milliers separees par une espace."""
+    """Repare les nombres coupes par l'extracteur : premier chiffre isole, milliers separees
+    par une espace, ou signe moins detache a gauche du montant (convention SYSCOHADA)."""
     merged = []
     for w in sorted(words, key=lambda w: w["x0"]):
         if merged:
             prev = merged[-1]
             gap = w["x0"] - prev["x1"]
+            if gap < 40 and prev["text"] == "-" and NUM_TOKEN.match(w["text"]):
+                prev["text"] = "-" + w["text"]
+                prev["x0"], prev["x1"] = w["x0"], w["x1"]
+                continue
             if gap < 6 and _extend_partial(prev["text"], w["text"]):
                 sep = " " if PARTIAL_THOUSANDS.match(prev["text"]) and DIGIT_GROUP.match(w["text"]) else ""
                 prev["text"] = prev["text"] + sep + w["text"]
@@ -181,7 +186,7 @@ def detect_columns(page: PageGeometry) -> None:
         median_gap = statistics.median((b - a for a, b in zip(xs, xs[1:]))) or 1.0
         bounds = [float("-inf")]
         for a, b in zip(xs, xs[1:]):
-            if b - a > max(median_gap * 6, 40):
+            if b - a > max(median_gap * 6, 20):
                 bounds.append((a + b) / 2)
         bounds.append(float("inf"))
     for lo, hi in zip(bounds, bounds[1:]):
@@ -450,7 +455,19 @@ SGBC_SPECS = [
     ConceptSpec("SGBC-dps-gross-proposed", "dividend_per_share_gross_proposed", r"dividende brut par action", "XOF/share", kind="eps"),
 ]
 
-SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS}
+BOAC_SPECS = [
+    ConceptSpec("BOAC-revenue", "revenue", r"produit net bancaire", "M XOF"),
+    ConceptSpec("BOAC-operating-result", "operating_result", r"r[ée]sultat d['’]exploitation", "M XOF"),
+    ConceptSpec("BOAC-profit-before-tax", "profit_before_tax", r"r[ée]sultat avant imp[ôo]t", "M XOF"),
+    ConceptSpec("BOAC-tax", "income_tax", r"imp[ôo]ts? sur les b[ée]n[ée]fices", "M XOF"),
+    ConceptSpec("BOAC-net-income", "net_income", r"r[ée]sultat net\b", "M XOF"),
+    ConceptSpec("BOAC-equity-total", "equity_total", r"capitaux propres et ressources assimil[ée]es", "M XOF"),
+    ConceptSpec("BOAC-total-assets", "total_assets", r"^total\b", "M XOF"),
+    ConceptSpec("BOAC-total-liabilities", "total_liabilities", r"^total\b", "M XOF", check_only=True),
+    ConceptSpec("BOAC-share-capital", "share_capital", r"capital souscrit", "M XOF"),
+]
+
+SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS}
 
 
 def iter_pages(pdf_path: Path, backend: str = "pymupdf"):
