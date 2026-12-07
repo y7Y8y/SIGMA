@@ -1,0 +1,42 @@
+# Registre des seuils (REQ-FIN-002, RISQ-001)
+# Toute valeur utilisée pour produire une conclusion doit être inscrite ici avec son statut de calibration.
+# Statuts : calibrated (justifiée et arbitrée par le propriétaire) | provisional (usage en surveillance seulement) | to-calibrate
+- id: SEUIL-UNIV-001
+  parameter: coreCoverage
+  value: 0.8
+  scope: "Taille du cœur d'univers"
+  rationale: "Plus petit ensemble de titres actifs couvrant >= 80 % des volumes du marché ; au-delà, exécution d'une position plus coûteuse qu'elle ne rapporte (DEC-008)."
+  status: calibrated
+  date: 2026-12-07
+
+- id: SEUIL-UNIV-002
+  parameter: maxZeroVolumeRatio
+  value: 0.1
+  scope: "Déclassement inactive"
+  rationale: "Plus de 10 % de séances sans transaction sur la fenêtre = illiquide pour un investisseur seul (docs/univers-policy.md)."
+  status: provisional
+  date: 2026-12-06
+
+- id: SEUIL-UNIV-003
+  parameter: minWindowSessions
+  value: 40
+  scope: "Déclassement inactive"
+  rationale: "Historique minimal sur la fenêtre de mesure de liquidité."
+  status: provisional
+  date: 2026-12-06
+
+- id: SEUIL-UNIV-004
+  parameter: maxLastSessionAgeDays
+  value: 30
+  scope: "Déclassement inactive (fraîcheur)"
+  rationale: "Titre non négocié depuis 30 jours = décoté/suspendu ou source périmée — alerte affichée, jamais deviné (a déclenché l'alerte RISQ-006 du 2026-12-07)."
+  status: provisional
+  date: 2026-12-06
+
+- id: SEUIL-UNIV-005
+  parameter: windowSessions
+  value: 63
+  scope: "Fenêtre de mesure de liquidité"
+  rationale: "Environ 3 mois de séances BRVM (pipeline/liquidity.py)."
+  status: provisional
+  date: 2026-12-06

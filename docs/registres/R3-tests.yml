@@ -43,8 +43,8 @@
 
 - id: TEST-UNIV-001
   requirement: REQ-UNIV-001
-  what: "Classification d'univers : taille/ordre du core, déclassement zéro-volume > 10 %, staleness > 30 j, historique < 40 séances, données manquantes jamais devinées, tri par médiane."
-  how: "Vitest — engines/tests/universe.test.ts (6 cas)"
+  what: "Classification d'univers : cœur = plus petit ensemble de titres actifs couvrant ≥ 80 % des volumes du marché (un titre dominant forme le cœur seul, aucun volume = cœur vide, cible paramétrable), déclassement zéro-volume > 10 %, staleness > 30 j, historique < 40 séances, données manquantes jamais devinées, tri par médiane."
+  how: "Vitest — engines/tests/universe.test.ts (8 cas) ; application aux 49 titres réels → data/referential/universe-classification.json (source de liquidité arrêtée au 2026-10-28 : tout le marché classé inactive par fraîcheur — reflet de la source, pas du marché ; aucune dérivation du core avant recoupement officiel, RISQ-006)."
   status: executed-passed
 
 - id: TEST-GEO-001
