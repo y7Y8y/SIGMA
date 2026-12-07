@@ -178,6 +178,10 @@ def detect_columns(page: PageGeometry) -> None:
     currency_words = [w for w in page.header_words if w["text"] in CURRENCY_WORDS]
     unit_words = [w for w in page.header_words if w["text"] in UNIT_WORDS]
     expected = len(currency_words)
+    if expected >= 2:
+        centers = [(w["x0"] + w["x1"]) / 2 for w in currency_words]
+        if max(centers) - min(centers) <= 150:
+            expected = 0
     if expected >= 2 and len(xs) >= expected:
         gaps = [(xs[i + 1] - xs[i], i) for i in range(len(xs) - 1)]
         splits = sorted(i for g, i in sorted(gaps, reverse=True)[: expected - 1])
@@ -467,7 +471,20 @@ BOAC_SPECS = [
     ConceptSpec("BOAC-share-capital", "share_capital", r"capital souscrit", "M XOF"),
 ]
 
-SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS}
+SIBC_SPECS = [
+    ConceptSpec("SIBC-revenue", "revenue", r"produit net bancaire", "M XOF"),
+    ConceptSpec("SIBC-operating-result", "operating_result", r"^(?!.*total).*r[ée]sultat d['’]exploitation", "M XOF"),
+    ConceptSpec("SIBC-profit-before-tax", "profit_before_tax", r"r[ée]sultat avant imp[ôo]t", "M XOF"),
+    ConceptSpec("SIBC-tax", "income_tax", r"imp[ôo]ts? sur les b[ée]n[ée]fices", "M XOF"),
+    ConceptSpec("SIBC-net-income", "net_income", r"r[ée]sultat net\b", "M XOF"),
+    ConceptSpec("SIBC-equity-total", "equity_total", r"capitaux propres et ressources assimil[ée]es", "M XOF"),
+    ConceptSpec("SIBC-total-assets", "total_assets", r"^total actif", "M XOF"),
+    ConceptSpec("SIBC-total-liabilities", "total_liabilities", r"^total passif", "M XOF", check_only=True),
+    ConceptSpec("SIBC-share-capital", "share_capital", r"capital souscrit", "M XOF"),
+    ConceptSpec("SIBC-dps-gross-proposed", "dividend_per_share_gross_proposed", r"dividende", "XOF/share", kind="eps"),
+]
+
+SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS, "SIBC": SIBC_SPECS}
 
 
 def iter_pages(pdf_path: Path, backend: str = "pymupdf"):
