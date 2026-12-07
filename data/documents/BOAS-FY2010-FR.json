@@ -1,0 +1,22 @@
+{
+  "id": "BOAS-FY2010-FR",
+  "type": "etats_financiers_annuels",
+  "company": "BOAS",
+  "period": {
+    "type": "FY",
+    "start": "2010-01-01",
+    "end": "2010-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20111011_-_efp_-_bank_of_africa_sn_-_exercice_2010.pdf",
+  "sha256": "158992ac2c1d675151e2c7b368c0a83688245923f54500444452a419ba17f14a",
+  "sizeBytes": 1271918,
+  "publishedAt": "2011-10-11",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

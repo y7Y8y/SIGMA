@@ -1,0 +1,22 @@
+{
+  "id": "SDSC-FY2019-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "SDSC",
+  "period": {
+    "type": "FY",
+    "start": "2019-01-01",
+    "end": "2019-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20201028_-_etats_financiers_exercice_2019_-_comptes_individuels_-_bollore_transport_logistics.pdf",
+  "sha256": "f1c98143ad2c815c0fb8ace7707114785b3e60a3b1279b48386edab9c7016153",
+  "sizeBytes": 693698,
+  "publishedAt": "2020-10-28",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

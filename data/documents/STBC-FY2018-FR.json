@@ -1,0 +1,22 @@
+{
+  "id": "STBC-FY2018-FR",
+  "type": "etats_financiers_annuels",
+  "company": "STBC",
+  "period": {
+    "type": "FY",
+    "start": "2018-01-01",
+    "end": "2018-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20190919_-_etats_financiers_certifies_et_approuves_exercice_2018_-_sitab_ci.pdf",
+  "sha256": "faf6dae9b8269f2ace7da172f8b41c6c2e8dca201511c64e4aa577ca16305e71",
+  "sizeBytes": 144763,
+  "publishedAt": "2019-09-19",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

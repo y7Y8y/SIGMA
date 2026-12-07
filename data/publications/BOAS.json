@@ -1,0 +1,655 @@
+{
+  "ticker": "BOAS",
+  "slug": "bank-africa-sn",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official",
+    "url": "https://www.brvm.org/fr/rapports-societe-cotes/bank-africa-sn"
+  },
+  "fetchedAt": "2026-12-07",
+  "rights": "usage privé d'analyse — référencer l'URL publique ; ne pas redistribuer le contenu des fichiers",
+  "typeFacets": {
+    "58": "Rapports annuels",
+    "57": "Etats Financiers",
+    "59": "Rapports semestriels",
+    "60": "Rapports trimestriels",
+    "56": "Commentaires sur l'activité"
+  },
+  "issuerAliases": [],
+  "count": 65,
+  "anomalies": [],
+  "publications": [
+    {
+      "title": "BOA SN : Rapport d'activités - 3e trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20261021_-_rapport_dactivites_-_3e_trimestre_2026_-_boa_sn.pdf",
+      "publishedAt": "2026-10-21",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2026
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d'activités - 1er semestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20260921_-_rapport_dactivites_-_1er_semestre_2026_-_boa_sn.pdf",
+      "publishedAt": "2026-09-21",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "BOA SN : Etats Financiers - 1er trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20260422_-_etats_financiers_-_1er_trimestre_2026_-_boa_sn.pdf",
+      "publishedAt": "2026-04-22",
+      "type": "etats_financiers_intermediaires",
+      "period": {
+        "type": "Q1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "BOA SN : Rapport d'activités - 1er trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20260422_-_rapport_dactivites_-_1er_trimestre_2026_-_boa_sn.pdf",
+      "publishedAt": "2026-04-22",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "BOA SN : Etats financiers - Exercice 2025",
+      "url": "https://www.brvm.org/sites/default/files/20260317_-_etats_financiers_-_exercice_2025_-_boa_sn.pdf",
+      "publishedAt": "2026-03-17",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2025
+      }
+    },
+    {
+      "title": "BOA SN : Rapport d'activités – 3ème trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20251117_-_rapport_dactivites_-_3eme_trimestre_2025_-_boa_sn.pdf",
+      "publishedAt": "2025-11-17",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2025
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d'activités - 1er semestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20250918_-_rapport_dactivites_-_1er_semestre_2025_-_boa_sn.pdf",
+      "publishedAt": "2025-09-18",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d'activités du 1er trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20250623_-_rapport_dactivites_-_1er_trimestre_2025_-_boa_sn.pdf",
+      "publishedAt": "2025-06-23",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "BANK OF AFRICA SENEGAL : Rapport d'activités du 4ème trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20250505_-_rapport_dactivites_-_4eme_trimestre_2025_-_boa_sn.pdf",
+      "publishedAt": "2025-05-05",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q4",
+        "year": 2025
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Etats financiers certifiés par les Commissaires Aux Comptes - Exercice 2024",
+      "url": "https://www.brvm.org/sites/default/files/20250319_-_etats_financiers_certifies_par_les_cacs_-_exercice_2024_-_boa_senegal.pdf",
+      "publishedAt": "2025-03-19",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2024
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d'activités – 1er semestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20241121_-_rapport_dactivites_-_1er_semestre_-_boa_sn.pdf",
+      "publishedAt": "2024-11-21",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d'activités du 1er trimestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20240508_-_rapport_dactivites_-_1er_trimestre_2024_-_boa_senegal.pdf",
+      "publishedAt": "2024-05-08",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Etats financiers certifiés - Exercice 2023",
+      "url": "https://www.brvm.org/sites/default/files/20240403_-_etats_financiers_certifies_-_exercice_2023_-_boa_senegal.pdf",
+      "publishedAt": "2024-04-03",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2023
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d'activités du 3ème trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20231122_-_rapport_dactivites_-_3eme_trimestre_2023_-_boa_sn.pdf",
+      "publishedAt": "2023-11-22",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2023
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d’activités du 1er semestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20230918_-_rapport_dactivites_du_1er_semestre_2023_-_boa_sn.pdf",
+      "publishedAt": "2023-09-18",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2023
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d’activités du 1er trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20230918_-_rapport_dactivites_du_1er_trimestre_2023_-_boa_sn.pdf",
+      "publishedAt": "2023-09-18",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2023
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d’activités deuxième semestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/rapport_dactivite_2nd_semestre_2022_-_boa_senegal.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_semestriel",
+      "period": null
+    },
+    {
+      "title": "BANK OF AFRICA SENEGAL : Etats financiers certifiés exercice 2022",
+      "url": "https://www.brvm.org/sites/default/files/20230310_-_etats_financiers_certifies_2022_-_boa_sn.pdf",
+      "publishedAt": "2023-03-10",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2022
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d'activité 3e trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221207_-_rapport_dactivite_3e_trimestre_2022_-_boa_senegal.pdf",
+      "publishedAt": "2022-12-07",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2022
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d'activité du 1er Semestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221116_-_rapport_dactivite_-_1er_semestre_2022_-_boa_senegal.pdf",
+      "publishedAt": "2022-11-16",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d'activité 1er trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20220429_-_rapport_dactivite_-_1er_trimestre_2022_-_boa_senegal.pdf",
+      "publishedAt": "2022-04-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d'activité 2ème semestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20220429_-_rapport_dactivite_-_2nd_semestre_2021_-_boa_senegal.pdf",
+      "publishedAt": "2022-04-29",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H2",
+        "year": 2021
+      }
+    },
+    {
+      "title": "BOA SENEGAL : États financiers exercice 2021",
+      "url": "https://www.brvm.org/sites/default/files/20220330_-_etats_financiers_exercice_2021_-_boa_sn.pdf",
+      "publishedAt": "2022-03-30",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2021
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d'activité au 3ème trimestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20211105_-_rapport_dactivite_au_3eme_trimestre_2021_-_boa_senegal.pdf",
+      "publishedAt": "2021-11-05",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2021
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d'activités au 1er trimestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20210430_-_rapport_dactivites_au_1er_trimestre_2021_-_boa_senegal.pdf",
+      "publishedAt": "2021-04-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "BANK OF AFRICA SENEGAL : Etats financiers exercice 2020",
+      "url": "https://www.brvm.org/sites/default/files/20210311_-_etats_financiers_exercice_2020_-_boa_sn.pdf",
+      "publishedAt": "2021-03-11",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2020
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d'activités au 3ème trimestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20201102_-_rapport_dactivites_au_3eme_trimestre_2020_-_boa_senegal.pdf",
+      "publishedAt": "2020-11-02",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2020
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d'activités du 1er semestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20201009_-_rapport_dactivites_du_1er_semestre_2020_-_boa_sn.pdf",
+      "publishedAt": "2020-10-09",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Attestation des Commissaires Aux Comptes sur le rapport d’activités du 1er semestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20201009_-_attestation_des_commissaires_aux_comptes_-_1er_semestre_2020_-_boa_sn.pdf",
+      "publishedAt": "2020-10-09",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Etats financiers certifiés du 1er semestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20201009_-_etats_financiers_certifies_au_1er_semestre_2020_-_boa_sn.pdf",
+      "publishedAt": "2020-10-09",
+      "type": "etats_financiers_intermediaires",
+      "period": {
+        "type": "H1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "BANK OF AFRICA SN : Rapport de l’Assemblée Générale Ordinaire et Etats financiers certifiés et approuvés",
+      "url": "https://www.brvm.org/sites/default/files/20200602_-_rapport_de_lassemblee_generale_ordinaire_et_etats_financiers_certifies_et_approuves_-_boa_sn.pdf",
+      "publishedAt": "2020-06-02",
+      "type": "etats_financiers_annuels",
+      "period": null
+    },
+    {
+      "title": "BANK OF AFRICA SENEGAL : Etats financiers exercice 2019",
+      "url": "https://www.brvm.org/sites/default/files/20200512_-_etats_financiers_exercice_2019_-_boa_senegal.pdf",
+      "publishedAt": "2020-05-12",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "BANK OF AFRICA SENEGAL : Rapport d'activité du 2ème semestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20200512_-_rapport_dactivite_du_2eme_semestre_2019_-_boa_senegal.pdf",
+      "publishedAt": "2020-05-12",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H2",
+        "year": 2019
+      }
+    },
+    {
+      "title": "BANK OF AFRICA SENEGAL : Rapport d'activité du 1er trimestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20200424_-_rapport_dactivite_du_1er_trimestre_2020_-_bank_of_africa_sn.pdf",
+      "publishedAt": "2020-04-24",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d’activités du 3ème trimestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20191018_-_rapport_dactivite_du_3e_trimestre_2019_boasn.pdf",
+      "publishedAt": "2019-10-18",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2019
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d'activités du 1er semestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/rapport_dactivites_du_1er_semestre_-_boa_sn_0.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Attestation des Commissaires aux Comptes sur le rapport d'activités du 1er semestre",
+      "url": "https://www.brvm.org/sites/default/files/20190923_-_attestation_des_cac_sur_le_rapport_dactivites_du_1er_semestr.pdf",
+      "publishedAt": "2019-09-23",
+      "type": "rapport_audit",
+      "period": null
+    },
+    {
+      "title": "BOA SENEGAL : Rapport Annuel 2018",
+      "url": "https://www.brvm.org/sites/default/files/rapport_annuel_2018_boa_senegal.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_annuel",
+      "period": null
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d’activités du 1er trimestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20190705_-_rapport_dactivite_du_1er_trimestre_2019_-_boa_senegal.pdf",
+      "publishedAt": "2019-07-05",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "BANK OF AFRICA SENEGAL : Etats financiers Exercice 2018",
+      "url": "https://www.brvm.org/sites/default/files/20190415_-_etats_financiers_exercice_2018_-_boa_sn.pdf",
+      "publishedAt": "2019-04-15",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2018
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d’activités du 3ème trimestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20181205_-_rapport_dactivites_du_3eme_trimestre_2018_-_boa_sn.pdf",
+      "publishedAt": "2018-12-05",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2018
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d’activités du 1er semestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20181102_-_rapport_dactivites_du_1er_semestre_2018_-_boas.pdf",
+      "publishedAt": "2018-11-02",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Attestation des Commissaires aux comptes du rapport d'activités du 1er semestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20181102_-_attestation_des_commissaires_aux_comptes_du_rapport_dactivites_du_1er_semestre_2018-boas_0.pdf",
+      "publishedAt": "2018-11-02",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Rapport d’activités du 1er trimestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20180430_-_boas_-_rapport_dactivites_au_1er_trimestre_2018.pdf",
+      "publishedAt": "2018-04-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "BOA SENEGAL : Etat financier 2017 (partie 2)",
+      "url": "https://www.brvm.org/sites/default/files/boasn_etats_financiers_2017_partie_2_0.pdf",
+      "publishedAt": null,
+      "type": "etats_financiers_annuels",
+      "period": null
+    },
+    {
+      "title": "BOA SENEGAL : Etat financier 2017 (partie 1)",
+      "url": "https://www.brvm.org/sites/default/files/boasn_etats_financiers_2017_partie_1.pdf",
+      "publishedAt": null,
+      "type": "etats_financiers_annuels",
+      "period": null
+    },
+    {
+      "title": "Rapport activité 1er semestre 2017 - BANK OF AFRICA SN",
+      "url": "https://www.brvm.org/sites/default/files/fiche_sn.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2017
+      }
+    },
+    {
+      "title": "Rapport activité 1er semestre 2017 - BANK OF AFRICA SENEGAL",
+      "url": "https://www.brvm.org/sites/default/files/20171102_-_boa-senegal_-_rapport_d27activite_30_juin_2017.pdf",
+      "publishedAt": "2017-11-02",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2017
+      }
+    },
+    {
+      "title": "Attestation des Commissaires Aux Comptes 1er trimestre 2017 - BANK OF AFRICA SENEGAL",
+      "url": "https://www.brvm.org/sites/default/files/20171102_-_boa-senegal_attestation_cac_30_juin_2017.pdf",
+      "publishedAt": "2017-11-02",
+      "type": "rapport_audit",
+      "period": {
+        "type": "Q1",
+        "year": 2017
+      }
+    },
+    {
+      "title": "Etats financiers_Exercice 2016 - BOA SENEGAL",
+      "url": "https://www.brvm.org/sites/default/files/20170321_-_etats_financiers_exercice_2016_-_boa_senegal.pdf",
+      "publishedAt": "2017-03-21",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2016
+      }
+    },
+    {
+      "title": "Rapport premier trimestre - BANK OF AFRICA SN - Exercice 2016",
+      "url": "https://www.brvm.org/sites/default/files/20160511_-_rt1_-_bank_of_africa_sn_-_exercice_2016.pdf",
+      "publishedAt": "2016-05-11",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2016
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BANK OF AFRICA SN - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20160429_-_efp_-_bank_of_africa_sn_-_exercice_2015.pdf",
+      "publishedAt": "2016-04-29",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2014 BANK OF AFRICA SN",
+      "url": "https://www.brvm.org/sites/default/files/20160225_-_ra_-_bank_of_africa_sn_-_exercice_2014.pdf",
+      "publishedAt": "2016-02-25",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2013 BANK OF AFRICA SN",
+      "url": "https://www.brvm.org/sites/default/files/20160225_-_ra_-_bank_of_africa_sn_-_exercice_2013.pdf",
+      "publishedAt": "2016-02-25",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Rapport semestriel - BANK OF AFRICA SN - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20151104_-_rs_-_bank_of_africa_sn_-_exercice_2015.pdf",
+      "publishedAt": "2015-11-04",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Rapport troisième trimestre - BANK OF AFRICA SN - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20151030_-_rt3_-_bank_of_africa_sn_-_exercice_2015.pdf",
+      "publishedAt": "2015-10-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BANK OF AFRICA SN - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20150408_-_efp_-_bank_of_africa_sn_-_exercice_2014.pdf",
+      "publishedAt": "2015-04-08",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2011 BANK OF AFRICA SN",
+      "url": "https://www.brvm.org/sites/default/files/20130923_-_ra_-_bank_of_africa_sn_-_exercice_2011.pdf",
+      "publishedAt": "2013-09-23",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2012 BANK OF AFRICA SN",
+      "url": "https://www.brvm.org/sites/default/files/20130920_-_ra_-_bank_of_africa_sn_-_exercice_2012.pdf",
+      "publishedAt": "2013-09-20",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Rapport premier trimestre - BANK OF AFRICA SN - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20120430_-_rt1_-_bank_of_africa_sn_-_exercice_2012.pdf",
+      "publishedAt": "2012-04-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BANK OF AFRICA SN - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20120403_-_efp_-_bank_of_africa_sn_-_exercice_2011.pdf",
+      "publishedAt": "2012-04-03",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Rapport troisième trimestre - BANK OF AFRICA SN - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20111129_-_rt3_-_bank_of_africa_sn_-_exercice_2011.pdf",
+      "publishedAt": "2011-11-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Etats financiers povisoires - BANK OF AFRICA SN - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20111011_-_efp_-_bank_of_africa_sn_-_exercice_2010.pdf",
+      "publishedAt": "2011-10-11",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2010 BANK OF AFRICA SN",
+      "url": "https://www.brvm.org/sites/default/files/20111004_-_ra_-_bank_of_africa_sn_-_exercice_2010.pdf",
+      "publishedAt": "2011-10-04",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Commentaires sur activités annuelles - BANK OF AFRICA SN - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20111011_-_caa_-_bank_of_africa_sn_-_exercice_2010.pdf",
+      "publishedAt": "2011-10-11",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    }
+  ]
+}

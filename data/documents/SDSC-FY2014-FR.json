@@ -1,0 +1,22 @@
+{
+  "id": "SDSC-FY2014-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SDSC",
+  "period": {
+    "type": "FY",
+    "start": "2014-01-01",
+    "end": "2014-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20150407_-_efp_-_bollore_transport_logistics_ci_-_exercice_2014.pdf",
+  "sha256": "086d4f24abe71f196a801e1b1f2a239e244948081b48533363e5eb1b711e2d9a",
+  "sizeBytes": 196743,
+  "publishedAt": "2015-04-07",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

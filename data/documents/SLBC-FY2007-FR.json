@@ -1,0 +1,22 @@
+{
+  "id": "SLBC-FY2007-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SLBC",
+  "period": {
+    "type": "FY",
+    "start": "2007-01-01",
+    "end": "2007-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20090918_-_efp_-_solibra_ci_-_exercice_2007.pdf",
+  "sha256": "3358b9516a40ece9752813684ca78514bce8c5583d5e2680f6651f11530f7427",
+  "sizeBytes": 58832,
+  "publishedAt": "2009-09-18",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

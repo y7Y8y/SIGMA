@@ -1,0 +1,22 @@
+{
+  "id": "STBC-FY2016-FR",
+  "type": "etats_financiers_annuels",
+  "company": "STBC",
+  "period": {
+    "type": "FY",
+    "start": "2016-01-01",
+    "end": "2016-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20170502-etats_financiers_exercice_2016-sitab_ci.pdf",
+  "sha256": "0f26721dcf7be90cb7249b892a810cd90738de7a35bd506965ae882b7973c697",
+  "sizeBytes": 301868,
+  "publishedAt": "",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

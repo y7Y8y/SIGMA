@@ -1,0 +1,22 @@
+{
+  "id": "SNTS-FY2011-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SNTS",
+  "period": {
+    "type": "FY",
+    "start": "2011-01-01",
+    "end": "2011-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20120206_-_efp_-_sonatel_sn_-_exercice_2011.pdf",
+  "sha256": "725c1fae7214c12187a993aa31d06e6e296c0022b16ea1e03da25b1d9d4cf21d",
+  "sizeBytes": 3544081,
+  "publishedAt": "2012-02-06",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

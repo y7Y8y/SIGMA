@@ -1,0 +1,22 @@
+{
+  "id": "SIBC-FY2025-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SIBC",
+  "period": {
+    "type": "FY",
+    "start": "2025-01-01",
+    "end": "2025-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20260421_-_rapport_dactivites_annuel_et_etats_financiers_-_exercice_2025_-_sib_ci.pdf",
+  "sha256": "877fa7697106112ec65f6740bdf413604ea8cec67666344b54371e14aabc762e",
+  "sizeBytes": 2581903,
+  "publishedAt": "2026-04-21",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

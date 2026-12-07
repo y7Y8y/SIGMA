@@ -1,0 +1,22 @@
+{
+  "id": "ETIT-FY2021-FR",
+  "type": "etats_financiers_annuels",
+  "company": "ETIT",
+  "period": {
+    "type": "FY",
+    "start": "2021-01-01",
+    "end": "2021-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20220330_-_etats_financiers_audites_exercice_2021_-_etit.pdf",
+  "sha256": "33180c064d291cfe00bd6b320f2587a20a86f1b231d73d758e9e1711ef3a515f",
+  "sizeBytes": 448254,
+  "publishedAt": "2022-03-30",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

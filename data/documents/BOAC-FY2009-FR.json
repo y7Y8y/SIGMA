@@ -1,0 +1,22 @@
+{
+  "id": "BOAC-FY2009-FR",
+  "type": "etats_financiers_annuels",
+  "company": "BOAC",
+  "period": {
+    "type": "FY",
+    "start": "2009-01-01",
+    "end": "2009-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20100924_-_efa_-_bank_of_africa_ci_-_exercice_2009.pdf",
+  "sha256": "c55ac340f008f3315a4a608cd69395ad70a1b8a0e6b4ac33d4d68d281ec88d39",
+  "sizeBytes": 1286556,
+  "publishedAt": "2010-09-24",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

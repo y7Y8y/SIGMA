@@ -1,0 +1,22 @@
+{
+  "id": "ECOC-FY2022-FR",
+  "type": "etats_financiers_annuels",
+  "company": "ECOC",
+  "period": {
+    "type": "FY",
+    "start": "2022-01-01",
+    "end": "2022-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20230405_-_etats_financiers_exercice_2022_-_ecobank_ci.pdf",
+  "sha256": "77b957f03d2ecc070fba72dacbd48aee3cf2141a4941a76930015cc2a0064418",
+  "sizeBytes": 2512784,
+  "publishedAt": "2023-04-05",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

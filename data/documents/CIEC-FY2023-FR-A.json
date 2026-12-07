@@ -1,0 +1,22 @@
+{
+  "id": "CIEC-FY2023-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "CIEC",
+  "period": {
+    "type": "FY",
+    "start": "2023-01-01",
+    "end": "2023-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20240502_-_etats_financiers_syscohada_-_exercice_2023_-_cie_ci.pdf",
+  "sha256": "794d76ecc4ce4a409798a0c11fc2dda1f3520837400a08e96363467ccc9bb961",
+  "sizeBytes": 275247,
+  "publishedAt": "2024-05-02",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

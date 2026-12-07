@@ -1,0 +1,22 @@
+{
+  "id": "SGBC-FY2015-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SGBC",
+  "period": {
+    "type": "FY",
+    "start": "2015-01-01",
+    "end": "2015-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20160721_-_efa_-_sgb_ci_-_exercice_2015.pdf",
+  "sha256": "b13c5d88f89e07e3609e18a1e38af9abb2512b9175deef5aef51b5b646c1de2e",
+  "sizeBytes": 559502,
+  "publishedAt": "2016-07-21",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

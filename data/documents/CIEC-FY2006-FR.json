@@ -1,0 +1,22 @@
+{
+  "id": "CIEC-FY2006-FR",
+  "type": "etats_financiers_annuels",
+  "company": "CIEC",
+  "period": {
+    "type": "FY",
+    "start": "2006-01-01",
+    "end": "2006-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20090915_-_efp_-_cie_ci_-_exercice_2006.pdf",
+  "sha256": "a02faab158f64004986122bdb20522aa1876d0d1c3d027a7a150a928a8579feb",
+  "sizeBytes": 12749,
+  "publishedAt": "2009-09-15",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

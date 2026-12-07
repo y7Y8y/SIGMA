@@ -1,0 +1,22 @@
+{
+  "id": "NSBC-FY2017-FR",
+  "type": "etats_financiers_annuels",
+  "company": "NSBC",
+  "period": {
+    "type": "FY",
+    "start": "2017-01-01",
+    "end": "2017-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/etats_financiers_certifies_et_approuves_-_nsia_banque_ci.pdf",
+  "sha256": "8107cc80855c377faf69ca8fe16982684b2c3e97c7afb7e7734627c00c3a0c5f",
+  "sizeBytes": 1963629,
+  "publishedAt": "",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

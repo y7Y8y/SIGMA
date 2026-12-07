@@ -15,6 +15,7 @@
     "60": "Rapports trimestriels",
     "56": "Commentaires sur l'activité"
   },
+  "issuerAliases": [],
   "count": 73,
   "anomalies": [
     {
@@ -628,36 +629,6 @@
       }
     },
     {
-      "title": "Rapport annuel Exercice 2001 SOLIBRA CI",
-      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_solibra_ci_-_exercice_2001.pdf",
-      "publishedAt": "2009-05-30",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2001
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2002 SOLIBRA CI",
-      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_solibra_ci_-_exercice_2002.pdf",
-      "publishedAt": "2009-05-30",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2002
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2004 SOLIBRA CI",
-      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_solibra_ci_-_exercice_2004.pdf",
-      "publishedAt": "2009-05-30",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2004
-      }
-    },
-    {
       "title": "Rapport annuel Exercice 1998 SOLIBRA CI",
       "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_solibra_ci_-_exercice_1998.pdf",
       "publishedAt": "2009-05-30",
@@ -685,6 +656,36 @@
       "period": {
         "type": "FY",
         "year": 2000
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2001 SOLIBRA CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_solibra_ci_-_exercice_2001.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2001
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2002 SOLIBRA CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_solibra_ci_-_exercice_2002.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2002
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2004 SOLIBRA CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_solibra_ci_-_exercice_2004.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2004
       }
     },
     {

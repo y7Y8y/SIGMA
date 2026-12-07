@@ -1,0 +1,22 @@
+{
+  "id": "BOAS-FY2022-FR",
+  "type": "etats_financiers_annuels",
+  "company": "BOAS",
+  "period": {
+    "type": "FY",
+    "start": "2022-01-01",
+    "end": "2022-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20230310_-_etats_financiers_certifies_2022_-_boa_sn.pdf",
+  "sha256": "0391d9ebb68bb89cc4c8f3e50962187da0464f7de38005b575a84aeda072b940",
+  "sizeBytes": 1356322,
+  "publishedAt": "2023-03-10",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

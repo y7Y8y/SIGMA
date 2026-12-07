@@ -1,0 +1,536 @@
+{
+  "ticker": "SIBC",
+  "slug": "sib",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official",
+    "url": "https://www.brvm.org/fr/rapports-societe-cotes/sib"
+  },
+  "fetchedAt": "2026-12-07",
+  "rights": "usage privé d'analyse — référencer l'URL publique ; ne pas redistribuer le contenu des fichiers",
+  "typeFacets": {
+    "58": "Rapports annuels",
+    "57": "Etats Financiers",
+    "59": "Rapports semestriels",
+    "60": "Rapports trimestriels",
+    "56": "Commentaires sur l'activité"
+  },
+  "issuerAliases": [],
+  "count": 54,
+  "anomalies": [],
+  "publications": [
+    {
+      "title": "SIB CI : Rapport d'activités - 3e trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20261102_-_rapport_dactivites_-_3e_trimestre_2026_-_sib_ci.pdf",
+      "publishedAt": "2026-11-02",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2026
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d'activités - 1er semestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20260928_-_rapport_dactivites_-_1er_semestre_2026_-_sib_ci.pdf",
+      "publishedAt": "2026-09-28",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "SIB CI : Attestation des Commissaires Aux Comptes - 1er semestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20260928_-_attestation_des_commissaires_aux_comptes_-_1er_semestre_2026_-_sib_ci.pdf",
+      "publishedAt": "2026-09-28",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d'activité - 1er trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20260506_-_rapport_dactivites_-_1er_trimestre_2026_-_sib_ci.pdf",
+      "publishedAt": "2026-05-06",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d'activités annuel et Etats Financiers - Exercice 2025",
+      "url": "https://www.brvm.org/sites/default/files/20260421_-_rapport_dactivites_annuel_et_etats_financiers_-_exercice_2025_-_sib_ci.pdf",
+      "publishedAt": "2026-04-21",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SIB CÔTE D'IVOIRE : Rapport d'activités - 3ème trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20251030_-_rapport_dactivites_-_3eme_trimestre_2025_-_sib_ci.pdf",
+      "publishedAt": "2025-10-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SIB CÔTE D'IVOIRE : Rapport d'activités - 1er semestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20250909_-_rapport_dactivites_-_1er_semestre_2025_-_sib_ci.pdf",
+      "publishedAt": "2025-09-09",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SIB CÔTE D'IVOIRE : Rapport d'activités du 1er trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20250428_-_rapport_dactivites_-_1er_trimestre_2025_-_sib_ci.pdf",
+      "publishedAt": "2025-04-28",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SIB CÔTE D'IVOIRE : Rapport d'activités annuel - Exercice 2024",
+      "url": "https://www.brvm.org/sites/default/files/20250305_-_rapport_dactivites_annuel_-_exercice_2024_-_sib_ci.pdf",
+      "publishedAt": "2025-03-05",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2024
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d'activités - 3ème trimestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20241031_-_rapport_dactivites_-_3eme_trimestre_2024_-_sib_ci.pdf",
+      "publishedAt": "2024-10-31",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2024
+      }
+    },
+    {
+      "title": "SIB CI : Attestation des Commissaires Aux Comptes sur le rapport d'activités - 1er semestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20240930_-_attestation_des_cacs_sur_le_rapport_dactivites_-_1er_semestre_2024_-_sib_ci.pdf",
+      "publishedAt": "2024-09-30",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d'activités - 1er semestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20240930_-_rapport_dactivites_-_1er_semestre_2024_-_sib_ci.pdf",
+      "publishedAt": "2024-09-30",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d'activités - 1er trimestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20240605_-_rapport_dactivites_-_1er_trimestre_2024_-_sib_ci.pdf",
+      "publishedAt": "2024-06-05",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d'activités annuel - Exercice 2023",
+      "url": "https://www.brvm.org/sites/default/files/20240411_-_rapport_dactivites_annuel_-_exercice_2023_-_sib_ci.pdf",
+      "publishedAt": "2024-04-11",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SIB CÔET D'IVOIRE : Rapport d'activités du 3ème trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20231107_-_rapport_dactivites_-_3eme_trimestre_2023_-_sib_ci.pdf",
+      "publishedAt": "2023-11-07",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SIB CÔTE D'IVOIRE : Attestation des Commissaires Aux Comptes sur le Rapport d'activités du 1er semestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20230921_-_attestation_des_cac_sur_le_rapport_dactivites_du_1er_semestre_2023_-_sib_ci.pdf",
+      "publishedAt": "2023-09-21",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SIB CÔTE D'IVOIRE : Rapport d'activités du 1er semestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20230921_-_rapport_dactivites_du_1er_semestre_2023_-_sib_ci.pdf",
+      "publishedAt": "2023-09-21",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d'activité - 1er trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20230607_-_rapport_dactivite_-_1er_trimestre_2023_-_sib_ci.pdf",
+      "publishedAt": "2023-06-07",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d'activités annuel - exercice 2022",
+      "url": "https://www.brvm.org/sites/default/files/rapport_dactivite_sib_2022.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2022
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d'activité du 3eme trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221214_-_rapport_dactivite_-_3eme_trimestre_2022_-_sib_ci_0.pdf",
+      "publishedAt": "2022-12-14",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2022
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d'activité - 1er semestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221018_-_rapport_dactivite_-_1er_semestre_2022_-_sib_ci.pdf",
+      "publishedAt": "2022-10-18",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "SIB CI: Rapport d'activité - 1er Semestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20220914_-_rapport_dactivite_-_1er_semestre_2022_-_sib_ci.pdf",
+      "publishedAt": "2022-09-14",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d'activité 1er trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20220429_-_rapport_dactivite_-_1er_trimestre_2022_-_sib_ci.pdf",
+      "publishedAt": "2022-04-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "SIB CI : Etats financiers exercice 2021",
+      "url": "https://www.brvm.org/sites/default/files/20220414_-_etats_financiers_exercice_2021_-_sib_ci_1.pdf",
+      "publishedAt": "2022-04-14",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2021
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d'activité au 3ème trimestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20211029_-_rapport_dactivite_au_3eme_trimestre_2021_-_sib_ci.pdf",
+      "publishedAt": "2021-10-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2021
+      }
+    },
+    {
+      "title": "SIB CÔTE D'IVOIRE : Rapport d'activités au 1er semestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/rapport_dactivites_au_1er_semestre_2021_-_sib_ci.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "SIB CI : Etats financiers certifiés et approuvés - exercice 2020",
+      "url": "https://www.brvm.org/sites/default/files/20210712_-_etats_financiers_certifies_et_approuves_-_exercice_2020_-_sib_ci.pdf",
+      "publishedAt": "2021-07-12",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2020
+      }
+    },
+    {
+      "title": "SIB CI : Rapport des Commissaires Aux Comptes sur les Etats financiers annuels exercice",
+      "url": "https://www.brvm.org/sites/default/files/20210712_-_rapport_des_commissaires_aux_comptes_-_etats_financiers_annuels_exercice_-_sib_ci.pdf",
+      "publishedAt": "2021-07-12",
+      "type": "rapport_audit",
+      "period": null
+    },
+    {
+      "title": "SIB CÔTE D'IVOIRE : Rapport d'activité au 1er trimestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20210427_-_rapport_dactivite_au_1er_trimestre_2021_-_sib_ci.pdf",
+      "publishedAt": "2021-04-27",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "SIB CÔTE D'IVOIRE : Etats Financiers - Exercice 2020",
+      "url": "https://www.brvm.org/sites/default/files/20210420_-_etats_financiers_2020_-_sib_ci.pdf",
+      "publishedAt": "2021-04-20",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2020
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d'activités au 3ème trimestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20201030_-_rapport_dactivites_au_3eme_trimestre_2020_-_sib_ci.pdf",
+      "publishedAt": "2020-10-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2020
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d'activité du 1er semestre 2020 (Annule et remplace le précédent)",
+      "url": "https://www.brvm.org/sites/default/files/20200902_-_rapport_dactivite_du_1er_semestre_2020_-_sib_ci.pdf",
+      "publishedAt": "2020-09-02",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "SIB CÔTE D'IVOIRE : Rapport d'activité du 1er semestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20200831_-_rapport_dactivite_du_1er_semestre_2020_-_sib_ci.pdf",
+      "publishedAt": "2020-08-31",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d'activité du 1er trimestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20200429_-_rapport_dactivite_du_1er_trimestre_2020_-_sib_ci.pdf",
+      "publishedAt": "2020-04-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "SIB CI : Etats financiers exercice 2019",
+      "url": "https://www.brvm.org/sites/default/files/20200424_-_etats_financiers_exercice_2019_-_sib_ci.pdf",
+      "publishedAt": "2020-04-24",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d'activités du 3e trimestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20191031_-_rapport_dactivites_au_3eme_trimestre_2019_-_sib_ci.pdf",
+      "publishedAt": "2019-10-31",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d'activités du 1er semestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20190926_-_rapport_dactivite_semestriel_juin_2019_-_sib_ci.pdf",
+      "publishedAt": "2019-09-26",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SIB CI : Rapport Annuel 2018",
+      "url": "https://www.brvm.org/sites/default/files/rapport_annuel_2018_sib_ci.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_annuel",
+      "period": null
+    },
+    {
+      "title": "SIB CI : Rapport d’activités du 1er trimestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20190502_-_rapport_dactivites_du_1er_trimestre_2019_-_sib_ci.pdf",
+      "publishedAt": "2019-05-02",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SIB CI : Etats financiers Exercice 2018 (Annule et remplace les précédents)",
+      "url": "https://www.brvm.org/sites/default/files/20190423_-_etats_financiers_exercice_2018_-_sib_ci_annule_et_remplace_les_precedents.pdf",
+      "publishedAt": "2019-04-23",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2018
+      }
+    },
+    {
+      "title": "SIB CI : Etats financiers Exercice 2018",
+      "url": "https://www.brvm.org/sites/default/files/20190415_-_etats_financiers_exercice_2018_-_sib_ci_annule_et_remplace_celui_du_12-04-2019.pdf",
+      "publishedAt": "2019-04-15",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2018
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d’activités du 3ème trimestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20181031_-_rapport_dactivites_du_3eme_trimestre_2018_-_sib.pdf",
+      "publishedAt": "2018-10-31",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2018
+      }
+    },
+    {
+      "title": "SIB CI : Rapport d'activité du 1er trimestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20180928_-_rapport_dactivite_du_1er_semestre_2018_-_sib_0.pdf",
+      "publishedAt": "2018-09-28",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "SIB CI : Attestion des Commissaires aux comptes du CAC au 30 juin 2018-Partie 1",
+      "url": "https://www.brvm.org/sites/default/files/20180928_-_attestion_des_commissaires_aux_comptes_du_cac_examen_limitee_30_06_2018_-_part_1.pdf",
+      "publishedAt": "2018-09-28",
+      "type": "rapport_audit",
+      "period": null
+    },
+    {
+      "title": "SIB CI : Attestion des Commissaires aux comptes du CAC au 30 juin 2018-Partie 2",
+      "url": "https://www.brvm.org/sites/default/files/20180928_-_attestion_des_commissaires_aux_comptes_du_cac_examen_limitee_30_06_2018_-_part_2.pdf",
+      "publishedAt": "2018-09-28",
+      "type": "rapport_audit",
+      "period": null
+    },
+    {
+      "title": "SIB CI : Rapport d’activités du 1er trimestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20180509_-_activites_1er_trimestre_-_sib_ci.pdf",
+      "publishedAt": "2018-05-09",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "Etats financiers SIB CI 2017",
+      "url": "https://www.brvm.org/sites/default/files/etats_financiers_sib_ci_2017_0.pdf",
+      "publishedAt": null,
+      "type": "etats_financiers_annuels",
+      "period": null
+    },
+    {
+      "title": "Rapport d'Activité 3ème Semestre - SIB CI",
+      "url": "https://www.brvm.org/sites/default/files/20171103_-_activite_3e_trimestre_2017_-_sib_ci.pdf",
+      "publishedAt": "2017-11-03",
+      "type": "rapport_activites_semestriel",
+      "period": null
+    },
+    {
+      "title": "Rapport d'activités et attestation des Commissaires Aux Comptes - 1er semestre 2017 – SIB CI",
+      "url": "https://www.brvm.org/sites/default/files/20171002-rapport_d27activites_et_attestation_des_cac_-_1er_semestre_2017_-_sib_ci.pdf",
+      "publishedAt": null,
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2017
+      }
+    },
+    {
+      "title": "Rapport d'activité 1er trimestre 2017 - SIB CI",
+      "url": "https://www.brvm.org/sites/default/files/20170502-_rapport_dactivite_1er_trimestre_2017-_sib_ci.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2017
+      }
+    },
+    {
+      "title": "Rapport d'activité 1er trimestre 2017 - SIB CI",
+      "url": "https://www.brvm.org/sites/default/files/20170502-_rapport_dactivite_1er_trimestre_2017-_sib_ci_0.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2017
+      }
+    },
+    {
+      "title": "1st quarter activity report 2017 - SIB CI",
+      "url": "https://www.brvm.org/sites/default/files/20170502-_rapport_dactivite_1er_trimestre_2017-_sib_ci_1.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_trimestriel",
+      "period": null
+    },
+    {
+      "title": "Etats financier du troisième trimestre SIB CI",
+      "url": "https://www.brvm.org/sites/default/files/20161216_etats_financier_du_troisieme_trimestre_sib.pdf",
+      "publishedAt": null,
+      "type": "etats_financiers_intermediaires",
+      "period": null
+    },
+    {
+      "title": "Etats financiers du 1er semestre SIB CI",
+      "url": "https://www.brvm.org/sites/default/files/20161216_etats_financiers_du_1er_semestre_sib_ci.pdf",
+      "publishedAt": null,
+      "type": "etats_financiers_intermediaires",
+      "period": null
+    }
+  ]
+}

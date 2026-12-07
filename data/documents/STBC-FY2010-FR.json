@@ -1,0 +1,22 @@
+{
+  "id": "STBC-FY2010-FR",
+  "type": "etats_financiers_annuels",
+  "company": "STBC",
+  "period": {
+    "type": "FY",
+    "start": "2010-01-01",
+    "end": "2010-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20110811_-_efa_-_sitab_ci_-_exercice_2010.pdf",
+  "sha256": "1087c2940e529bc2c9ceb89ad0ab98e7416abd009b6d68743024a4ae6846be18",
+  "sizeBytes": 527816,
+  "publishedAt": "2011-08-11",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

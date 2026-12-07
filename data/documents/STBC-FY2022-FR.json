@@ -1,0 +1,22 @@
+{
+  "id": "STBC-FY2022-FR",
+  "type": "etats_financiers_annuels",
+  "company": "STBC",
+  "period": {
+    "type": "FY",
+    "start": "2022-01-01",
+    "end": "2022-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20230814_-_attestation_dexecution_de_la_mission_de_commissariat_aux_comptes_-_etats_financiers_exercice_2022_-_sitab_ci.pdf",
+  "sha256": "ff80a5ce94a44424c3fc717ea24450835a0e256b6092c0392f6a1dbbc95f2b86",
+  "sizeBytes": 273640,
+  "publishedAt": "2023-08-14",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

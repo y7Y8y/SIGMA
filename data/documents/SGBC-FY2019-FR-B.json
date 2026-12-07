@@ -1,0 +1,22 @@
+{
+  "id": "SGBC-FY2019-FR-B",
+  "type": "etats_financiers_annuels",
+  "company": "SGBC",
+  "period": {
+    "type": "FY",
+    "start": "2019-01-01",
+    "end": "2019-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20200429_-_etats_financiers_exercice_2019_-_societe_generale_ci_annule_et_remplace_le_precedent.pdf",
+  "sha256": "29bc68c163ecf1b56e8299de564eccb70a011d95b29e620adea930f117aab578",
+  "sizeBytes": 220703,
+  "publishedAt": "2020-04-29",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

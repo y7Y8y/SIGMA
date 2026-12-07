@@ -1,0 +1,22 @@
+{
+  "id": "BOAC-FY2010-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "BOAC",
+  "period": {
+    "type": "FY",
+    "start": "2010-01-01",
+    "end": "2010-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20110726_-_efa_-_bank_of_africa_ci_-_exercice_2010.pdf",
+  "sha256": "4bdc8386be516b98eb205097e0873bfd3c5ce6eada4cab7a7aadd83e8358b257",
+  "sizeBytes": 439767,
+  "publishedAt": "2011-07-26",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

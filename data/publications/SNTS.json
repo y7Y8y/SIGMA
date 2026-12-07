@@ -15,7 +15,8 @@
     "60": "Rapports trimestriels",
     "56": "Commentaires sur l'activité"
   },
-  "count": 103,
+  "issuerAliases": [],
+  "count": 102,
   "anomalies": [
     {
       "title": "ONATEL BF : Rapport d'activité du 3ème trimestre 2022",
@@ -26,11 +27,6 @@
       "title": "Résultats au premier semestre 2017_ONATEL-SA",
       "url": "https://www.brvm.org/sites/default/files/20170721-resultats_au_premier_semestre_2017_onatel-sa_1.pdf",
       "issue": "libellé « Résultats au premier semestre 2017_ONATEL-SA » hors émetteur de la page (SONATEL)"
-    },
-    {
-      "title": "Rapport financier Exercice 2004 SONATEL SN",
-      "url": "https://www.brvm.org/sites/default/files/20050429_-_efp_-_sonatel_sn_-_exercice_2004_0.pdf",
-      "issue": "type non reconnu — classé « autre » (titre brut conservé)"
     }
   ],
   "publications": [
@@ -784,26 +780,6 @@
       }
     },
     {
-      "title": "Rapport annuel Exercice 2002 SONATEL SN",
-      "url": "https://www.brvm.org/sites/default/files/20090629_-_ra_-_sonatel_sn_-_exercice_2002.pdf",
-      "publishedAt": "2009-06-29",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2002
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 1999 SONATEL SN",
-      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sonatel_sn_-_exercice_1999.pdf",
-      "publishedAt": "2009-05-30",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 1999
-      }
-    },
-    {
       "title": "Rapport annuel Exercice 2000 SONATEL SN",
       "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sonatel_sn_-_exercice_2000.pdf",
       "publishedAt": "2009-05-30",
@@ -851,6 +827,16 @@
       "period": {
         "type": "FY",
         "year": 1998
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 1999 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sonatel_sn_-_exercice_1999.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 1999
       }
     },
     {
@@ -997,7 +983,7 @@
       "title": "Rapport financier Exercice 2004 SONATEL SN",
       "url": "https://www.brvm.org/sites/default/files/20050429_-_efp_-_sonatel_sn_-_exercice_2004_0.pdf",
       "publishedAt": "2005-04-29",
-      "type": "autre",
+      "type": "etats_financiers_annuels",
       "period": {
         "type": "FY",
         "year": 2004

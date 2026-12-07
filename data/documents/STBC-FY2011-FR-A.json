@@ -1,0 +1,22 @@
+{
+  "id": "STBC-FY2011-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "STBC",
+  "period": {
+    "type": "FY",
+    "start": "2011-01-01",
+    "end": "2011-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20120306_-_efp_-_sitab_ci_-_exercice_2011.pdf",
+  "sha256": "57c3d39656ddd0aa434fb6247af489a2c083aa979339d36877062d85daea9a3d",
+  "sizeBytes": 28254,
+  "publishedAt": "2012-03-06",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

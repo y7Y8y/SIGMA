@@ -1,0 +1,22 @@
+{
+  "id": "BOAS-FY2018-FR",
+  "type": "etats_financiers_annuels",
+  "company": "BOAS",
+  "period": {
+    "type": "FY",
+    "start": "2018-01-01",
+    "end": "2018-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20190415_-_etats_financiers_exercice_2018_-_boa_sn.pdf",
+  "sha256": "7f88fd7e61af23b2937a1e657a1145ccf7c37306697b7e8f8f21f448ba36dc8e",
+  "sizeBytes": 1631950,
+  "publishedAt": "2019-04-15",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

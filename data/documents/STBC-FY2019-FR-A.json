@@ -1,0 +1,22 @@
+{
+  "id": "STBC-FY2019-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "STBC",
+  "period": {
+    "type": "FY",
+    "start": "2019-01-01",
+    "end": "2019-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20200515_-_etats_financiers_exercice_2019_-_sitab_ci.pdf",
+  "sha256": "bd22b0ded8e5b225ef7dbc3368f0b7e35dfdeed7878f3af92876564e0a74feb0",
+  "sizeBytes": 146201,
+  "publishedAt": "2020-05-15",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "SLBC-FY2023-FR",
+  "type": "etats_financiers_synthese",
+  "company": "SLBC",
+  "period": {
+    "type": "FY",
+    "start": "2023-01-01",
+    "end": "2023-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20240513_-_etats_financiers_de_synthese_-_exercice_2023_-_solibra_ci.pdf",
+  "sha256": "5fe202f9077c2b0a30ad3b0721175afc69f73ea307e0d34d2beda4231dd8a45d",
+  "sizeBytes": 32831,
+  "publishedAt": "2024-05-13",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

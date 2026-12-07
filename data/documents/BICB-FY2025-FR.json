@@ -1,0 +1,22 @@
+{
+  "id": "BICB-FY2025-FR",
+  "type": "etats_financiers_annuels",
+  "company": "BICB",
+  "period": {
+    "type": "FY",
+    "start": "2025-01-01",
+    "end": "2025-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20260619_-_rapport_dactivites_annuel_et_etats_financiers_ifrs_-_exercice_2025_-_biic.pdf",
+  "sha256": "b5940f76a0502976889f3c8afa0b8551d113b9973620d528e3a12110274612c2",
+  "sizeBytes": 930818,
+  "publishedAt": "2026-06-19",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

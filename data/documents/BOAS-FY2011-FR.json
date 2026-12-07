@@ -1,0 +1,22 @@
+{
+  "id": "BOAS-FY2011-FR",
+  "type": "etats_financiers_annuels",
+  "company": "BOAS",
+  "period": {
+    "type": "FY",
+    "start": "2011-01-01",
+    "end": "2011-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20120403_-_efp_-_bank_of_africa_sn_-_exercice_2011.pdf",
+  "sha256": "9b53b6a4eb3843b81ac01f784380c089b2477280c04d656a2f7b04321bbf86fa",
+  "sizeBytes": 486712,
+  "publishedAt": "2012-04-03",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

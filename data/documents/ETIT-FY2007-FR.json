@@ -1,0 +1,22 @@
+{
+  "id": "ETIT-FY2007-FR",
+  "type": "etats_financiers_annuels",
+  "company": "ETIT",
+  "period": {
+    "type": "FY",
+    "start": "2007-01-01",
+    "end": "2007-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20090915_-_efp_-_ecobank_tg_-_exercice_2007.pdf",
+  "sha256": "7b39a32c09991940697853b4110fa145e2990895ff285d1a5193e5ff3ec6e35c",
+  "sizeBytes": 202086,
+  "publishedAt": "2009-09-15",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

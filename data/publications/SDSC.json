@@ -1,0 +1,1088 @@
+{
+  "ticker": "SDSC",
+  "slug": "bollore-transport-logistics",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official",
+    "url": "https://www.brvm.org/fr/rapports-societe-cotes/bollore-transport-logistics"
+  },
+  "fetchedAt": "2026-12-07",
+  "rights": "usage privé d'analyse — référencer l'URL publique ; ne pas redistribuer le contenu des fichiers",
+  "typeFacets": {
+    "58": "Rapports annuels",
+    "57": "Etats Financiers",
+    "59": "Rapports semestriels",
+    "60": "Rapports trimestriels",
+    "56": "Commentaires sur l'activité"
+  },
+  "issuerAliases": [
+    "AFRICA GLOBAL LOGISTICS"
+  ],
+  "count": 107,
+  "anomalies": [
+    {
+      "title": "AFRICA GLOGAL LOGISTICS CI : Attestation des Commissaires Aux Comptes - Etats financiers - Exercice 2025",
+      "url": "https://www.brvm.org/sites/default/files/20261005_-_attestation_des_commissaires_aux_comptes_-_etats_financiers_-_exercice_2025_-_africa_glogal_logistics_ci.pdf",
+      "issue": "libellé « AFRICA GLOGAL LOGISTICS CI » hors émetteur de la page (BOLLORE TRANSPORT & LOGISTICS)"
+    },
+    {
+      "title": "Etats financiers provisoires - BERNABE CI - Exercice 2006",
+      "url": "https://www.brvm.org/sites/default/files/20090915_-_efp_-_bernabe_ci_-_exercice_2006.pdf",
+      "issue": "libellé « Etats financiers provisoires - BERNABE CI - Exercice 2006 » hors émetteur de la page (BOLLORE TRANSPORT & LOGISTICS)"
+    }
+  ],
+  "publications": [
+    {
+      "title": "AFRICA GLOGAL LOGISTICS CI : Attestation des Commissaires Aux Comptes - Etats financiers - Exercice 2025",
+      "url": "https://www.brvm.org/sites/default/files/20261005_-_attestation_des_commissaires_aux_comptes_-_etats_financiers_-_exercice_2025_-_africa_glogal_logistics_ci.pdf",
+      "publishedAt": "2026-10-05",
+      "type": "rapport_audit",
+      "period": {
+        "type": "FY",
+        "year": 2025
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS CI : Rapport des Commissaires Aux Comptes sur les Etats Financiers – Exercice 2025",
+      "url": "https://www.brvm.org/sites/default/files/20260917_-_rapport_des_commissaires_aux_comptes_sur_les_etats_financiers_-_africa_global_logistics_ci.pdf",
+      "publishedAt": "2026-09-17",
+      "type": "rapport_audit",
+      "period": {
+        "type": "FY",
+        "year": 2025
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS CI : Etats Financiers certifiés - Exercice 2025",
+      "url": "https://www.brvm.org/sites/default/files/20260917_-_etats_financiers_certifies_-_exercice_2025_-_africa_global_logistics_ci.pdf",
+      "publishedAt": "2026-09-17",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2025
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS CI - Etats financiers - Exercice 2025",
+      "url": "https://www.brvm.org/sites/default/files/20260803_-_etats_financiers_-_exercice_2025_-_africa_global_logistics_ci.pdf",
+      "publishedAt": "2026-08-03",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2025
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS CI : Rapport d'activités - 3ème trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20251205_-_rapport_dactivites_-_3eme_trimestre_2025_-_africa_global_logistics_ci.pdf",
+      "publishedAt": "2025-12-05",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2025
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS CI : Rapport d'activités et Attestation des Commissaires Aux Comptes - 1er semestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20251111_-_rapport_dactivites_et_attestation_des_commissaires_aux_comptes_-_1er_semestre_2025_-_africa_global_logistics_ci.pdf",
+      "publishedAt": "2025-11-11",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS CÔTE D'IVOIRE : Etats financiers et rapport des Commissaires Aux Comptes - Exercice 2024",
+      "url": "https://www.brvm.org/sites/default/files/20250829_-_etats_financiers_et_rapport_des_cac_-_exercice_2024_-_africa_global_logistics_ci.pdf",
+      "publishedAt": "2025-08-29",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2024
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS CÔTE D'IVOIRE : Rapport d'activités du 1er trimestre 2025 (Annule et remplace le précédent)",
+      "url": "https://www.brvm.org/sites/default/files/20250515_-_rapport_dactivites_-_1er_trimestre_2025_-_africa_global_logistics_ci_annule_et_remplace_le_precedent.pdf",
+      "publishedAt": "2025-05-15",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS CÔTE D'IVOIRE : Rapport d'activités du 1er trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20250513_-_rapport_dactivites_-_1er_trimestre_2025_-_africa_global_logistics_ci.pdf",
+      "publishedAt": "2025-05-13",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS CI : Rapport d'activités et Attestation des Commissaires Aux Comptes - 1er semestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20241127_-_rapport_dactivites_et_attestation_des_cacs_-_1er_semestre_2024_-_africa_global_logistics_ci.pdf",
+      "publishedAt": "2024-11-27",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS CI : Rapport d'activités - 3ème trimestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20241127_-_rapport_dactivites_-_3eme_trimestre_2024_-_africa_global_logistics_ci.pdf",
+      "publishedAt": "2024-11-27",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2024
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS CI (ex AFRICA GLOBAL LOGISTICS CI ) : Etats financiers - Exercice 2023",
+      "url": "https://www.brvm.org/sites/default/files/20240613_-_etats_financiers_-_exercice_2023_-_africa_global_logistics_ci.pdf",
+      "publishedAt": "2024-06-13",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2023
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS CI (EX-BOLLORE TRANSPORT ET LOGISTICS) : Rapport d'activités - 1er trimestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20240502_-_rapport_dactivites_-_1er_trimestre_2024_-_africa_global_logistics_ci_ex-bollore.pdf",
+      "publishedAt": "2024-05-02",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS CI (ex BOLLORE TRANSPORT & LOGISTICS CI) : Rapport d'activités et Attestation des Commissaires Aux Comptes - 1er Semestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20231109_-_rapport_dactivites_et_attestation_des_cac_-_1er_semestre_2023_-_agl_ci.pdf",
+      "publishedAt": "2023-11-09",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2023
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS CI (ex BOLLORE TRANSPORT & LOGISTICS CI) : Rapport d'activités - 3ème trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20231109_-_rapport_dactivites_-_3eme_trimestre_2023_-_agl_ci.pdf",
+      "publishedAt": "2023-11-09",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2023
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS COTE D'IVOIRE : Rapport des Commissaires aux Comptes - Etats financiers consolidés exercice 2022",
+      "url": "https://www.brvm.org/sites/default/files/20231106_-_rapport_des_commissaires_aux_comptes_-_etats_financiers_consolides_exercice_2022_-_agl_cote_divoire.pdf",
+      "publishedAt": "2023-11-06",
+      "type": "rapport_audit",
+      "period": {
+        "type": "FY",
+        "year": 2022
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS COTE D'IVOIRE : Rapport des Commissaires aux Comptes IFRS - Etats financiers individuels exercice 2022",
+      "url": "https://www.brvm.org/sites/default/files/20231106_-_rapport_des_commissaires_aux_comptes_ifrs_-_etats_financiers_individuels_exercice_2022_-_agl_cote_divoire.pdf",
+      "publishedAt": "2023-11-06",
+      "type": "rapport_audit",
+      "period": {
+        "type": "FY",
+        "year": 2022
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS CI (ex BOLLORE) : Etats financiers - exercice 2022",
+      "url": "https://www.brvm.org/sites/default/files/20231103_-_etats_financiers_exercice_2022_-_africa_global_logistics_ci_ex_bollore.pdf",
+      "publishedAt": "2023-11-03",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2022
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS CI : Etats financiers exercice 2022",
+      "url": "https://www.brvm.org/sites/default/files/20231002_-_etats_financiers_exercice_2022_-_africa_global_logistics_ci_ex_bollore.pdf",
+      "publishedAt": "2023-10-02",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2022
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS CI (ex BOLLORE) : Etats financiers exercice 2022",
+      "url": "https://www.brvm.org/sites/default/files/20230609_-_etats_financiers_exercice_2022_-_africa_global_logistics_ci_ex_bollore.pdf",
+      "publishedAt": "2023-06-09",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2022
+      }
+    },
+    {
+      "title": "AFRICA GLOBAL LOGISTICS (EX BOLLORE) : Rapport d'activité du1er trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20230428_-_rapport_dactivite_-_1er_trimestre_2023_-_africa_global_logistics_ex_bollore.pdf",
+      "publishedAt": "2023-04-28",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2023
+      }
+    },
+    {
+      "title": "BOLLORE TRANSPORT & LOGISTICS CI : Rapport d'activité et Attestation des Commissaires Aux Comptes du 1er Semestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221116_-_rapport_dactivite_et_attestation_des_commissaires_aux_comptes_-_1er_semestre_2022_-_bollore_transport_logistics_ci.pdf",
+      "publishedAt": "2022-11-16",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "BOLLORE TRANSPORT & LOGISTICS CI : Rapport d'activité du 3ème trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221103_-_rapport_dactivite_-_3eme_trimestre_2022_-_bollore_transport_logistics_ci.pdf",
+      "publishedAt": "2022-11-03",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2022
+      }
+    },
+    {
+      "title": "BOLLORE TRANSPORT & LOGISTICS CI : Rapport d'activité du 1er Trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20220518_-_rapport_dactivite_-_1er_trimestre_2022_-_bollore_transport_logistics_ci.pdf",
+      "publishedAt": "2022-05-18",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "BOLLORE TRANSPORT & LOGISTICS CI : Etats financiers exercice 2021",
+      "url": "https://www.brvm.org/sites/default/files/20220427_-_etats_financiers_exercice_2021_-_bollore_transport_logistics_ci.pdf",
+      "publishedAt": "2022-04-27",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2021
+      }
+    },
+    {
+      "title": "BOLLORE TRANSPORT & LOGISTICS : Rapport d'activité et Attestation des commissaires aux comptes - 1er semestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20211109_-_rapport_dactivite_et_attestation_des_commissaires_aux_comptes_-_1er_semestre_2021_-_sdsc.pdf",
+      "publishedAt": "2021-11-09",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "BOLLORE TRANSPORT & LOGISTICS CI : Etats financiers consolidés IFRS et Rapport des Commissaires aux comptes sur les états financiers consolidés",
+      "url": "https://www.brvm.org/sites/default/files/20210701_-_btl_ci_2020_-_comptes_consolides_ifrs_-_rapport_general_des_cac.pdf",
+      "publishedAt": "2021-07-01",
+      "type": "etats_financiers_annuels",
+      "period": null
+    },
+    {
+      "title": "BOLLORE TRANSPORT & LOGISTICS CI : Etats financiers individuels IFRS et Rapport des Commissaires aux comptes sur les états financiers individuels",
+      "url": "https://www.brvm.org/sites/default/files/20210701_-_btl_ci_2020_-_comptes_individuels_ifrs_-_rapport_general_des_cac.pdf",
+      "publishedAt": "2021-07-01",
+      "type": "etats_financiers_annuels",
+      "period": null
+    },
+    {
+      "title": "BOLLORE TRANSPORT & LOGISTICS CI : Rapport des commissaires aux comptes sur les états financiers annuels",
+      "url": "https://www.brvm.org/sites/default/files/20210701_-_btl_ci_2020_-_etats_financiers_de_synthese_-_rapport_general_des_cac.pdf",
+      "publishedAt": "2021-07-01",
+      "type": "rapport_audit",
+      "period": null
+    },
+    {
+      "title": "BOLLORE TRANSPORT & LOGISTICS : Rapport d'activités au 1er trimestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20210506_-_rapport_dactivites_au_1er_trimestre_2021_-_bollore_transport_logistics.pdf",
+      "publishedAt": "2021-05-06",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "BOLLORE TRANSPORT & LOGISTICS CI : Etats Financiers - Exercice 2020",
+      "url": "https://www.brvm.org/sites/default/files/20210428_-_etats_financiers_-_exercice_2020_-_bollore_transport_logistics_ci_1.pdf",
+      "publishedAt": "2021-04-28",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2020
+      }
+    },
+    {
+      "title": "BOLLORE TRANSPORT & LOGISTICS CI : Rapport d'activités et Attestation des Commissaires Aux Comptes du 1er semestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20201030_-_rapport_dactivites_et_attestation_des_commissaires_aux_comptes_-_1er_semestre_2020_-_bollore_transport_logistics_ci.pdf",
+      "publishedAt": "2020-10-30",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "BOLLORE TRANSPORT & LOGISTICS CI : Rapport d'activités au 3ème trimestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20201030_-_rapport_dactivites_au_3eme_trimestre_2020_-_bollore_transport_logistics_ci.pdf",
+      "publishedAt": "2020-10-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2020
+      }
+    },
+    {
+      "title": "BOLLORE TRANSPORT & LOGISTICS : Etats Financiers exercice 2019 - Comptes consolidés",
+      "url": "https://www.brvm.org/sites/default/files/20201028_-_etats_financiers_exercice_2019_-_comptes_consolides_-_bollore_transport_logistics.pdf",
+      "publishedAt": "2020-10-28",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "BOLLORE TRANSPORT & LOGISTICS : Etats Financiers exercice 2019 - Comptes individuels",
+      "url": "https://www.brvm.org/sites/default/files/20201028_-_etats_financiers_exercice_2019_-_comptes_individuels_-_bollore_transport_logistics.pdf",
+      "publishedAt": "2020-10-28",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "BOLLORE TRANSPORT & LOGISTICS CI : Rapport d'activité du 1er trimestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20200519_-_rapport_dactivite_du_1er_trimestre_2020_-_bollore_transport_logistics.pdf",
+      "publishedAt": "2020-05-19",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "BOLLORE TRANSPORT & LOGISTICS : Etats financiers exercice 2019",
+      "url": "https://www.brvm.org/sites/default/files/20200511_-_etats_financiers_exercice_2019_-_bollore_transport_logistics.pdf",
+      "publishedAt": "2020-05-11",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "BOLLORE TRANSPORT & LOGISTICS CI : Rapport d'activités du 3e trimestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20191118_-_rapport_dactivite_au_3eme_trimestre_2019_-_bollore_transport_logistics.pdf",
+      "publishedAt": "2019-11-18",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2019
+      }
+    },
+    {
+      "title": "BOLLORE TRANSPORT & LOGISTICS CI : Rapport d'activités au 1er semestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20191031_-_rapport_dactivites_au_1er_semestre_2019_-_bollore.pdf",
+      "publishedAt": "2019-10-31",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "BOLLORE TRANSPORT & LOGISTICS CI : Attestation des Commissaires Aux Comptes au 1er semestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20191031_-_attestation_des_cac_sur_le_rapport_dactivite_semestriel_du_1er_semestre_-_bollore.pdf",
+      "publishedAt": "2019-10-31",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "BOLLORE TRANS. & LOG. CI : Rapport Annuel 2018",
+      "url": "https://www.brvm.org/sites/default/files/rapport_annuel_2018_bollore.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_annuel",
+      "period": null
+    },
+    {
+      "title": "BOLLORE TRANS. & LOG. CI : Etats financiers Exercice 2018",
+      "url": "https://www.brvm.org/sites/default/files/20190502_-_etats_financiers_exercice_2018_-_btl.pdf",
+      "publishedAt": "2019-05-02",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2018
+      }
+    },
+    {
+      "title": "BOLLORE TRANS. & LOG. CI : Rapport d’activités du 1er trimestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20190502_-_rapport_dactivites_du_1er_trimestre_2019_-_btl.pdf",
+      "publishedAt": "2019-05-02",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "BOLLORE TRANS.& LOG. CI : Rapport d’activités du 1er semestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20181105_-_rapport_dactivites_du_1er_semestre_2018_-_bollore_trans.log_._ci.pdf",
+      "publishedAt": "2018-11-05",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "BOLLORE TRANS.& LOG. CI : Attestation des Commissaires aux comptes du rapport d'activités du 1er semestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20181105_-_attestation_des_cac_au_30_juin_2018-bollore_trans.log_._ci.pdf",
+      "publishedAt": "2018-11-05",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "BOLLORE TRANSPORT ET LOGISTICS CI : Rapport d’activités du 1er trimestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20180509_-_rapport_dactivites_1er_trimestre_-_btlci.pdf",
+      "publishedAt": "2018-05-09",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "BOLLORE TRANS.LOG : Etats Financiers",
+      "url": "https://www.brvm.org/sites/default/files/bollore_trans.log_-_etats_financier_2017.pdf",
+      "publishedAt": null,
+      "type": "etats_financiers_annuels",
+      "period": null
+    },
+    {
+      "title": "Attestation des Commissaires Aux Comptes 1er semestre 2017 - BOLLORE TRANSPORT & LOGISTICS CI",
+      "url": "https://www.brvm.org/sites/default/files/20171030_-_attestation_des_cac_au_30-06-2017_-_bollore_t_l_ci.pdf",
+      "publishedAt": "2017-10-30",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2017
+      }
+    },
+    {
+      "title": "Rapport d'Activité 1er Semestre - BOLLORE TRANSPORT & LOGISTICS CI",
+      "url": "https://www.brvm.org/sites/default/files/20171030_-comptes_au_30-06-2017_-_bollore_t_l.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_semestriel",
+      "period": null
+    },
+    {
+      "title": "Etats financier Exercice 2016 - BOLLORE TRANSPORT & LOGISTICS",
+      "url": "https://www.brvm.org/sites/default/files/20170428-etats_financier_exercice_2016-_bollore.pdf",
+      "publishedAt": null,
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2016
+      }
+    },
+    {
+      "title": "Rapport d'activités 1er trimestre 2017 - BOLLORE TRANSPORT & LOGISTICS",
+      "url": "https://www.brvm.org/sites/default/files/20170428-rapport_dactivites_1er_trimestre_2017-_bollore.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2017
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2015 BOLLORE TRANSPORT & LOGISTICS CI",
+      "url": null,
+      "publishedAt": null,
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20160411_-_efp_-_bollore_transport_logistics_ci_-_exercice_2015.pdf",
+      "publishedAt": "2016-04-11",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Rapport semestriel - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20151030_-_rs_-_bollore_transport_logistics_ci_-_exercice_2015.pdf",
+      "publishedAt": "2015-10-30",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2014 BOLLORE TRANSPORT & LOGISTICS",
+      "url": "https://www.brvm.org/sites/default/files/20150622_-_ra_-_bollore_transport_logistics_-_exercice_2014.pdf",
+      "publishedAt": "2015-06-22",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Commentaires sur activités annuelles - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20150602_-_caa_-_bollore_transport_logistics_ci_-_exercice_2014.pdf",
+      "publishedAt": "2015-06-02",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20150407_-_efp_-_bollore_transport_logistics_ci_-_exercice_2014.pdf",
+      "publishedAt": "2015-04-07",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport semestriel - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20141017_-_rs_-_bollore_transport_logistics_ci_-_exercice_2014.pdf",
+      "publishedAt": "2014-10-17",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2013",
+      "url": "https://www.brvm.org/sites/default/files/20140611_-_efp_-_bollore_transport_logistics_ci_-_exercice_2013.pdf",
+      "publishedAt": "2014-06-11",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2012 BOLLORE TRANSPORT & LOGISTICS",
+      "url": "https://www.brvm.org/sites/default/files/20131227_-_ra_-_bollore_transport_logistics_-_exercice_2012.pdf",
+      "publishedAt": "2013-12-27",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Rapport semestriel - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2013",
+      "url": "https://www.brvm.org/sites/default/files/20131030_-_rs_-_bollore_transport_logistics_ci_-_exercice_2013.pdf",
+      "publishedAt": "2013-10-30",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20130801_-_efa_-_bollore_transport_logistics_ci_-_exercice_2012.pdf",
+      "publishedAt": "2013-08-01",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Commentaires sur activités annuelles - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20130801_-_caa_-_bollore_transport_logistics_ci_-_exercice_2012.pdf",
+      "publishedAt": "2013-08-01",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20130430_-_efp_-_bollore_transport_logistics_ci_-_exercice_2012.pdf",
+      "publishedAt": "2013-04-30",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Rapport semestriel - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20121106_-_rs_-_bollore_transport_logistics_ci_-_exercice_2012.pdf",
+      "publishedAt": "2012-11-06",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Commentaires sur activités annuelles - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20120730_-_caa_-_bollore_transport_logistics_ci_-_exercice_2011.pdf",
+      "publishedAt": "2012-07-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2011 BOLLORE TRANSPORT & LOGISTICS",
+      "url": "https://www.brvm.org/sites/default/files/20120723_-_ra_-_bollore_transport_logistics_-_exercice_2011.pdf",
+      "publishedAt": "2012-07-23",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Commentaires sur activités annuelles - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2011 (SDA CI)",
+      "url": "https://www.brvm.org/sites/default/files/20120627_-_caa_-_bollore_transport_logistics_ci_-_exercice_2011_sda_ci.pdf",
+      "publishedAt": "2012-06-27",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - BOLLORE TRANSPORT & LOGISTICS - Exercice 2011 (SDA CI)",
+      "url": "https://www.brvm.org/sites/default/files/20120627_-_efa_-_bollore_transport_logistics_-_exercice_2011_sda_ci.pdf",
+      "publishedAt": "2012-06-27",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2011 (SDA CI)",
+      "url": "https://www.brvm.org/sites/default/files/20120419_-_efp_-_bollore_transport_logistics_ci_-_exercice_2011_sda_ci.pdf",
+      "publishedAt": "2012-04-19",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20120417_-_efp_-_bollore_transport_logistics_ci_-_exercice_2011.pdf",
+      "publishedAt": "2012-04-17",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Rapport semestriel - BOLLORE TRANSPORTS & LOGISTICS CI - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20111102_-_rs_-_bollore_transports_logistics_ci_-_exercice_2011.pdf",
+      "publishedAt": "2011-11-02",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Rapport semestriel - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2011 (SDA CI)",
+      "url": "https://www.brvm.org/sites/default/files/20111021_-_rs_-_bollore_transport_logistics_ci_-_exercice_2011_sda_ci.pdf",
+      "publishedAt": "2011-10-21",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2010 BOLLORE TRANSPORT & LOGISTICS",
+      "url": "https://www.brvm.org/sites/default/files/20110810_-_ra_-_bollore_transport_logistics_-_exercice_2010.pdf",
+      "publishedAt": "2011-08-10",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20110730_-_efa_-_bollore_transport_logistics_ci_-_exercice_2011.pdf",
+      "publishedAt": "2011-07-30",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2010 (SDA)",
+      "url": "https://www.brvm.org/sites/default/files/20110623_-_efa_-_bollore_transport_logistics_ci_-_exercice_2010_sda.pdf",
+      "publishedAt": "2011-06-23",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20110622_-_efa_-_bollore_transport_logistics_ci_-_exercice_2010.pdf",
+      "publishedAt": "2011-06-22",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Rapport semestriel - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2010 (SDA CI)",
+      "url": "https://www.brvm.org/sites/default/files/20101104_-_rs_-_bollore_transport_logistics_ci_-_exercice_2010_sda_ci.pdf",
+      "publishedAt": "2010-11-04",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2009 (SDA)",
+      "url": "https://www.brvm.org/sites/default/files/20101104_-_efa_-_bollore_transport_logistics_ci_-_exercice_2009_sda.pdf",
+      "publishedAt": "2010-11-04",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Rapport semestriel - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20101027_-_rs_-_bollore_transport_logistics_ci_-_exercice_2010.pdf",
+      "publishedAt": "2010-10-27",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20100830_-_efa_-_bollore_transport_logistics_ci_-_exercice_2009.pdf",
+      "publishedAt": "2010-08-30",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2009 BOLLORE TRANSPORT & LOGISTICS",
+      "url": "https://www.brvm.org/sites/default/files/20100622_-_ra_-_bollore_transport_logistics_-_exercice_2009.pdf",
+      "publishedAt": "2010-06-22",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2009 (SDA CI)",
+      "url": "https://www.brvm.org/sites/default/files/20100504_-_efp_-_bollore_transport_logistics_ci_-_exercice_2009_sda_ci.pdf",
+      "publishedAt": "2010-05-04",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20100428_-_efp_-_bollore_transport_logistics_ci_-_exercice_2009.pdf",
+      "publishedAt": "2010-04-28",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Rapport semestriel - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20091030_-_rs_-_bollore_transport_logistics_ci_-_exercice_2009.pdf",
+      "publishedAt": "2009-10-30",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2004 BOLLORE TRANSPORT & LOGISTICS CI (SAGA)",
+      "url": "https://www.brvm.org/sites/default/files/20090923_-_ra_-_bollore_transport_logistics_ci_-_exercice_2004_saga.pdf",
+      "publishedAt": "2009-09-23",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2004
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2005 BOLLORE TRANSPORT & LOGISTICS CI (SAGA)",
+      "url": "https://www.brvm.org/sites/default/files/20090923_-_ra_-_bollore_transport_logistics_ci_-_exercice_2005_saga.pdf",
+      "publishedAt": "2009-09-23",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2005
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2006 BOLLORE TRANSPORT & LOGISTICS CI (SDV-SAGA)",
+      "url": "https://www.brvm.org/sites/default/files/20090923_-_ra_-_bollore_transport_logistics_ci_-_exercice_2006_sdv-saga.pdf",
+      "publishedAt": "2009-09-23",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2006
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2007 BOLLORE TRANSPORT & LOGISTICS CI (SDV-SAGA)",
+      "url": "https://www.brvm.org/sites/default/files/20090923_-_ra_-_bollore_transport_logistics_ci_-_exercice_2007_sdv-saga.pdf",
+      "publishedAt": "2009-09-23",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2007
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BERNABE CI - Exercice 2006",
+      "url": "https://www.brvm.org/sites/default/files/20090915_-_efp_-_bernabe_ci_-_exercice_2006.pdf",
+      "publishedAt": "2009-09-15",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2006
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2003 (SAGA CI)",
+      "url": "https://www.brvm.org/sites/default/files/20090915_-_efp_-_bollore_transport_logistics_ci_-_exercice_2003_saga_ci.pdf",
+      "publishedAt": "2009-09-15",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2003
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2004 (SAGA CI)",
+      "url": "https://www.brvm.org/sites/default/files/20090915_-_efp_-_bollore_transport_logistics_ci_-_exercice_2004_saga_ci.pdf",
+      "publishedAt": "2009-09-15",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2004
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2005 (SAGA)",
+      "url": "https://www.brvm.org/sites/default/files/20090915_-_efp_-_bollore_transport_logistics_ci_-_exercice_2005_saga.pdf",
+      "publishedAt": "2009-09-15",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2005
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2006 (SDV-SAGA CI)",
+      "url": "https://www.brvm.org/sites/default/files/20090915_-_efp_-_bollore_transport_logistics_ci_-_exercice_2006_sdv-saga_ci.pdf",
+      "publishedAt": "2009-09-15",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2006
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2007 (SDV-SAGA CI)",
+      "url": "https://www.brvm.org/sites/default/files/20090915_-_efp_-_bollore_transport_logistics_ci_-_exercice_2007_sdv-saga_ci.pdf",
+      "publishedAt": "2009-09-15",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2007
+      }
+    },
+    {
+      "title": "Rapport semestriel - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2009 - (SDA CI)",
+      "url": "https://www.brvm.org/sites/default/files/20090806_-_rs_-_bollore_transport_logistics_ci_-_exercice_2009_-_sda_ci.pdf",
+      "publishedAt": "2009-08-06",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2008 BOLLORE TRANSPORT & LOGISTICS CI (SDV-SAGA)",
+      "url": "https://www.brvm.org/sites/default/files/20090724_-_ra_-_bollore_transport_logistics_ci_-_exercice_2008_sdv-saga.pdf",
+      "publishedAt": "2009-07-24",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2008
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BOLLORE TRANSPORT & LOGISTICs CI - Exercice 2008 (SDA CI)",
+      "url": "https://www.brvm.org/sites/default/files/20090602_-_efp_-_bollore_transport_logistics_ci_-_exercice_2008_sda_ci.pdf",
+      "publishedAt": "2009-06-02",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2008
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2003 BOLLORE TRANSPORT & LOGISTICS CI (SAGA)",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_bollore_transport_logistics_ci_-_exercice_2003_saga.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2003
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 1998 BOLLORE TRANSPORT & LOGISTICS CI (SAGA)",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_bollore_transport_logistics_ci_-_exercice_1998_saga.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 1998
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2000 BOLLORE TRANSPORT & LOGISTICS CI (SAGA)",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_bollore_transport_logistics_ci_-_exercice_2000_saga.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2000
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2001 BOLLORE TRANSPORT & LOGISTICS CI (SAGA)",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_bollore_transport_logistics_ci_-_exercice_2001_saga.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2001
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2002 BOLLORE TRANSPORT & LOGISTICS CI (SAGA)",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_bollore_transport_logistics_ci_-_exercice_2002_saga.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2002
+      }
+    },
+    {
+      "title": "Rapport semestriel - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2008 (SDV-SAGA CI)",
+      "url": "https://www.brvm.org/sites/default/files/20081103_-_rs_-_bollore_transport_logistics_ci_-_exercice_2008_sdv-saga_ci.pdf",
+      "publishedAt": "2008-11-03",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2008
+      }
+    },
+    {
+      "title": "Rapport semestriel - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2007 (SDV-SAGA CI)",
+      "url": "https://www.brvm.org/sites/default/files/20071031_-_rs_-_bollore_transport_logistics_ci_-_exercice_2007_sdv-saga_ci.pdf",
+      "publishedAt": "2007-10-31",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2007
+      }
+    },
+    {
+      "title": "Rapport semestriel - BOLLORE TRANSPORT & LOGISTICS CI - Exercice 2006 (SAGA CI)",
+      "url": "https://www.brvm.org/sites/default/files/20061106_-_rs_-_bollore_transport_logistics_ci_-_exercice_2006_saga_ci.pdf",
+      "publishedAt": "2006-11-06",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2006
+      }
+    },
+    {
+      "title": "Rapport semestriel - BOLLORE TRANSPORT & LOGISTICS - Exercice 2005 (SAGA)",
+      "url": "https://www.brvm.org/sites/default/files/20051229_-_rs_-_bollore_transport_logistics_-_exercice_2005_saga.pdf",
+      "publishedAt": "2005-12-29",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2005
+      }
+    }
+  ]
+}

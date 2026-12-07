@@ -1,0 +1,22 @@
+{
+  "id": "CIEC-FY2007-FR",
+  "type": "etats_financiers_annuels",
+  "company": "CIEC",
+  "period": {
+    "type": "FY",
+    "start": "2007-01-01",
+    "end": "2007-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20090915_-_efp_-_cie_ci_-_exercice_2007.pdf",
+  "sha256": "250e942156a6b9de3daf1d4b616131934c37dd7fd6c2a48f30f7d50eee4c6028",
+  "sizeBytes": 12684,
+  "publishedAt": "2009-09-15",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

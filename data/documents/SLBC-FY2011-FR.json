@@ -1,0 +1,22 @@
+{
+  "id": "SLBC-FY2011-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SLBC",
+  "period": {
+    "type": "FY",
+    "start": "2011-01-01",
+    "end": "2011-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20120425_-_efa_-_solibra_ci_-_exercice_2011.pdf",
+  "sha256": "aa95618f2a55ba5d05d381a5931113543bc5616174ac5cee262d22de469ce49f",
+  "sizeBytes": 81610,
+  "publishedAt": "2012-04-25",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

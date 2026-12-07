@@ -1,0 +1,22 @@
+{
+  "id": "SGBC-FY2011-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SGBC",
+  "period": {
+    "type": "FY",
+    "start": "2011-01-01",
+    "end": "2011-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20120711_-_efa_-_sgb_ci_-_exercice_2011.pdf",
+  "sha256": "88de9a383831e49f4a8135233b17875e7d94ef37225175ac3af5547e9ef63fa6",
+  "sizeBytes": 527563,
+  "publishedAt": "2012-07-11",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

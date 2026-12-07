@@ -1,0 +1,22 @@
+{
+  "id": "BOAC-FY2012-FR",
+  "type": "etats_financiers_annuels",
+  "company": "BOAC",
+  "period": {
+    "type": "FY",
+    "start": "2012-01-01",
+    "end": "2012-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20130731_-_efa_-_bank_of_africa_ci_-_exercice_2012.pdf",
+  "sha256": "7164ca68906dfe2de68eb8c098fbc3738de38d946ac2a6b70430db7387faa4dc",
+  "sizeBytes": 58999,
+  "publishedAt": "2013-07-31",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

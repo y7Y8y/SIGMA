@@ -1,0 +1,22 @@
+{
+  "id": "NSBC-FY2023-FR",
+  "type": "etats_financiers_annuels",
+  "company": "NSBC",
+  "period": {
+    "type": "FY",
+    "start": "2023-01-01",
+    "end": "2023-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20240328_-_etats_financiers_-_exercice_2023_-_nsia_banque_ci.pdf",
+  "sha256": "933b9c4adb86f234e81fe28398ca2dae9e22104cad17868babf08f551562289b",
+  "sizeBytes": 1304650,
+  "publishedAt": "2024-03-28",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

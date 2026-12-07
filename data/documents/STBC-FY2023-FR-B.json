@@ -1,0 +1,22 @@
+{
+  "id": "STBC-FY2023-FR-B",
+  "type": "etats_financiers_annuels",
+  "company": "STBC",
+  "period": {
+    "type": "FY",
+    "start": "2023-01-01",
+    "end": "2023-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20230814_-_etats_financiers_certifies_et_approuves_-_exercice_2022_-_sitab_ci.pdf",
+  "sha256": "80d20de3b08a399d4c690e8bc88aa5fca2b969676a156f4729fee953b82aee96",
+  "sizeBytes": 271763,
+  "publishedAt": "2023-08-14",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

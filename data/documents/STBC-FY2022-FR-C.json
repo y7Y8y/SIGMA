@@ -1,0 +1,22 @@
+{
+  "id": "STBC-FY2022-FR-C",
+  "type": "etats_financiers_annuels",
+  "company": "STBC",
+  "period": {
+    "type": "FY",
+    "start": "2022-01-01",
+    "end": "2022-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20230427_-_etats_financiers_syscohada_exercice_2022_-_sitab_ci.pdf",
+  "sha256": "555dec5b3320c8fe00a3f92786dcbf59191fadd5d4cd170846eff6f440158e18",
+  "sizeBytes": 110612,
+  "publishedAt": "2023-04-27",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

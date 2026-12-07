@@ -1,0 +1,22 @@
+{
+  "id": "SDSC-FY2009-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SDSC",
+  "period": {
+    "type": "FY",
+    "start": "2009-01-01",
+    "end": "2009-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20101104_-_efa_-_bollore_transport_logistics_ci_-_exercice_2009_sda.pdf",
+  "sha256": "92002587860ca4b2c55f0d195c9916e96909311012baefd36610464af6d341c1",
+  "sizeBytes": 388263,
+  "publishedAt": "2010-11-04",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

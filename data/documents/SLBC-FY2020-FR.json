@@ -1,0 +1,22 @@
+{
+  "id": "SLBC-FY2020-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SLBC",
+  "period": {
+    "type": "FY",
+    "start": "2020-01-01",
+    "end": "2020-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20210504_-_etats_financiers_-_exercice_2020_-_solibra_ci.pdf",
+  "sha256": "0c093ecf15f9bee229f2c01c1e6adf4546b58041c056ac180580456f35c4fa17",
+  "sizeBytes": 32769,
+  "publishedAt": "2021-05-04",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "SDSC-FY2022-FR-B",
+  "type": "etats_financiers_annuels",
+  "company": "SDSC",
+  "period": {
+    "type": "FY",
+    "start": "2022-01-01",
+    "end": "2022-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20230609_-_etats_financiers_exercice_2022_-_africa_global_logistics_ci_ex_bollore.pdf",
+  "sha256": "1e54dbf95fbdcf3cc26ab118b62ec9c73150bbe218db6027a21729968c0bc151",
+  "sizeBytes": 2390574,
+  "publishedAt": "2023-06-09",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

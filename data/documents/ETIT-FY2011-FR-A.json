@@ -1,0 +1,22 @@
+{
+  "id": "ETIT-FY2011-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "ETIT",
+  "period": {
+    "type": "FY",
+    "start": "2011-01-01",
+    "end": "2011-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20120329_-_efp_-_ecobank_tg_-_exercice_2011.pdf",
+  "sha256": "db961e750830122e3f2437fd0eb3407388d5fb7d12ec880c91b27735eb4337f9",
+  "sizeBytes": 229345,
+  "publishedAt": "2012-03-29",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

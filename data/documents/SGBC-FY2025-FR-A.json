@@ -1,0 +1,22 @@
+{
+  "id": "SGBC-FY2025-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "SGBC",
+  "period": {
+    "type": "FY",
+    "start": "2025-01-01",
+    "end": "2025-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20260416_-_rapport_dactivites_annuel_et_etats_financiers_-_exercice_2025_-_societe_generale_ci.pdf",
+  "sha256": "edcd61319f7c835d6eec8efd8f2e71c98b844c3af53ab0ad8915d250918700e7",
+  "sizeBytes": 3092756,
+  "publishedAt": "2026-04-16",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

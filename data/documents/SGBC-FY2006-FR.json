@@ -1,0 +1,22 @@
+{
+  "id": "SGBC-FY2006-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SGBC",
+  "period": {
+    "type": "FY",
+    "start": "2006-01-01",
+    "end": "2006-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20091026_-_efp_-_sgb_ci_-_exercice_2006.pdf",
+  "sha256": "468b44e2a6c6098a93b821dd197b8fe0451cbc12a9ca4efd16699de1eb695304",
+  "sizeBytes": 9577,
+  "publishedAt": "2009-10-26",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ORAC-FY2022-FR",
+  "type": "etats_financiers_annuels",
+  "company": "ORAC",
+  "period": {
+    "type": "FY",
+    "start": "2022-01-01",
+    "end": "2022-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20230214_-_etats_financiers_consolides_exercice_2022_-_orange_ci.pdf",
+  "sha256": "e2a2eeb3db6fe2a94fe890d37021e1ad86355e839e22d1df16b2368573720691",
+  "sizeBytes": 1032340,
+  "publishedAt": "2023-02-14",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

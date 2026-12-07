@@ -1,0 +1,22 @@
+{
+  "id": "SDSC-FY2020-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SDSC",
+  "period": {
+    "type": "FY",
+    "start": "2020-01-01",
+    "end": "2020-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20210428_-_etats_financiers_-_exercice_2020_-_bollore_transport_logistics_ci_1.pdf",
+  "sha256": "85d20e70f3be6dae1868856b1d5225dfeaef4ee183be979525819bc80a64e835",
+  "sizeBytes": 2330542,
+  "publishedAt": "2021-04-28",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

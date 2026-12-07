@@ -1,0 +1,22 @@
+{
+  "id": "SDSC-FY2003-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SDSC",
+  "period": {
+    "type": "FY",
+    "start": "2003-01-01",
+    "end": "2003-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20090915_-_efp_-_bollore_transport_logistics_ci_-_exercice_2003_saga_ci.pdf",
+  "sha256": "19a2e138e7ec8edc8e194fa117f97e46a65e30eeca8cc5b9bad7ac0d6fb14d51",
+  "sizeBytes": 22697,
+  "publishedAt": "2009-09-15",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

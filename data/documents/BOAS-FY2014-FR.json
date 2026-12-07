@@ -1,0 +1,22 @@
+{
+  "id": "BOAS-FY2014-FR",
+  "type": "etats_financiers_annuels",
+  "company": "BOAS",
+  "period": {
+    "type": "FY",
+    "start": "2014-01-01",
+    "end": "2014-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20150408_-_efp_-_bank_of_africa_sn_-_exercice_2014.pdf",
+  "sha256": "060bd66f7c3e521ee82fca04c7c01d0ee306e730a82af485ae05a90d6409287d",
+  "sizeBytes": 51619,
+  "publishedAt": "2015-04-08",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

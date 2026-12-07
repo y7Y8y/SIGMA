@@ -1,0 +1,22 @@
+{
+  "id": "STBC-FY2020-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "STBC",
+  "period": {
+    "type": "FY",
+    "start": "2020-01-01",
+    "end": "2020-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20210430_-_etats_financiers_-_exercice_2020_-_sitab_ci.pdf",
+  "sha256": "b8f4f71f54151f8def53ee4aa837316ce194d081d099457ff7f71205cd4c0d45",
+  "sizeBytes": 130013,
+  "publishedAt": "2021-04-30",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

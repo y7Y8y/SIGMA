@@ -1,0 +1,22 @@
+{
+  "id": "STBC-FY2013-FR",
+  "type": "etats_financiers_annuels",
+  "company": "STBC",
+  "period": {
+    "type": "FY",
+    "start": "2013-01-01",
+    "end": "2013-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20140602_-_efp_-_sitab_ci_-_exercice_2013.pdf",
+  "sha256": "026ab50a27944c664fae3829b9a5aca3a04a2219f520be15fd5c9ceb2d993c40",
+  "sizeBytes": 49913,
+  "publishedAt": "2014-06-02",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

@@ -1,0 +1,994 @@
+{
+  "ticker": "SGBC",
+  "slug": "sgci",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official",
+    "url": "https://www.brvm.org/fr/rapports-societe-cotes/sgci"
+  },
+  "fetchedAt": "2026-12-07",
+  "rights": "usage privé d'analyse — référencer l'URL publique ; ne pas redistribuer le contenu des fichiers",
+  "typeFacets": {
+    "58": "Rapports annuels",
+    "57": "Etats Financiers",
+    "59": "Rapports semestriels",
+    "60": "Rapports trimestriels",
+    "56": "Commentaires sur l'activité"
+  },
+  "issuerAliases": [
+    "SOCIETE GENERALE"
+  ],
+  "count": 99,
+  "anomalies": [],
+  "publications": [
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activités - 3e trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20261030_-_rapport_dactivites_-_3e_trimestre_2026_-_societe_generale_ci.pdf",
+      "publishedAt": "2026-10-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2026
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activités - 1er semestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20260831_-_rapport_dactivites_-_1er_semestre_2026_-_societe_generale_ci.pdf",
+      "publishedAt": "2026-08-31",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activités - 1er trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20260430_-_rapport_dactivites_-_1er_trimestre_2026_-_societe_generale_ci.pdf",
+      "publishedAt": "2026-04-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activités annuel et Etats Financiers - Exercice 2025 - (Annule et remplace le précédent)",
+      "url": "https://www.brvm.org/sites/default/files/20260421_-_rapport_dactivites_annuel_et_etats_financiers_-_exercice_2025_-_societe_generale_ci_annule_et_remplace_le_precedent.pdf",
+      "publishedAt": "2026-04-21",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activités annuel et Etats Financiers - Exercice 2025",
+      "url": "https://www.brvm.org/sites/default/files/20260416_-_rapport_dactivites_annuel_et_etats_financiers_-_exercice_2025_-_societe_generale_ci.pdf",
+      "publishedAt": "2026-04-16",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CÔTE D'IVOIRE : Rapport d'activités - 3ème trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20251029_-_rapport_dactivites_-_3eme_trimestre_2025_-_societe_generale_ci.pdf",
+      "publishedAt": "2025-10-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CÔTE D'IVOIRE : Rapport d'activités - 1er semestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20250828_-_rapport_dactivites_-_1er_semestre_2025_-_societe_generale_ci.pdf",
+      "publishedAt": "2025-08-28",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CÔTE D'IVOIRE : Rapport d'activités du 1er trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20250423_-_rapport_dactivites_-_1er_trimestre_2025_-_societe_generale_ci.pdf",
+      "publishedAt": "2025-04-23",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CÔTE D'IVOIRE : Rapport d'activités annuel - Exercice 2024",
+      "url": "https://www.brvm.org/sites/default/files/20250207_-_rapport_dactivites_annuel_-_exercice_2024_-_societe_generale_ci.pdf",
+      "publishedAt": "2025-02-07",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2024
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activités - 3ème trimestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20241030_-_rapport_dactivites_-_3eme_trimestre_2024_-_societe_generale_ci.pdf",
+      "publishedAt": "2024-10-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2024
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CÔTE D'IVOIRE : Rapport d'activités - 1er semestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20240905_-_rapport_dactivites_du_premier_semestre_2024_-_societe_generale_ci.pdf",
+      "publishedAt": "2024-09-05",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activités - 1er trimestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20240430_-_rapport_dactivites_-_1er_trimestre_2024_-_societe_generale_ci.pdf",
+      "publishedAt": "2024-04-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activités annuel - Exercice 2023",
+      "url": "https://www.brvm.org/sites/default/files/20240209_-_rapport_dactivites_annuel_-_exercice_2023_-_societe_generale_ci.pdf",
+      "publishedAt": "2024-02-09",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CÔTE D'IVOIRE : Rapport d'activités - 3ème trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20231031_-_rapport_dactivites_-_3eme_trimestre_2023_-_societe_generale_ci.pdf",
+      "publishedAt": "2023-10-31",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CÔTE D'IVOIRE : Rapport d'activités du 1er Semestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20230906_-_rapport_dactivites_-_1er_semestre_2023_-_societe_generale_ci.pdf",
+      "publishedAt": "2023-09-06",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activité annuel 2022",
+      "url": "https://www.brvm.org/sites/default/files/20230428_-_rapport_dactivite_annuel_2022_-_sgci.pdf",
+      "publishedAt": "2023-04-28",
+      "type": "rapport_activites_annuel",
+      "period": null
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activité du 1er trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20230428_-_rapport_dactivite_-_1er_trimestre_2023_-_sgci.pdf",
+      "publishedAt": "2023-04-28",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activité comptes annuels 2022",
+      "url": "https://www.brvm.org/sites/default/files/rapport_dactivite_sgci_2022.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_annuel",
+      "period": null
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activité du 3ème trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221031_-_rapport_dactivite_-_3eme_trimestre_2022_-_sgci.pdf",
+      "publishedAt": "2022-10-31",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2022
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activité - 1er semestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20220826_-_rapport_dactivite_-_1er_semestre_2022_-_societe_generale_ci.pdf",
+      "publishedAt": "2022-08-26",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "SOCIÉTÉ GENERALE CI : États financiers certifiés Exercice 2021",
+      "url": "https://www.brvm.org/sites/default/files/20220630_-_etats_financiers_certifies_exercice_2021_-_societe_generale_ci_0.pdf",
+      "publishedAt": "2022-06-30",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2021
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activité 1er trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20220429_-_rapport_dactivite_-_1er_trimestre_2022_-_sgci_ci.pdf",
+      "publishedAt": "2022-04-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : États financiers exercice 2021",
+      "url": "https://www.brvm.org/sites/default/files/20220210_-_etats_financiers_exercice_2021_-_societe_general_ci.pdf",
+      "publishedAt": "2022-02-10",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2021
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activité au 3ème trimestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20211029_-_rapport_dactivite_au_3eme_trimestre_2021_-_sgci.pdf",
+      "publishedAt": "2021-10-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2021
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activités au 1er semestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20210907_-_rapport_dactivites_au_1er_semestre_2021_-_sgci.pdf",
+      "publishedAt": "2021-09-07",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CÔTE D'IVOIRE : Rapport d'activités au 1er trimestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20210430_-_rapport_dactivites_au_1er_trimestre_2021_-_sgci.pdf",
+      "publishedAt": "2021-04-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activité exercice 2020",
+      "url": "https://www.brvm.org/sites/default/files/20210412_-_rapport_dactivite_exercice_2020_-_sgci.pdf",
+      "publishedAt": "2021-04-12",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2020
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activités du 1er semestre 2020 (Annule et remplace le précédent)",
+      "url": "https://www.brvm.org/sites/default/files/20201005_-_rapport_dactivite_1er_semestre2020_sgci_.pdf",
+      "publishedAt": "2020-10-05",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Etats financiers du 1er semestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20200930_-_sgci_etat_financiers_1er_semestre_2020.pdf",
+      "publishedAt": "2020-09-30",
+      "type": "etats_financiers_intermediaires",
+      "period": {
+        "type": "H1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activité du 1er semestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20200930_-_sgci_rapport_dactivite_1er_semestre_2020.pdf",
+      "publishedAt": "2020-09-30",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Etats financiers certifiés et approuvés exercice 2019 (Annule et remplace le précédent)",
+      "url": "https://www.brvm.org/sites/default/files/20200903_-_etats_financiers_certifies_et_approuves_exercice_2019_-_societe_generale_ci_annule_et_remplace_le_precedent.pdf",
+      "publishedAt": "2020-09-03",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Etats financiers certifiés et approuvés exercice 2019",
+      "url": "https://www.brvm.org/sites/default/files/20200812_-_etats_financiers_certifies_et_approuves_exercice_2019_-_societe_generale_ci.pdf",
+      "publishedAt": "2020-08-12",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activité du 1er trimestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20200505_-_rapport_dactivite_du_1er_trimestre_2020_-_sgci.pdf",
+      "publishedAt": "2020-05-05",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Etats financiers exercice 2019 (Annule et remplace le précédent)",
+      "url": "https://www.brvm.org/sites/default/files/20200429_-_etats_financiers_exercice_2019_-_societe_generale_ci_annule_et_remplace_le_precedent.pdf",
+      "publishedAt": "2020-04-29",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Etats financiers exercice 2019",
+      "url": "https://www.brvm.org/sites/default/files/20200428_-_etats_financiers_exercice_2019_-_societe_generale_ci.pdf",
+      "publishedAt": "2020-04-28",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d’activités – Résultats 2019",
+      "url": "https://www.brvm.org/sites/default/files/20200428_-_rapport_dactivite_annuel_2019_-_societe_generale_ci.pdf",
+      "publishedAt": "2020-04-28",
+      "type": "resultats_financiers",
+      "period": null
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Rapport d'activités du 1er semestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20191007_-_rapport_dactivite_du_1er_semestre_-_sg_ci.pdf",
+      "publishedAt": "2019-10-07",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SG CI : Rapport Annuel 2018",
+      "url": "https://www.brvm.org/sites/default/files/rapport_annuel_2018_sgci.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_annuel",
+      "period": null
+    },
+    {
+      "title": "SOCIÉTÉ GÉNÉRALE CI : Etats Financiers certifiés et approuvés - exercice 2018",
+      "url": "https://www.brvm.org/sites/default/files/20190731_-_etats_financiers_certifies_et_approuves_exercice_2018_-_societe_generale_ci.pdf",
+      "publishedAt": "2019-07-31",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2018
+      }
+    },
+    {
+      "title": "SOCIETE GENERALE CI : Etats financiers Exercice 2018",
+      "url": "https://www.brvm.org/sites/default/files/20190509_-_etats_financiers_exercice_2018_-_sgci.pdf",
+      "publishedAt": "2019-05-09",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2018
+      }
+    },
+    {
+      "title": "SGB CI : Rapport d’activités du 1er trimestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20190502_-_rapport_dactivites_du_1er_trimestre_2019_-_sgbc.pdf",
+      "publishedAt": "2019-05-02",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SGB CI : Rapport d'activité du 1er trimestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20180509_-_resultats_premier_trimestre_2018_-_sgbci.pdf",
+      "publishedAt": "2018-05-09",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "SGB CI : Rapport d'activité du 1er semestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20181011_-_rapport_dactivite_1er_semestriel_2018_-_sgbci.pdf",
+      "publishedAt": "2018-10-11",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "SGB CÔTE D'IVOIRE : Etats financiers Exercice 2017",
+      "url": "https://www.brvm.org/sites/default/files/20180424_-etats_fin_sgbci.pdf",
+      "publishedAt": null,
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2017
+      }
+    },
+    {
+      "title": "Rapport d'activités troisième trimestre - SGBCI",
+      "url": "https://www.brvm.org/sites/default/files/20171228-rapport_dactivites_troisieme_trimestre-_sgbci.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_trimestriel",
+      "period": null
+    },
+    {
+      "title": "Rapport d'activités 1er semestre 2017 - SGBCI",
+      "url": "https://www.brvm.org/sites/default/files/20171025_-_rapport_dactivites_1er_semestre_-_sgbci-_exercice_2017_1.pdf",
+      "publishedAt": "2017-10-25",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2017
+      }
+    },
+    {
+      "title": "Attestation des Commissaires Aux Comptes 1er semestre 2017 - SGBCI",
+      "url": "https://www.brvm.org/sites/default/files/20171027-attestation_des_cac_sgbci.pdf",
+      "publishedAt": null,
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2017
+      }
+    },
+    {
+      "title": "Rapport d'activités 1er semestre 2017 - SGBCI",
+      "url": "https://www.brvm.org/sites/default/files/20171025_-_rapport_dactivites_1er_semestre_-_sgbci-_exercice_2017.pdf",
+      "publishedAt": "2017-10-25",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2017
+      }
+    },
+    {
+      "title": "Résultat_ 1er semestre- SGBCI",
+      "url": "https://www.brvm.org/sites/default/files/20170731-_resultat_1er_semestre-_sgbci.pdf",
+      "publishedAt": null,
+      "type": "resultats_financiers",
+      "period": null
+    },
+    {
+      "title": "Rapport d'activité su 1er trimestre 2017 - SGBCI CI",
+      "url": "https://www.brvm.org/sites/default/files/20170511-_rapport_dactivite_su_1er_trimestre_annee_2017_-sgbci_ci.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2017
+      }
+    },
+    {
+      "title": "Etats financier Exercice 2016- SGBCI",
+      "url": "https://www.brvm.org/sites/default/files/20170425-_etats_financier_exercice_2016-_sgbci.pdf",
+      "publishedAt": null,
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2016
+      }
+    },
+    {
+      "title": "Rapport d'activité du 3e trimestre 2016 - SGB CI",
+      "url": "https://www.brvm.org/sites/default/files/20161201_-_rapport_dactivite_du_3e_trimestre_2016_-_sgb_ci.pdf",
+      "publishedAt": "2016-12-01",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2016
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - SGB CI - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20160721_-_efa_-_sgb_ci_-_exercice_2015.pdf",
+      "publishedAt": "2016-07-21",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SGB CI - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20160427_-_efp_-_sgb_ci_-_exercice_2015.pdf",
+      "publishedAt": "2016-04-27",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Rapport premier trimestre - SGB CI - Exercice 2016",
+      "url": "https://www.brvm.org/sites/default/files/20160427_-_rt1_-_sgb_ci_-_exercice_2016.pdf",
+      "publishedAt": "2016-04-27",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2016
+      }
+    },
+    {
+      "title": "Rapport semestriel - SGB CI - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20151028_-_rs_-_sgb_ci_-_exercice_2015.pdf",
+      "publishedAt": "2015-10-28",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2014 SGB CI",
+      "url": "https://www.brvm.org/sites/default/files/20150904_-_ra_-_sgb_ci_-_exercice_2014.pdf",
+      "publishedAt": "2015-09-04",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - SGB CI - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20150728_-_efa_-_sgb_ci_-_exercice_2014.pdf",
+      "publishedAt": "2015-07-28",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport de gestion Exercice 2014 SGB CI",
+      "url": "https://www.brvm.org/sites/default/files/20150707_-_rg_-_sgb_ci_-_exercice_2014.pdf",
+      "publishedAt": "2015-07-07",
+      "type": "rapport_de_gestion",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SGB CI - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20150424_-_efp_-_sgb_ci_-_exercice_2014.pdf",
+      "publishedAt": "2015-04-24",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport semestriel - SGB CI - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20141001_-_rs_-_sgb_ci_-_exercice_2014.pdf",
+      "publishedAt": "2014-10-01",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SGB CI - Exercice 2013",
+      "url": "https://www.brvm.org/sites/default/files/20140429_-_efp_-_sgb_ci_-_exercice_2013.pdf",
+      "publishedAt": "2014-04-29",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Rapport semestriel - SGB CI - Exercice 2013 - Exercice 2013",
+      "url": "https://www.brvm.org/sites/default/files/20131028_-_rs_-_sgb_ci_-_exercice_2013_-_exercice_2013.pdf",
+      "publishedAt": "2013-10-28",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - SGB CI - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20130821_-_efa_-_sgb_ci_-_exercice_2012.pdf",
+      "publishedAt": "2013-08-21",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Commentaires sur activités annuelles - SGB CI - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20130821_-_caa_-_sgb_ci_-_exercice_2012.pdf",
+      "publishedAt": "2013-08-21",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2012 SGB CI",
+      "url": "https://www.brvm.org/sites/default/files/20130820_-_ra_-_sgb_ci_-_exercice_2012.pdf",
+      "publishedAt": "2013-08-20",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SGB CI - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20130617_-_efp_-_sgb_ci_-_exercice_2012.pdf",
+      "publishedAt": "2013-06-17",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Rapport semestriel - SGB CI - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20121107_-_rs_-_sgb_ci_-_exercice_2012.pdf",
+      "publishedAt": "2012-11-07",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2011 SGB CI",
+      "url": "https://www.brvm.org/sites/default/files/20120720_-_ra_-_sgb_ci_-_exercice_2011.pdf",
+      "publishedAt": "2012-07-20",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - SGB CI - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20120711_-_efa_-_sgb_ci_-_exercice_2011.pdf",
+      "publishedAt": "2012-07-11",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Rapport semestriel - SGB CI - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20111121_-_rs_-_sgb_ci_-_exercice_2011.pdf",
+      "publishedAt": "2011-11-21",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2010 SGB CI",
+      "url": "https://www.brvm.org/sites/default/files/20111004_-_ra_-_sgb_ci_-_exercice_2010.pdf",
+      "publishedAt": "2011-10-04",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - SGB CI - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20110912_-_efa_-_sgb_ci_-_exercice_2010.pdf",
+      "publishedAt": "2011-09-12",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Commentaires sur activités annuelles - SGB CI - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20110912_-_caa_-_sgb_ci_-_exercice_2010.pdf",
+      "publishedAt": "2011-09-12",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SGB CI - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20110802_-_efp_-_sgb_ci_-_exercice_2010.pdf",
+      "publishedAt": "2011-08-02",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Rapport semestriel - SGB CI - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20101104_-_rs_-_sgb_ci_-_exercice_2010.pdf",
+      "publishedAt": "2010-11-04",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - SGB CI - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20100831_-_efa_-_sgb_ci_-_exercice_2009.pdf",
+      "publishedAt": "2010-08-31",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SGB CI - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20100531_-_efp_-_sgb_ci_-_exercice_2009.pdf",
+      "publishedAt": "2010-05-31",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Rapport semestriel - SGB CI - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20091030_-_rs_-_sgb_ci_-_exercice_2009.pdf",
+      "publishedAt": "2009-10-30",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SGB CI - Exercice 2005",
+      "url": "https://www.brvm.org/sites/default/files/20091026_-_efp_-_sgb_ci_-_exercice_2005.pdf",
+      "publishedAt": "2009-10-26",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2005
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - SGB CI - Exercice 2003",
+      "url": "https://www.brvm.org/sites/default/files/20091026_-_efa_-_sgb_ci_-_exercice_2003.pdf",
+      "publishedAt": "2009-10-26",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2003
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SGB CI - Exercice 2006",
+      "url": "https://www.brvm.org/sites/default/files/20091026_-_efp_-_sgb_ci_-_exercice_2006.pdf",
+      "publishedAt": "2009-10-26",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2006
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2004 SGB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090923_-_ra_-_sgb_ci_-_exercice_2004.pdf",
+      "publishedAt": "2009-09-23",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2004
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2005 SGB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090923_-_ra_-_sgb_ci_-_exercice_2005.pdf",
+      "publishedAt": "2009-09-23",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2005
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2006 SGB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090923_-_ra_-_sgb_ci_-_exercice_2006.pdf",
+      "publishedAt": "2009-09-23",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2006
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2008 SGB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090626_-_ra_-_sgb_ci_-_exercice_2008.pdf",
+      "publishedAt": "2009-06-26",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2008
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2009 SGB CI",
+      "url": "https://www.brvm.org/sites/default/files/20100618_-_ra_-_sgb_ci_-_exercice_2009.pdf",
+      "publishedAt": "2010-06-18",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2007 SGB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090611_-_ra_-_sgb_ci_-_exercice_2007.pdf",
+      "publishedAt": "2009-06-11",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2007
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SGB CI - Exercie 2008",
+      "url": "https://www.brvm.org/sites/default/files/20090604_-_efp_-_sgb_ci_-_exercie_2008.pdf",
+      "publishedAt": "2009-06-04",
+      "type": "etats_financiers_annuels",
+      "period": null
+    },
+    {
+      "title": "Rapport annuel Exercice 2002 SGB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sgb_ci_-_exercice_2002.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2002
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2004 SGB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sgb_ci_-_exercice_2004.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2004
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 1999 SGB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sgb_ci_-_exercice_1999.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 1999
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2000 SGB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sgb_ci_-_exercice_2000.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2000
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2001 SGB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sgb_ci_-_exercice_2001.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2001
+      }
+    },
+    {
+      "title": "Rapport semestriel - SGB CI - Exercice 2008",
+      "url": "https://www.brvm.org/sites/default/files/20081029_-_rs_-_sgb_ci_-_exercice_2008.pdf",
+      "publishedAt": "2008-10-29",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2008
+      }
+    },
+    {
+      "title": "Rapport semestriel - SGB CI - Exercice 2007",
+      "url": "https://www.brvm.org/sites/default/files/20071114_-_rs_-_sgb_ci_-_exercice_2007.pdf",
+      "publishedAt": "2007-11-14",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2007
+      }
+    },
+    {
+      "title": "Rapport semestriel - SGB CI - Exercice 2006",
+      "url": "https://www.brvm.org/sites/default/files/20061122_-_rs_-_sgb_ci_-_exercice_2006.pdf",
+      "publishedAt": "2006-11-22",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2006
+      }
+    },
+    {
+      "title": "Rapport semestriel - SGB CI - Exercice 2005",
+      "url": "https://www.brvm.org/sites/default/files/20051117_-_rs_-_sgb_ci_-_exercice_2005.pdf",
+      "publishedAt": "2005-11-17",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2005
+      }
+    },
+    {
+      "title": "Rapport semestriel - SGB CI - Exercice 2004",
+      "url": "https://www.brvm.org/sites/default/files/20040901_-_rs_-_sgb_ci_-_exercice_2004.pdf",
+      "publishedAt": "2004-09-01",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2004
+      }
+    }
+  ]
+}

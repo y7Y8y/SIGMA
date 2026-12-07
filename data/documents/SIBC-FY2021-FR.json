@@ -1,0 +1,22 @@
+{
+  "id": "SIBC-FY2021-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SIBC",
+  "period": {
+    "type": "FY",
+    "start": "2021-01-01",
+    "end": "2021-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20220414_-_etats_financiers_exercice_2021_-_sib_ci_1.pdf",
+  "sha256": "d3f9a9627f49f8a59babae31feedb1ce61909183f0f7559a2274f87012399507",
+  "sizeBytes": 527258,
+  "publishedAt": "2022-04-14",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

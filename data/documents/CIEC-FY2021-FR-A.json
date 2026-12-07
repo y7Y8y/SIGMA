@@ -1,0 +1,22 @@
+{
+  "id": "CIEC-FY2021-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "CIEC",
+  "period": {
+    "type": "FY",
+    "start": "2021-01-01",
+    "end": "2021-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20220429_-_etats_financiers_ifrs_exercice_2021_-_cie.pdf",
+  "sha256": "b0bc8eb5a52c274fe1e6a312c8be14151ce8a32e0c566d75ab62c8756e2e6e32",
+  "sizeBytes": 132509,
+  "publishedAt": "2022-04-29",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

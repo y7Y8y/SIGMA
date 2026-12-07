@@ -1,0 +1,22 @@
+{
+  "id": "STBC-FY2017-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "STBC",
+  "period": {
+    "type": "FY",
+    "start": "2017-01-01",
+    "end": "2017-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/sitab_etats_financiers_c41_nb_mise_en_page_1.pdf",
+  "sha256": "56b73a16bc55f4f13ddc48418fbdbfe06cff19b965dd1870ad79b491f8d6d265",
+  "sizeBytes": 105398,
+  "publishedAt": "",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

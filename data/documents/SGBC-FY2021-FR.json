@@ -1,0 +1,22 @@
+{
+  "id": "SGBC-FY2021-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SGBC",
+  "period": {
+    "type": "FY",
+    "start": "2021-01-01",
+    "end": "2021-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20220630_-_etats_financiers_certifies_exercice_2021_-_societe_generale_ci_0.pdf",
+  "sha256": "6f65d8632b22d283ff85ab7e069e34f3e9f6180ca649562d9d4e2d832b359ef2",
+  "sizeBytes": 285210,
+  "publishedAt": "2022-06-30",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

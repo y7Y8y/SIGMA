@@ -1,0 +1,125 @@
+{
+  "ticker": "BICB",
+  "slug": "biic",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official",
+    "url": "https://www.brvm.org/fr/rapports-societe-cotes/biic"
+  },
+  "fetchedAt": "2026-12-07",
+  "rights": "usage privé d'analyse — référencer l'URL publique ; ne pas redistribuer le contenu des fichiers",
+  "typeFacets": {
+    "58": "Rapports annuels",
+    "57": "Etats Financiers",
+    "59": "Rapports semestriels",
+    "60": "Rapports trimestriels",
+    "56": "Commentaires sur l'activité"
+  },
+  "issuerAliases": [
+    "BANQUE INTERNATIONALE POUR L'INDUSTRIE ET LE COMMERCE DU BENIN"
+  ],
+  "count": 10,
+  "anomalies": [],
+  "publications": [
+    {
+      "title": "BIIC BN : Rapport d'activités - 3e trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20261110_-_rapport_dactivites_-_3e_trimestre_2026_-_biic_bn.pdf",
+      "publishedAt": "2026-11-10",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2026
+      }
+    },
+    {
+      "title": "BIIC BN : Rapport d'activités et Etats financiers IFRS - 1er semestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20260921_-_rapport_dactivites_et_etats_financiers_ifrs_-_1er_semestre_2026_-_biic_bn.pdf",
+      "publishedAt": "2026-09-21",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "H1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "BIIC BN : Rapport d'activités - 1er trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20260722_-_rapport_dactivites_-_1er_trimestre_2026_-_biic_bn.pdf",
+      "publishedAt": "2026-07-22",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "BIIC BN : Rapport d'activités annuel et Etats Financiers IFRS - Exercice 2025",
+      "url": "https://www.brvm.org/sites/default/files/20260619_-_rapport_dactivites_annuel_et_etats_financiers_ifrs_-_exercice_2025_-_biic.pdf",
+      "publishedAt": "2026-06-19",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2025
+      }
+    },
+    {
+      "title": "BIIC BN : Rapport des Commissaires Aux Comptes sur les Etats Financiers annuels - Exercice 2025",
+      "url": "https://www.brvm.org/sites/default/files/20260619_-_rapport_des_commissaires_aux_comptes_sur_les_etats_financiers_annuels_-_exercice_2025_-_biic.pdf",
+      "publishedAt": "2026-06-19",
+      "type": "rapport_audit",
+      "period": {
+        "type": "FY",
+        "year": 2025
+      }
+    },
+    {
+      "title": "BIIC BENIN : Rapport d'activités - 2eme trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20251204_-_rapport_dactivites_-_2eme_trimestre_2025_-_biic_bn.pdf",
+      "publishedAt": "2025-12-04",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q2",
+        "year": 2025
+      }
+    },
+    {
+      "title": "BIIC BENIN : Rapport d'activités - 3eme trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20251204_-_rapport_dactivites_-_3eme_trimestre_2025_-_biic_bn.pdf",
+      "publishedAt": "2025-12-04",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2025
+      }
+    },
+    {
+      "title": "BIIC BENIN : Rapport des Commissaires Aux Comptes sur les états financiers - 1er semestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20251204_-_rapport_des_commissaires_aux_comptes_sur_les_etats_financiers_-_1er_semestre_2025_-_biic_bn.pdf",
+      "publishedAt": "2025-12-04",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "BANQUE INTERNATIONALE POUR L'INDUSTRIE ET LE COMMERCE DU BENIN : Etats financiers - Exercice 2024",
+      "url": "https://www.brvm.org/sites/default/files/20250627_-_etats_financiers_-_exercice_2024_-_bidc.pdf",
+      "publishedAt": "2025-06-27",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2024
+      }
+    },
+    {
+      "title": "BANQUE INTERNATIONALE POUR L’INDUSTRIE ET LE COMMERCE DU BENIN: Etats financiers - Exercice 2024",
+      "url": "https://www.brvm.org/sites/default/files/20250626_-_etats_financiers_-_exercice_2024_-_biic_bn.pdf",
+      "publishedAt": "2025-06-26",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2024
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "ORAC-FY2024-FR",
+  "type": "etats_financiers_annuels",
+  "company": "ORAC",
+  "period": {
+    "type": "FY",
+    "start": "2024-01-01",
+    "end": "2024-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20250221_-_etats_financiers_-_exercice_2024_-_orange_ci.pdf",
+  "sha256": "5067b47de6362133c6cc480c8bc098305385b8f509c930d1a3a332861041c204",
+  "sizeBytes": 457407,
+  "publishedAt": "2025-02-21",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

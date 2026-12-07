@@ -1,0 +1,22 @@
+{
+  "id": "CIEC-FY2019-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "CIEC",
+  "period": {
+    "type": "FY",
+    "start": "2019-01-01",
+    "end": "2019-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20200519_-_etats_financiers_exercice_2019_-_cie_ci.pdf",
+  "sha256": "24e1eda10c9b9a37a55d15c0b70c767edd01afbd524d984fb4e198f357eeab24",
+  "sizeBytes": 289175,
+  "publishedAt": "2020-05-19",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "STBC-FY2021-FR",
+  "type": "etats_financiers_annuels",
+  "company": "STBC",
+  "period": {
+    "type": "FY",
+    "start": "2021-01-01",
+    "end": "2021-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20220811_-_etats_financiers_certifies_-_approuves_et_attestation_des_commissaires_aux_comptes_-_exercice_2021_-_sitab_ci.pdf",
+  "sha256": "8918edf8bf22c096e962201bc7a876f7a47bb58b635f3363b949fa96bc6c159e",
+  "sizeBytes": 1763199,
+  "publishedAt": "2022-08-11",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

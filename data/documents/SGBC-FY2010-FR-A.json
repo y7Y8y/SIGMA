@@ -1,0 +1,22 @@
+{
+  "id": "SGBC-FY2010-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "SGBC",
+  "period": {
+    "type": "FY",
+    "start": "2010-01-01",
+    "end": "2010-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20110802_-_efp_-_sgb_ci_-_exercice_2010.pdf",
+  "sha256": "bfc78be8343d610a64df4b3e79e1bfbca5c6c84a2e6fcfca56218873e68222c9",
+  "sizeBytes": 10684,
+  "publishedAt": "2011-08-02",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

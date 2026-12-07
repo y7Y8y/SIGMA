@@ -1,0 +1,22 @@
+{
+  "id": "ETIT-FY2008-FR",
+  "type": "etats_financiers_annuels",
+  "company": "ETIT",
+  "period": {
+    "type": "FY",
+    "start": "2008-01-01",
+    "end": "2008-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20090504_-_efp_-_ecobank_tg_-_exercice_2008.pdf",
+  "sha256": "274f4b7bf53a1364b4caa264f75920d3e19c9803f3862af62a55ce23a4945dd5",
+  "sizeBytes": 168256,
+  "publishedAt": "2009-05-04",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "CIEC-FY2017-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "CIEC",
+  "period": {
+    "type": "FY",
+    "start": "2017-01-01",
+    "end": "2017-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20180427_-_etats_financiers_2017_cie.pdf",
+  "sha256": "e4b995b117d56a7d92af90fdfe118b5c5a599b9e288783fb4223d4aa43a3532a",
+  "sizeBytes": 205461,
+  "publishedAt": "2018-04-27",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

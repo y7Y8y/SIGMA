@@ -1,0 +1,22 @@
+{
+  "id": "SGBC-FY2018-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "SGBC",
+  "period": {
+    "type": "FY",
+    "start": "2018-01-01",
+    "end": "2018-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20190509_-_etats_financiers_exercice_2018_-_sgci.pdf",
+  "sha256": "e9d26c8a9e45fcac080955a6305cfd77f72ebab88ccb46807f9d1095d98746da",
+  "sizeBytes": 338983,
+  "publishedAt": "2019-05-09",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

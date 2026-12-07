@@ -1,0 +1,22 @@
+{
+  "id": "BOAC-FY2020-FR",
+  "type": "etats_financiers_annuels",
+  "company": "BOAC",
+  "period": {
+    "type": "FY",
+    "start": "2020-01-01",
+    "end": "2020-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20210412_-_etats_financiers_-_exercice_2020_-_boa_ci.pdf",
+  "sha256": "1dbf313805a612582cd38c9052c343cc2338985af7be14784dc434509f0e1ddb",
+  "sizeBytes": 366793,
+  "publishedAt": "2021-04-12",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

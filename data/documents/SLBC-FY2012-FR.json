@@ -1,0 +1,22 @@
+{
+  "id": "SLBC-FY2012-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SLBC",
+  "period": {
+    "type": "FY",
+    "start": "2012-01-01",
+    "end": "2012-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20130822_-_efa_-_solibra_ci_-_exercice_2012.pdf",
+  "sha256": "16bc307df772acc0aaed816ff90f56233721d6f3dec3881ff88b4171ae0ab3bf",
+  "sizeBytes": 94441,
+  "publishedAt": "2013-08-22",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

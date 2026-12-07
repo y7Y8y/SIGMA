@@ -1,0 +1,992 @@
+{
+  "ticker": "STBC",
+  "slug": "sitab",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official",
+    "url": "https://www.brvm.org/fr/rapports-societe-cotes/sitab"
+  },
+  "fetchedAt": "2026-12-07",
+  "rights": "usage privé d'analyse — référencer l'URL publique ; ne pas redistribuer le contenu des fichiers",
+  "typeFacets": {
+    "58": "Rapports annuels",
+    "57": "Etats Financiers",
+    "59": "Rapports semestriels",
+    "60": "Rapports trimestriels",
+    "56": "Commentaires sur l'activité"
+  },
+  "issuerAliases": [],
+  "count": 99,
+  "anomalies": [
+    {
+      "title": "Rapport spécial des CAC sur les conventions règlementées - exercice 2017",
+      "url": "https://www.brvm.org/sites/default/files/20180731_-_rapport_special_des_cac_sur_les_conventions_reglementees_-_exercice_2017.pdf",
+      "issue": "libellé « Rapport spécial des CAC sur les conventions règlementées - exercice 2017 » hors émetteur de la page (SITAB)"
+    }
+  ],
+  "publications": [
+    {
+      "title": "SITAB CI : Rapport d'activités - 1er semestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20261030_-_rapport_dactivites_-_1er_semestre_2026_-_sitab_ci.pdf",
+      "publishedAt": "2026-10-30",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "SITAB CI : Rapport d'activités - 3e trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20261030_-_rapport_dactivites_-_3e_trimestre_2026_-_sitab_ci.pdf",
+      "publishedAt": "2026-10-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2026
+      }
+    },
+    {
+      "title": "SITAB CI : Rapport d'activités – 2ème trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20260817_-_rapport_dactivites_-_2eme_trimestre_2026_-_sitab_ci.pdf",
+      "publishedAt": "2026-08-17",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q2",
+        "year": 2026
+      }
+    },
+    {
+      "title": "SITAB CI : Rapport annuel - Exercice 2025",
+      "url": "https://www.brvm.org/sites/default/files/20260715_-_rapport_annuel_-_exercice_2025_-_sitab_ci.pdf",
+      "publishedAt": "2026-07-15",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SITAB CI (Annule et remplace le précédent) : Etats financiers - Exercice 2025",
+      "url": "https://www.brvm.org/sites/default/files/20260625_-_etats_financiers_-_exercice_2025_-_sitab_ci_annule_et_remplace_le_precedent.pdf",
+      "publishedAt": "2026-06-25",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SITAB CI : Etats financiers SYSCOHADA - Exercice 2025",
+      "url": "https://www.brvm.org/sites/default/files/20260430_-_etats_financiers_syscohada_-_exercice_2025_-_sitab_ci.pdf",
+      "publishedAt": "2026-04-30",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SITAB CI : Rapport d'activités - 1er trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20260430_-_rapport_dactivites_-_1er_trimestre_2026_-_sitab_ci_0.pdf",
+      "publishedAt": "2026-04-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "SITAB CI : Rapport d'activités - 4ème trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20260130_-_rapport_dactivites_-_4eme_trimestre_2025_-_sitab_ci.pdf",
+      "publishedAt": "2026-01-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q4",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SITAB CÔTE D'IVOIRE : Rapport d'activités - 1er semestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20251029_-_rapport_dactivites_-_1er_semestre_2025_-_sitab_ci.pdf",
+      "publishedAt": "2025-10-29",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SITAB CÔTE D'IVOIRE : Rapport d'activités - 3ème trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20251029_-_rapport_dactivites_-_3eme_trimestre_2025_-_sitab_ci.pdf",
+      "publishedAt": "2025-10-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SITAB CÔTE D'IVOIRE : Etats financiers Individuels SYSCOHADA - (annule et remplace le précédent)",
+      "url": "https://www.brvm.org/sites/default/files/20250721_-_etats_financiers_individuels_syscohada_-_sitab_ci_annule_remplace_le_precedent.pdf",
+      "publishedAt": "2025-07-21",
+      "type": "etats_financiers_annuels",
+      "period": null
+    },
+    {
+      "title": "SITAB CÔTE D'IVOIRE : Etats financiers Individuels SYSCOHADA - (annule & remplace le précédent)",
+      "url": "https://www.brvm.org/sites/default/files/20250707_-_etats_financiers_individuels_syscohada_-_sitab_ci_annule_remplace_le_precedent.pdf",
+      "publishedAt": "2025-07-07",
+      "type": "etats_financiers_annuels",
+      "period": null
+    },
+    {
+      "title": "SITAB CÔTE D'IVOIRE : Rapport d'activités du 1er trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20250507_-_rapport_dactivites_-_1er_trimestre_2025_-_sitab_ci_0.pdf",
+      "publishedAt": "2025-05-07",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SITAB CÔTE D'IVOIRE : Etats financiers - Exercice 2024",
+      "url": "https://www.brvm.org/sites/default/files/20250507_-_etats_financiers_-_exercice_2024_-_sitab_ci.pdf",
+      "publishedAt": "2025-05-07",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2024
+      }
+    },
+    {
+      "title": "SITAB CI : Rapport d'activités - 1er semestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20241031_-_rapport_dactivites_-_1er_semestre_2024_-_sitab_ci.pdf",
+      "publishedAt": "2024-10-31",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "SITAB CI : Etats financiers vérifié par les Commissaires Aux Comptes - Exercice 2023",
+      "url": "https://www.brvm.org/sites/default/files/20240605_-_etats_financiers_verifie_par_les_cac_-_exercice_2023_-_sitab_ci.pdf",
+      "publishedAt": "2024-06-05",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SITAB CI : Etats Financiers provisoire et Projets d'affectation non vérifiés par les Commissaires Aux Comptes - Exercice 2023",
+      "url": "https://www.brvm.org/sites/default/files/20240430_-_etats_financiers_provisoire_projets_daffectation_non_verifies_par_les_cac_-_exercice_2023_-_sitab_ci.pdf",
+      "publishedAt": "2024-04-30",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SITAB CI : Rapport d'activités - 1er trimestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20240430_-_rapport_dactivites_-_1er_trimestre_2024_-_sitab_ci.pdf",
+      "publishedAt": "2024-04-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "SITAB CI : Rapport d'activités du 4ème trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20240131_-_rapport_dactivites_-_4eme_trimestre_2023_-_sitab_ci.pdf",
+      "publishedAt": "2024-01-31",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q4",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SITAB CI : Rapport d'activités du 3ème trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20231127_-_rapport_dactivites_-_3eme_trimestre_2023_-_sitab_ci_0.pdf",
+      "publishedAt": "2023-11-27",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SITAB CI : Rapport d'activités du 3ème trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20231027_-_rapport_dactivites_-_1er_semestre_2023_-_sitab_ci.pdf",
+      "publishedAt": "2023-10-27",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SITAB CI : Attestation d’exécution de la Mission de Commissariat Aux Comptes - Etats Financiers Exercice 2022",
+      "url": "https://www.brvm.org/sites/default/files/20230814_-_attestation_dexecution_de_la_mission_de_commissariat_aux_comptes_-_etats_financiers_exercice_2022_-_sitab_ci.pdf",
+      "publishedAt": "2023-08-14",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2022
+      }
+    },
+    {
+      "title": "SITAB CI : Etats financiers certifiés et approuvés",
+      "url": "https://www.brvm.org/sites/default/files/20230814_-_etats_financiers_certifies_et_approuves_-_exercice_2022_-_sitab_ci.pdf",
+      "publishedAt": "2023-08-14",
+      "type": "etats_financiers_annuels",
+      "period": null
+    },
+    {
+      "title": "SITAB CI : Etats financiers consolidés - Exercice 2022",
+      "url": "https://www.brvm.org/sites/default/files/20230713_-_etats_financiers_consolides_-_exercice_2022_-_sitab_ci.pdf",
+      "publishedAt": "2023-07-13",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2022
+      }
+    },
+    {
+      "title": "SITAB : Etats financiers SYSCOHADA exercice 2022",
+      "url": "https://www.brvm.org/sites/default/files/20230614_-_etats_financiers_syscohada_exercice_2022_-_sitab_ci.pdf",
+      "publishedAt": "2023-06-14",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2022
+      }
+    },
+    {
+      "title": "SITAB CÔTE D'IVOIRE : Etats financiers Syscohada Exercice 2022",
+      "url": "https://www.brvm.org/sites/default/files/20230427_-_etats_financiers_syscohada_exercice_2022_-_sitab_ci.pdf",
+      "publishedAt": "2023-04-27",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2022
+      }
+    },
+    {
+      "title": "SITAB CI : Rapport d'activités du 1er semestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221005_-_rapport_dactivite_du_1er_semestre_2022_-_sitab_ci_1.pdf",
+      "publishedAt": "2022-10-05",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "SITAB CI : États financiers certifiés, approuvés et attestation des Commissaires Aux Comptes - exercice 2021",
+      "url": "https://www.brvm.org/sites/default/files/20220811_-_etats_financiers_certifies_-_approuves_et_attestation_des_commissaires_aux_comptes_-_exercice_2021_-_sitab_ci.pdf",
+      "publishedAt": "2022-08-11",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2021
+      }
+    },
+    {
+      "title": "SITAB CI : Etats financiers exercice 2021",
+      "url": "https://www.brvm.org/sites/default/files/20220429_-_etats_financiers_exercice_2021_-_sitab_ci.pdf",
+      "publishedAt": "2022-04-29",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2021
+      }
+    },
+    {
+      "title": "SITAB CI : Rapport d'activité du 1er trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20220426_-_rapport_dactivite_-_1er_trimestre_2022_-_sitab_ci.pdf",
+      "publishedAt": "2022-04-26",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "SITAB CI : Rapport d'activité du 1er semestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20211027_-_rapport_dactivite_du_1er_semestre_2021_-_sitab_ci.pdf",
+      "publishedAt": "2021-10-27",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "SITAB CI : Etats financiers certifiés et approuvés - exercice 2020",
+      "url": "https://www.brvm.org/sites/default/files/20210716_-_etats_financiers_certifies_et_approuves_-_exercice_2020_-_sitab_ci.pdf",
+      "publishedAt": "2021-07-16",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2020
+      }
+    },
+    {
+      "title": "SITAB CÔTE D'IVOIRE : Etats Financiers - Exercice 2020",
+      "url": "https://www.brvm.org/sites/default/files/20210430_-_etats_financiers_-_exercice_2020_-_sitab_ci.pdf",
+      "publishedAt": "2021-04-30",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2020
+      }
+    },
+    {
+      "title": "SITAB CÔTE D'IVOIRE : Rapport d'activités au 1er trimestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20210430_-_rapport_dactivites_au_1er_trimestre_2021_-_sitab_ci.pdf",
+      "publishedAt": "2021-04-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "SITAB CI : Etats Financiers - Exercice 2020",
+      "url": "https://www.brvm.org/sites/default/files/20210428_-_etats_financiers_-_exercice_2020_-_sitab_ci_1.pdf",
+      "publishedAt": "2021-04-28",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2020
+      }
+    },
+    {
+      "title": "SITAB CI : Etats Financiers certifiés et approuvés exercice 2019",
+      "url": "https://www.brvm.org/sites/default/files/20201117_-_etats_financiers_certifies_et_approuves_exercice_2019_-_sitab_ci.pdf",
+      "publishedAt": "2020-11-17",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SITAB CI : Attestation des Commissaires Aux Comptes - exercice 2019",
+      "url": "https://www.brvm.org/sites/default/files/20201117_-_attestation_des_commissaires_aux_comptes_-_exercice_2019_-_sitab_ci.pdf",
+      "publishedAt": "2020-11-17",
+      "type": "rapport_audit",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SITAB CI : Rapport spécial des commissaires aux comptes sur les conventions règlementées - Exercice 2019",
+      "url": "https://www.brvm.org/sites/default/files/20201117_-_rapport_special_des_commissaires_aux_comptes_sur_les_conventions_reglementees_-_exercice_2019_-_sitab_ci.pdf",
+      "publishedAt": "2020-11-17",
+      "type": "rapport_audit",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SITAB CI : Etats financiers exercice 2019",
+      "url": "https://www.brvm.org/sites/default/files/20200515_-_etats_financiers_exercice_2019_-_sitab_ci.pdf",
+      "publishedAt": "2020-05-15",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SITAB CI : Rapport d'activité du 1er trimestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20200428_-_rapport_dactivites_du_1er_trimestre_2020_-_sitab_ci.pdf",
+      "publishedAt": "2020-04-28",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "SITAB CI : Attestation des Commissaires Aux Comptes et Rapport d’activités au 1er semestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20200415_-_rapport_dactivite_du_1er_semestre_2019attestation_des_cac_-_sitab_ci.pdf",
+      "publishedAt": "2020-04-15",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SITAB CI : Rapport des Commissaires aux Comptes sur les Etats financiers",
+      "url": "https://www.brvm.org/sites/default/files/20190919_-_rapport_des_commissaires_aux_comptes_exercice_2018_-_sitab_ci.pdf",
+      "publishedAt": "2019-09-19",
+      "type": "rapport_audit",
+      "period": null
+    },
+    {
+      "title": "SITAB CI : Etats Financiers certifiés et approuvés de l’exercice 2018",
+      "url": "https://www.brvm.org/sites/default/files/20190919_-_etats_financiers_certifies_et_approuves_exercice_2018_-_sitab_ci.pdf",
+      "publishedAt": "2019-09-19",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2018
+      }
+    },
+    {
+      "title": "SITAB CI : Rapport Annuel 2018",
+      "url": "https://www.brvm.org/sites/default/files/rapport_annuel_2018_sitab.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_annuel",
+      "period": null
+    },
+    {
+      "title": "SITAB CI : Rapport annuel - Exercice 2018",
+      "url": "https://www.brvm.org/sites/default/files/plaquette_de_presentation_de_fin_dexercice_2018_sitab.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2018
+      }
+    },
+    {
+      "title": "SITAB CI: Etats financiers Exercice 2018",
+      "url": "https://www.brvm.org/sites/default/files/20190606_-_etats_financiers_exercice_2018_-_sitab_ci.pdf",
+      "publishedAt": "2019-06-06",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2018
+      }
+    },
+    {
+      "title": "SITAB CI : Rapport d’activité annuel – Exercice 2017",
+      "url": "https://www.brvm.org/sites/default/files/rapport_annuel_exercice_2017_-_sitab.compressed_1.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2017
+      }
+    },
+    {
+      "title": "SITAB CI : Rapport d’activités du 1er semestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20181218_-_rapport_dactivites_du_1er_semestre_2018_-_sitab_ci.pdf",
+      "publishedAt": "2018-12-18",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "SITAB CI : Attestation des Commissaires aux comptes du rapport d'activités du 1er semestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20181218_-_attestation_des_commissaires_aux_comptes_du_rapport_dactivites_du_1er_semestre_2018_-_sitab_ci.pdf",
+      "publishedAt": "2018-12-18",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "Etats Financiers certifiés et approuvés exercice 2017 - SITAB",
+      "url": "https://www.brvm.org/sites/default/files/20180731_-_etats_financiers_certifies_et_approuves_exercice_2017_-_sitab.pdf",
+      "publishedAt": "2018-07-31",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2017
+      }
+    },
+    {
+      "title": "Etats financiers consolidés certifiés et approuvés exercices 2017 - SITAB",
+      "url": "https://www.brvm.org/sites/default/files/20180731_-_etats_financiers_consolides_certifies_et_approuves_exercices_2017_-_sitab.pdf",
+      "publishedAt": "2018-07-31",
+      "type": "etats_financiers_annuels",
+      "period": null
+    },
+    {
+      "title": "Rapport annuel exercice 2016 - SITAB (AGO du 18 mai 2017).compressed",
+      "url": "https://www.brvm.org/sites/default/files/20180731_-_rapport_annuel_exercice_2016_-_sitab_ago_du_18_mai_2017.compressed.pdf",
+      "publishedAt": "2018-07-31",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2016
+      }
+    },
+    {
+      "title": "Rapport spécial des CAC sur les conventions règlementées - exercice 2017",
+      "url": "https://www.brvm.org/sites/default/files/20180731_-_rapport_special_des_cac_sur_les_conventions_reglementees_-_exercice_2017.pdf",
+      "publishedAt": "2018-07-31",
+      "type": "rapport_audit",
+      "period": {
+        "type": "FY",
+        "year": 2017
+      }
+    },
+    {
+      "title": "SITAB : Etats financiers exercice 2017",
+      "url": "https://www.brvm.org/sites/default/files/sitab_etats_financiers_c41_nb_mise_en_page_1.pdf",
+      "publishedAt": null,
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2017
+      }
+    },
+    {
+      "title": "Attestation des CAC SITAB - 1er semestre 2017",
+      "url": "https://www.brvm.org/sites/default/files/attestation_des_cac_sitab_-_1er_semestre_2017.pdf",
+      "publishedAt": null,
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2017
+      }
+    },
+    {
+      "title": "Rapport d'activité du premier semestre 2017 - SITAB",
+      "url": "https://www.brvm.org/sites/default/files/publication_1er_semestre_2017_-_sitab-vf.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_semestriel",
+      "period": null
+    },
+    {
+      "title": "Financial Statements and auditor's report 2016 - SITAB CI",
+      "url": "https://www.brvm.org/sites/default/files/20171003-avis_ndeg193_brvmdg_-_flottant_des_societes_cotees_a_la_brvm.pdf",
+      "publishedAt": null,
+      "type": "etats_financiers_annuels",
+      "period": null
+    },
+    {
+      "title": "Rapport annuel 2015 - SITAB",
+      "url": "https://www.brvm.org/sites/default/files/20170929-_rapport_annuel_sitab_2015_0.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_annuel",
+      "period": null
+    },
+    {
+      "title": "Etats Financiers Exercice 2016 - SITAB CI",
+      "url": "https://www.brvm.org/sites/default/files/20170502-etats_financiers_exercice_2016-sitab_ci.pdf",
+      "publishedAt": null,
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2016
+      }
+    },
+    {
+      "title": "Rapport d'activité 1er trimestre 2017- SITAB",
+      "url": "https://www.brvm.org/sites/default/files/20170427-_rapport_dactivite_1er_trimestre2017-_sitab.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2017
+      }
+    },
+    {
+      "title": "Rapport et tabeau d'activités 1er semestre 2016 - SITAB",
+      "url": "https://www.brvm.org/sites/default/files/rapport_et_tabeau_dactivites_1er_semestre_2016_-_sitab.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2016
+      }
+    },
+    {
+      "title": "Rapport semestriel - SITAB CI - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20150930_-_rs_-_sitab_ci_-_exercice_2015.pdf",
+      "publishedAt": "2015-09-30",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SITAB CI - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20150727_-_efp_-_sitab_ci_-_exercice_2014.pdf",
+      "publishedAt": "2015-07-27",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2014 SITAB CI",
+      "url": "https://www.brvm.org/sites/default/files/20150721_-_ra_-_sitab_ci_-_exercice_2014.pdf",
+      "publishedAt": "2015-07-21",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SITAB CI - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20150521_-_efp_-_sitab_ci_-_exercice_2014.pdf",
+      "publishedAt": "2015-05-21",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport semestriel - SITAB CI - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20141114_-_rs_-_sitab_ci_-_exercice_2014.pdf",
+      "publishedAt": "2014-11-14",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2013 SITAB CI",
+      "url": "https://www.brvm.org/sites/default/files/20140828_-_ra_-_sitab_ci_-_exercice_2013.pdf",
+      "publishedAt": "2014-08-28",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SITAB CI - Exercice 2013",
+      "url": "https://www.brvm.org/sites/default/files/20140602_-_efp_-_sitab_ci_-_exercice_2013.pdf",
+      "publishedAt": "2014-06-02",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2012 SITAB CI",
+      "url": "https://www.brvm.org/sites/default/files/20130513_-_ra_-_sitab_ci_-_exercice_2012.pdf",
+      "publishedAt": "2013-05-13",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SITAB CI - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20130311_-_efp_-_sitab_ci_-_exercice_2012.pdf",
+      "publishedAt": "2013-03-11",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2011 SITAB CI",
+      "url": "https://www.brvm.org/sites/default/files/20120720_-_ra_-_sitab_ci_-_exercice_2011.pdf",
+      "publishedAt": "2012-07-20",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SITAB CI - Exercice 2011 (ERRATUM)",
+      "url": "https://www.brvm.org/sites/default/files/20120309_-_efp_-_sitab_ci_-_exercice_2011_erratum.pdf",
+      "publishedAt": "2012-03-09",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SITAB CI - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20120306_-_efp_-_sitab_ci_-_exercice_2011.pdf",
+      "publishedAt": "2012-03-06",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - SITAB CI - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20110811_-_efa_-_sitab_ci_-_exercice_2010.pdf",
+      "publishedAt": "2011-08-11",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Commentaires sur activités annuelles - SITAB CI - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20110811_-_caa_-_sitab_ci_-_exercice_2010.pdf",
+      "publishedAt": "2011-08-11",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2010 SITAB CI",
+      "url": "https://www.brvm.org/sites/default/files/20110810_-_ra_-_sitab_ci_-_exercice_2010.pdf",
+      "publishedAt": "2011-08-10",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Rapport semestriel - SITAB CI - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20110725_-_rs_-_sitab_ci_-_exercice_2011.pdf",
+      "publishedAt": "2011-07-25",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SITAB CI - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20110603_-_efp_-_sitab_ci_-_exercice_2010.pdf",
+      "publishedAt": "2011-06-03",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - SITAB CI - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20100830_-_efa_-_sitab_ci_-_exercice_2009.pdf",
+      "publishedAt": "2010-08-30",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Rapport semestriel - SITAB CI - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20100830_-_rs_-_sitab_ci_-_exercice_2010.pdf",
+      "publishedAt": "2010-08-30",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2009 SITAB CI",
+      "url": "https://www.brvm.org/sites/default/files/20100415_-_ra_-_sitab_ci_-_exercice_2009.pdf",
+      "publishedAt": "2010-04-15",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SITAB CI - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20100309_-_efp_-_sitab_ci_-_exercice_2009.pdf",
+      "publishedAt": "2010-03-09",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Rapport semestriel - SITAB CI - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20090930_-_rs_-_sitab_ci_-_exercice_2009.pdf",
+      "publishedAt": "2009-09-30",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2004 SITAB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090923_-_ra_-_sitab_ci_-_exercice_2004.pdf",
+      "publishedAt": "2009-09-23",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2004
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2005 SITAB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090923_-_ra_-_sitab_ci_-_exercice_2005.pdf",
+      "publishedAt": "2009-09-23",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2005
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2006 SITAB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090923_-_ra_-_sitab_ci_-_exercice_2006.pdf",
+      "publishedAt": "2009-09-23",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2006
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2007 SITAB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090922_-_ra_-_sitab_ci_-_exercice_2007.pdf",
+      "publishedAt": "2009-09-22",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2007
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SITAB CI - Exercice 2006",
+      "url": "https://www.brvm.org/sites/default/files/20090918_-_efp_-_sitab_ci_-_exercice_2006.pdf",
+      "publishedAt": "2009-09-18",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2006
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SITAB CI - Exercice 2007",
+      "url": "https://www.brvm.org/sites/default/files/20090918_-_efp_-_sitab_ci_-_exercice_2007.pdf",
+      "publishedAt": "2009-09-18",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2007
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2008 SITAB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090616_-_ra_-_sitab_ci_-_exercice_2008.pdf",
+      "publishedAt": "2009-06-16",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2008
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2003 SITAB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sitab_ci_-_exercice_2003.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2003
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 1998 SITAB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sitab_ci_-_exercice_1998.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 1998
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 1999 SITAB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sitab_ci_-_exercice_1999.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 1999
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2000 SITAB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sitab_ci_-_exercice_2000.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2000
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2001 SITAB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sitab_ci_-_exercice_2001.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2001
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2002 SITAB CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sitab_ci_-_exercice_2002.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2002
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SITAB CI - Exercice 2008",
+      "url": "https://www.brvm.org/sites/default/files/20090225_-_efp_-_sitab_ci_-_exercice_2008.pdf",
+      "publishedAt": "2009-02-25",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2008
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SITAB CI - Exercice 2005",
+      "url": "https://www.brvm.org/sites/default/files/20060316_-_efp_-_sitab_ci_-_exercice_2005.pdf",
+      "publishedAt": "2006-03-16",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2005
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SITAB CI - Exercice 2004",
+      "url": "https://www.brvm.org/sites/default/files/20050316_-_efp_-_sitab_ci_-_exercice_2004.pdf",
+      "publishedAt": "2005-03-16",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2004
+      }
+    }
+  ]
+}

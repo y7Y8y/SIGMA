@@ -1,0 +1,22 @@
+{
+  "id": "BICB-FY2024-FR",
+  "type": "etats_financiers_annuels",
+  "company": "BICB",
+  "period": {
+    "type": "FY",
+    "start": "2024-01-01",
+    "end": "2024-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20250626_-_etats_financiers_-_exercice_2024_-_biic_bn.pdf",
+  "sha256": "341d267d46f2996f9100ef282b1395b8cad929d6f3a647814e44fec8f3cb3a82",
+  "sizeBytes": 2338471,
+  "publishedAt": "2025-06-26",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

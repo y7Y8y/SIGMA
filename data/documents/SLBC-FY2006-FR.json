@@ -1,0 +1,22 @@
+{
+  "id": "SLBC-FY2006-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SLBC",
+  "period": {
+    "type": "FY",
+    "start": "2006-01-01",
+    "end": "2006-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20090918_-_efp_-_solibra_ci_-_exercice_2006.pdf",
+  "sha256": "bc32c0f613ddc6da074fb65397f096abc50efe1fbe9ee41ec9c75b69fa7d58b1",
+  "sizeBytes": 59328,
+  "publishedAt": "2009-09-18",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

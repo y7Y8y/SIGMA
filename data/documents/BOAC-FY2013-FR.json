@@ -1,0 +1,22 @@
+{
+  "id": "BOAC-FY2013-FR",
+  "type": "etats_financiers_annuels",
+  "company": "BOAC",
+  "period": {
+    "type": "FY",
+    "start": "2013-01-01",
+    "end": "2013-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20140326_-_efp_-_bank_of_africa_ci_-_exercice_2013.pdf",
+  "sha256": "25de2e367cf4775c5c224c7c7ca26eb6721a08773ccde7c369a6ab6f017220c2",
+  "sizeBytes": 24216,
+  "publishedAt": "2014-03-26",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

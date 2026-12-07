@@ -35,6 +35,19 @@ CORE_SLUGS = {
     "SLBC": "solibra",
 }
 
+# Désignations officielles de l'émetteur qui n'apparaissent ni dans le sigle du
+# H1 ni dans le ticker : renommage (SDSC : Bolloré TL CI → Africa Global
+# Logistics) ou dénomination sociale sans lien lexical avec le sigle
+# (NSBC : NSIA Banque, SGBC : Société Générale). Sources : désignation publiée
+# par bfin.brvm.org et libellé dominant des pages officielles BRVM.
+ISSUER_ALIASES = {
+    "SDSC": ["AFRICA GLOBAL LOGISTICS"],
+    "NSBC": ["NSIA BANQUE"],
+    "SGBC": ["SOCIETE GENERALE"],
+    "BICB": ["BANQUE INTERNATIONALE POUR L'INDUSTRIE ET LE COMMERCE DU BENIN"],
+    "ETIT": ["ECOBANK TRANSNATIONAL"],
+}
+
 RIGHTS = "usage privé d'analyse — référencer l'URL publique ; ne pas redistribuer le contenu des fichiers"
 
 ROW_TITLE = re.compile(r"views-field-nothing[^>]*>\s*<strong>(.*?)</strong>", re.S)
@@ -79,23 +92,39 @@ def _tokens(text: str) -> list[str]:
 
 def _token_matches(ref: str, tokens: list[str]) -> bool:
     for tt in tokens:
-        if tt.startswith(ref):
+        if tt.startswith(ref) or (len(tt) >= 2 and ref.startswith(tt)):
             return True
         if ref in COUNTRY_CODES and tt.startswith(COUNTRY_CODES[ref]):
             return True
     return False
 
 
-def matches_issuer(title: str, h1: str, ticker: str) -> bool:
+def _alias_token_in(alias_token: str, tokens: list[str]) -> bool:
+    for tt in tokens:
+        if tt.startswith(alias_token) or alias_token in tt:
+            return True
+        if len(tt) >= 3 and alias_token.startswith(tt):
+            return True
+    return False
+
+
+def matches_issuer(title: str, h1: str, ticker: str, aliases: list[str] = ()) -> bool:
     """Accepte les variantes de dénomination de l'émetteur : sigle court
-    (ETI TOGO ≈ ticker ETIT), code pays (TG → TOGO), suffixes et graphies.
+    (ETI TOGO ≈ ticker ETIT), code pays (TG → TOGO), suffixes et graphies,
+    dénominations officielles référencées (ISSUER_ALIASES).
     Un libellé d'un autre émetteur (ECOBANK CI, ECOBANK GROUP) reste une anomalie."""
     refs = [t for t in _tokens(h1) if len(t) >= 2]
     title_tokens = _tokens(title)
     if refs and all(_token_matches(rt, title_tokens) for rt in refs):
         return True
     ticker_compact = _compact(ticker)
-    return len(ticker_compact) >= 4 and ticker_compact in _compact(title)
+    if len(ticker_compact) >= 4 and ticker_compact in _compact(title):
+        return True
+    for alias in aliases:
+        alias_tokens = [t for t in _tokens(alias) if len(t) >= 3 and t not in COUNTRY_CODES.values()]
+        if alias_tokens and all(_alias_token_in(at, title_tokens) for at in alias_tokens):
+            return True
+    return False
 
 
 def body_of(title: str) -> str:
@@ -109,13 +138,15 @@ def classify(title: str) -> str:
         return "etats_financiers_synthese"
     if re.search(r"examen limit", t):
         return "rapport_audit"
-    if (t.startswith("rapport") or t.startswith("attestation")) and (
-        "commissaires aux comptes" in t or "auditeurs" in t
-    ):
+    if t.startswith("rapport") and ("commissaires aux comptes" in t or "auditeurs" in t or "cac" in t):
         return "rapport_audit"
+    if re.match(r"attest", t) and ("commissaires" in t or "cac" in t):
+        return "rapport_audit"
+    if re.search(r"^etats? financier", t) and ("trimestre" in t or "semestre" in t):
+        return "etats_financiers_intermediaires"
     if "interm" in t and "financi" in t:
         return "etats_financiers_intermediaires"
-    if "etats financiers" in t or "informations financi" in t or "financial statements" in t:
+    if "etats financiers" in t or re.search(r"^etats? financier", t) or "informations financi" in t or "financial statements" in t:
         return "etats_financiers_annuels"
     if re.search(r"resultat|financial results?", t):
         return "resultats_financiers"
@@ -123,12 +154,14 @@ def classify(title: str) -> str:
         return "rapport_rse"
     if "de gestion" in t and "rapport" in t:
         return "rapport_de_gestion"
-    if "trimestre" in t and ("activit" in t or t.startswith("rapport")):
+    if re.search(r"trimestre|quarter", t) and ("activit" in t or t.startswith("rapport")):
         return "rapport_activites_trimestriel"
     if "semestr" in t and ("activit" in t or t.startswith("rapport") or re.match(r"\d\s*er\b", t)):
         return "rapport_activites_semestriel"
-    if "rapport annuel" in t or ("activit" in t and "exercice" in t):
+    if "rapport annuel" in t or ("activit" in t and ("exercice" in t or "annuel" in t)):
         return "rapport_activites_annuel"
+    if re.search(r"^rapport financi", t):
+        return "etats_financiers_annuels"
     return "autre"
 
 
@@ -138,6 +171,9 @@ def period_of(title: str) -> dict | None:
     if m:
         return {"type": "FY", "year": int(m.group(1))}
     m = re.search(r"(\d)(?:er|e|ème|eme)?\s*trimestre\s+(\d{4})", t)
+    if m:
+        return {"type": f"Q{ORDINALS[m.group(1)]}", "year": int(m.group(2))}
+    m = re.search(r"(\d)(?:st|nd|rd|th)\s+quarter\s+(\d{4})", t)
     if m:
         return {"type": f"Q{ORDINALS[m.group(1)]}", "year": int(m.group(2))}
     m = re.search(r"(\d)(?:er|e|ème|eme)?\s*semestre\s+(\d{4})", t)
@@ -170,6 +206,7 @@ def parse_rows(html_page: str) -> list[dict]:
 
 
 def catalogue_slug(slug: str, ticker: str) -> dict:
+    aliases = ISSUER_ALIASES.get(ticker, [])
     rows: list[dict] = []
     facets: dict[str, str] = {}
     seen_urls: set[str | None] = set()
@@ -194,7 +231,7 @@ def catalogue_slug(slug: str, ticker: str) -> dict:
     h1 = clean(H1.search(html_page).group(1)) if H1.search(html_page) else slug
     anomalies = []
     for row in rows:
-        if not matches_issuer(row["title"], h1, ticker):
+        if not matches_issuer(row["title"], h1, ticker, aliases):
             prefix = re.split(r"\s*:\s*", row["title"], maxsplit=1)[0]
             anomalies.append(
                 {"title": row["title"], "url": row["url"],
@@ -212,6 +249,7 @@ def catalogue_slug(slug: str, ticker: str) -> dict:
         "fetchedAt": datetime.now(timezone.utc).date().isoformat(),
         "rights": RIGHTS,
         "typeFacets": facets,
+        "issuerAliases": aliases,
         "count": len(rows),
         "anomalies": anomalies,
         "publications": rows,

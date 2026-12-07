@@ -1,0 +1,22 @@
+{
+  "id": "SDSC-FY2025-FR-A",
+  "type": "etats_financiers_annuels",
+  "company": "SDSC",
+  "period": {
+    "type": "FY",
+    "start": "2025-01-01",
+    "end": "2025-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20260803_-_etats_financiers_-_exercice_2025_-_africa_global_logistics_ci.pdf",
+  "sha256": "dbc37b51acb6b2f7aaab3589c67b89c5aa5b5e76447b0102590245993ddd5db5",
+  "sizeBytes": 169284,
+  "publishedAt": "2026-08-03",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

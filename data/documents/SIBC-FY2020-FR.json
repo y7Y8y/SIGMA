@@ -1,0 +1,22 @@
+{
+  "id": "SIBC-FY2020-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SIBC",
+  "period": {
+    "type": "FY",
+    "start": "2020-01-01",
+    "end": "2020-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20210712_-_etats_financiers_certifies_et_approuves_-_exercice_2020_-_sib_ci.pdf",
+  "sha256": "ed1c525df399ee8f45458ac49400c9138f5ccb8e086547e28a9b9e9869d4aeba",
+  "sizeBytes": 2733809,
+  "publishedAt": "2021-07-12",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

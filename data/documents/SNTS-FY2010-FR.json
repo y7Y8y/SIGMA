@@ -1,0 +1,22 @@
+{
+  "id": "SNTS-FY2010-FR",
+  "type": "etats_financiers_annuels",
+  "company": "SNTS",
+  "period": {
+    "type": "FY",
+    "start": "2010-01-01",
+    "end": "2010-12-31"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20110627_-_efa_-_sonatel_sn_-_exercice_2010.pdf",
+  "sha256": "e959887dbacfc0cd1773de825eac527cb923b57a39abecfdcf8f30ceb8a9f2f3",
+  "sizeBytes": 3580523,
+  "publishedAt": "2011-06-27",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}
