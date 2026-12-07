@@ -50,6 +50,8 @@ def parse_number(token: str, comma_decimal: bool = False) -> float:
         value = float(body.replace(",", "."))
     elif INT_THOUSANDS.match(body) or (digits.isdigit() and "." not in digits and "," not in body):
         value = float(int(digits.replace(".", "")))
+    elif re.fullmatch(r"\d{1,3}(\.\d{3})+", body):
+        value = float(body.replace(".", ""))
     elif DECIMAL.match(body):
         value = float(body.replace(",", ""))
     else:
@@ -100,6 +102,7 @@ class ConceptSpec:
     check_only: bool = False
     min_cx: float | None = None  # région horizontale (tables jumelles côte à côte)
     use_minors: bool = False  # inclure les décimales < 3 chiffres (montants en milliards : 6,0)
+    sign: int = 1  # -1 : charge imprimée positive dans le document, concept signé négatif (impôts)
 
 
 @dataclass
@@ -336,6 +339,10 @@ def value_from(candidate: dict, page: PageGeometry, spec: ConceptSpec) -> dict:
         if usd_prior is not None and usd_prior in cols:
             usd_p = parse_number(sorted(cols[usd_prior], key=lambda n: n["cx"])[0]["token"], comma_decimal=comma_decimal)
             out["priorYearUsd"] = int(usd_p) if float(usd_p).is_integer() else usd_p
+    if spec.sign == -1:
+        for k in ("value", "priorYear", "valueUsd", "priorYearUsd"):
+            if out.get(k) is not None:
+                out[k] = -out[k]
     return out
 
 
@@ -515,10 +522,62 @@ ORAC_SPECS = [
     ConceptSpec("ORAC-dps-gross-proposed", "dividend_per_share_gross_proposed", r"dividende brut par action", "XOF/share", kind="eps"),
 ]
 
-SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS, "SIBC": SIBC_SPECS, "ORAC": ORAC_SPECS}
+BOAS_SPECS = [
+    ConceptSpec("BOAS-revenue", "revenue", r"produit\s*net\s*bancaire", "M XOF"),
+    ConceptSpec("BOAS-operating-result", "operating_result", r"r[ée]sultat\s*d['’]\s*exploitation", "M XOF"),
+    ConceptSpec("BOAS-profit-before-tax", "profit_before_tax", r"r[ée]sultat\s*avant\s*imp[ôo]t", "M XOF"),
+    ConceptSpec("BOAS-tax", "income_tax", r"imp[ôo]ts?\s*sur\s*les\s*b[ée]n[ée]fices", "M XOF", sign=-1),
+    ConceptSpec("BOAS-net-income", "net_income", r"r[ée]sultat\s*net\b", "M XOF"),
+    ConceptSpec("BOAS-equity-total", "equity_total", r"capitaux\s*propres\s+et\s*ressources\s+assimil[ée]es", "M XOF"),
+    ConceptSpec("BOAS-total-assets", "total_assets", r"total\s*de\s*l['’]\s*actif", "M XOF"),
+    ConceptSpec("BOAS-total-liabilities", "total_liabilities", r"total\s*du\s*passif", "M XOF", check_only=True),
+    ConceptSpec("BOAS-share-capital", "share_capital", r"capital\s*souscrit", "M XOF"),
+]
+
+SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS, "SIBC": SIBC_SPECS, "ORAC": ORAC_SPECS, "BOAS": BOAS_SPECS}
+
+
+OCR_DPI = 200
+_OCR_ENGINE = None
+
+
+def _ocr_engine():
+    global _OCR_ENGINE
+    if _OCR_ENGINE is None:
+        from rapidocr_onnxruntime import RapidOCR
+
+        _OCR_ENGINE = RapidOCR()
+    return _OCR_ENGINE
+
+
+def _ocr_words(pdf_path: Path, page_number: int) -> list[dict]:
+    """Pages scannées : rastérisation + OCR (RapidOCR), coordonnées converties en points PDF."""
+    try:
+        import numpy
+        import pymupdf
+
+        engine = _ocr_engine()
+    except Exception:
+        return []
+    with pymupdf.open(pdf_path) as doc:
+        pix = doc[page_number - 1].get_pixmap(dpi=OCR_DPI)
+    img = numpy.frombuffer(pix.samples, dtype=numpy.uint8).reshape(pix.height, pix.width, pix.n)
+    if pix.n == 4:
+        import cv2
+
+        img = cv2.cvtColor(img, cv2.COLOR_BGRA2BGR)
+    result, _ = engine(img)
+    scale = 72.0 / OCR_DPI
+    words = []
+    for box, text, _conf in result or []:
+        xs = [p[0] for p in box]
+        ys = [p[1] for p in box]
+        words.append({"text": text, "x0": min(xs) * scale, "x1": max(xs) * scale, "top": min(ys) * scale})
+    return words
 
 
 def iter_pages(pdf_path: Path, backend: str = "pymupdf"):
+    """Yield (page_number, words, ocr_used) ; page sans texte => repli OCR (document scanné)."""
     if backend == "pymupdf":
         try:
             import pymupdf
@@ -531,22 +590,36 @@ def iter_pages(pdf_path: Path, backend: str = "pymupdf"):
                         {"text": w[4], "x0": w[0], "x1": w[2], "top": w[1]}
                         for w in page.get_text("words")
                     ]
-                    yield i + 1, words
-                return
+                    ocr_used = False
+                    if not words:
+                        ocr_words = _ocr_words(pdf_path, i + 1)
+                        if ocr_words:
+                            words, ocr_used = ocr_words, True
+                    yield i + 1, words, ocr_used
+            return
     import pdfplumber
     with pdfplumber.open(pdf_path) as pdf:
         for i, page in enumerate(pdf.pages):
-            yield i + 1, page.extract_words()
+            words = page.extract_words()
+            ocr_used = False
+            if not words:
+                ocr_words = _ocr_words(pdf_path, i + 1)
+                if ocr_words:
+                    words, ocr_used = ocr_words, True
+            yield i + 1, words, ocr_used
 
 
-def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") -> tuple[list[dict], list[dict]]:
+def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") -> tuple[list[dict], list[dict], list[int]]:
     pages: list[PageGeometry] = []
     prose_pages: list[PageGeometry] = []  # sans colonnes : dividendes annoncés en texte (p. affectation du résultat)
-    for page_number, words in iter_pages(pdf_path, backend):
-        geo_lines = build_lines(words)
+    ocr_pages: list[int] = []
+    for page_number, words, ocr_used in iter_pages(pdf_path, backend):
+        if ocr_used:
+            ocr_pages.append(page_number)
+        geo_lines = build_lines(words, tol=4.0 if ocr_used else 2.5)
         geo = PageGeometry(
             page_number=page_number,
-            lines=build_lines(words),
+            lines=geo_lines,
             header_words=[w for w in words if w["text"] in UNIT_WORDS | CURRENCY_WORDS],
             year_words=year_words_of(words),
             comma_is_decimal=any(
@@ -600,6 +673,9 @@ def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") 
         if found:
             results_by_concept[spec.concept] = found
 
+    if ocr_pages:
+        print(f"OCR (RapidOCR) sur pages scannées : {', '.join(map(str, ocr_pages))}")
+
     extras = identity_checks(results_by_concept)
     values, missing = [], []
     for spec, found, unreadable in ordered:
@@ -619,7 +695,7 @@ def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") 
         found["confidence"] = score_confidence(checks, found.pop("margin"))
         found["checks"] = checks
         values.append(found)
-    return values, missing
+    return values, missing, ocr_pages
 
 
 def main() -> None:
@@ -633,7 +709,7 @@ def main() -> None:
 
     if args.company not in SPECS:
         ap.error(f"société inconnue : {args.company} (connues : {', '.join(sorted(SPECS))})")
-    values, missing = extract(Path(args.pdf), SPECS[args.company], backend=args.backend)
+    values, missing, ocr_pages = extract(Path(args.pdf), SPECS[args.company], backend=args.backend)
     for r in values + missing:
         r["id"] = f"{r['id']}-{args.year}"
 
@@ -668,6 +744,12 @@ def main() -> None:
     out_dir = ROOT / "data" / "statements" / args.company
     out_dir.mkdir(parents=True, exist_ok=True)
     out_path = out_dir / f"{args.year}.json"
+
+    if ocr_pages:
+        record["extraction"]["engine"] += " + OCR RapidOCR (pages scannées)"
+        record["notes"].append(
+            "Pages scannées : texte reconstitué par OCR (RapidOCR) ; libellés parfois privés d'espaces — vérification humaine renforcée requise."
+        )
 
     existing = None
     if out_path.exists():
