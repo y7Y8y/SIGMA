@@ -9,7 +9,7 @@
   "document": "ETIT-FY2025-FR",
   "extraction": {
     "tool": "pipeline/geometry.py",
-    "engine": "geometry (pymupdf/pdfplumber) + exercices par tokens d'années + checks R1 + confiance",
+    "engine": "geometry (pymupdf/pdfplumber) + exercices par tokens d'années + décimales à virgule per-share + checks R1 + confiance",
     "date": "2026-12-07",
     "rate": "91%",
     "found": 10,

@@ -78,3 +78,31 @@ lignes tracées. Non retenu (DEC-006), réévaluation ciblée si tableaux régl�
   dégrade en « non évalués » sans inventer de valeurs. La fusion des nombres
   coupés concatène désormais sans espace (cas « 1 » + « 0.00 » → « 10.00 »),
   corrigeant un crash du repli pdfplumber présent depuis DEC-006.
+
+## Mise à jour backfill ETIT/SLBC FY2024 (2026-12-07)
+
+- **Décimales à virgule (per-share)** : le FY2024 Ecobank imprime les BPA en
+  format français (« 1,355 » = 1.355 cent $EU, « 8,2 » = 8,2 FCFA) là où le
+  FY2025 utilise le format point (« 1.68 », « 10.00 »). Les tokens décimaux à
+  virgule de moins de 3 chiffres sont désormais capturés en `minor_numbers` et
+  n'entrent en jeu que pour les concepts par action (aucun impact sur les
+  lignes d'états, où « 2,1 milliards » d'un texte narratif reste hors périmètre).
+  L'ambiguïté « 1,355 » (1 355 vs 1.355) est tranchée par la convention de la
+  page : si la page contient des milliers à espaces, la virgule est décimale
+  (appliqué aux seuls concepts `kind="eps"`).
+- **Identité bilan généralisée** : Total Actif = Total Passif + Capitaux
+  propres. Le cas `Actif = Passif` (présentation SYSCOHADA où le passif inclut
+  les capitaux propres, ex. Solibra) devient le cas particulier. Nécessaire car
+  deux documents de la même famille étiquettent différemment le total combiné :
+  le FY2024 Ecobank sépare « Total Passif » (dettes) et « Total passif et
+  capitaux propres », le FY2025 imprime directement « Total Passif » = total
+  combiné.
+- **Famille validée sur un 2e exercice** : la synthèse SYSCOHADA Solibra
+  (page unique, tableaux côte à côte) fonctionne à l'identique pour FY2024
+  (ordre direct 2024|2023) et FY2025 (ordre inversé) — 6/6 valeurs cibles
+  confiance « high » sur les deux, et identiques sur les deux backends
+  (pymupdf et pdfplumber) pour le FY2024.
+- **Backfill Ecobank FY2024 validé** : 10/11 concepts confiance « high »
+  (identités bilan, résultat et PNB vérifiées), dividende absent de la synthèse
+  déclaré « non évalué » ; régressions ETIT/SLBC/SNTS inchangées et statuts
+  `human_verified` préservés à la ré-exécution.

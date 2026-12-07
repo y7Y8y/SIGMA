@@ -1,0 +1,22 @@
+{
+  "id": "SLBC-FY2024-FR",
+  "type": "financial_statements",
+  "company": "SLBC",
+  "period": {
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "type": "FY"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20250502_-_etats_financiers_-_exercice_2024_-_solibra_ci.pdf",
+  "sha256": "3c9b07649374a35a5e9bc45173accbfb24ea7872a4dfbd5cdb8802e019bbb411",
+  "sizeBytes": 21839,
+  "publishedAt": "2025-05-02",
+  "acquiredAt": "2026-12-07",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

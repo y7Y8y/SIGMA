@@ -1,0 +1,371 @@
+{
+  "company": "ETIT",
+  "year": 2024,
+  "period": {
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "type": "FY"
+  },
+  "document": "ETIT-FY2024-FR",
+  "extraction": {
+    "tool": "pipeline/geometry.py",
+    "engine": "geometry (pymupdf/pdfplumber) + exercices par tokens d'années + décimales à virgule per-share + checks R1 + confiance",
+    "date": "2026-12-07",
+    "rate": "91%",
+    "found": 10,
+    "total": 11,
+    "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)"
+  },
+  "values": [
+    {
+      "id": "ETIT-revenue-2024",
+      "concept": "revenue",
+      "value": 1268402,
+      "unit": "M XOF",
+      "priorYear": 1251676,
+      "valueUsd": 2089118,
+      "unitUsd": "k USD",
+      "priorYearUsd": 2063666,
+      "sourceRef": {
+        "page": 4
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "cross-currency-rate:pass",
+          "pnb-identity:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "cross-currency-rate",
+          "pass": true,
+          "detail": "taux implicite ≈ 607 FCFA/$EU"
+        },
+        {
+          "id": "pnb-identity",
+          "pass": true,
+          "detail": "713621 + 554781 = 1268402 vs 1268402"
+        }
+      ]
+    },
+    {
+      "id": "ETIT-operating-result-2024",
+      "concept": "operating_result",
+      "value": 399354,
+      "unit": "M XOF",
+      "priorYear": 376759,
+      "valueUsd": 657755,
+      "unitUsd": "k USD",
+      "priorYearUsd": 621172,
+      "sourceRef": {
+        "page": 4
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "cross-currency-rate:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "cross-currency-rate",
+          "pass": true,
+          "detail": "taux implicite ≈ 607 FCFA/$EU"
+        }
+      ]
+    },
+    {
+      "id": "ETIT-profit-before-tax-2024",
+      "concept": "profit_before_tax",
+      "value": 399399,
+      "unit": "M XOF",
+      "priorYear": 352614,
+      "valueUsd": 657829,
+      "unitUsd": "k USD",
+      "priorYearUsd": 581362,
+      "sourceRef": {
+        "page": 4
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "cross-currency-rate:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "cross-currency-rate",
+          "pass": true,
+          "detail": "taux implicite ≈ 607 FCFA/$EU"
+        }
+      ]
+    },
+    {
+      "id": "ETIT-tax-2024",
+      "concept": "income_tax",
+      "value": -99693,
+      "unit": "M XOF",
+      "priorYear": -105803,
+      "valueUsd": -164199,
+      "unitUsd": "k USD",
+      "priorYearUsd": -174439,
+      "sourceRef": {
+        "page": 4
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "cross-currency-rate:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "cross-currency-rate",
+          "pass": true,
+          "detail": "taux implicite ≈ 607 FCFA/$EU"
+        }
+      ]
+    },
+    {
+      "id": "ETIT-net-income-consolidated-2024",
+      "concept": "net_income_consolidated",
+      "value": 299706,
+      "unit": "M XOF",
+      "priorYear": 246811,
+      "valueUsd": 493630,
+      "unitUsd": "k USD",
+      "priorYearUsd": 406923,
+      "sourceRef": {
+        "page": 4
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "cross-currency-rate:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "cross-currency-rate",
+          "pass": true,
+          "detail": "taux implicite ≈ 607 FCFA/$EU"
+        }
+      ]
+    },
+    {
+      "id": "ETIT-net-income-parent-2024",
+      "concept": "net_income_parent",
+      "value": 202286,
+      "unit": "M XOF",
+      "priorYear": 174574,
+      "valueUsd": 333175,
+      "unitUsd": "k USD",
+      "priorYearUsd": 287824,
+      "sourceRef": {
+        "page": 4
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "cross-currency-rate:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "cross-currency-rate",
+          "pass": true,
+          "detail": "taux implicite ≈ 607 FCFA/$EU"
+        }
+      ]
+    },
+    {
+      "id": "ETIT-eps-basic-2024",
+      "concept": "earnings_per_share_basic",
+      "value": 8.2,
+      "unit": "XOF/share",
+      "priorYear": 7.1,
+      "valueUsd": 1.355,
+      "unitUsd": "cents USD/share",
+      "priorYearUsd": 1.17,
+      "sourceRef": {
+        "page": 4
+      },
+      "confidence": {
+        "score": 0.98,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "ETIT-equity-parent-2024",
+      "concept": "equity_parent",
+      "value": 681301,
+      "unit": "M XOF",
+      "priorYear": 625659,
+      "valueUsd": 1079040,
+      "unitUsd": "k USD",
+      "priorYearUsd": 1053961,
+      "sourceRef": {
+        "page": 5
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "cross-currency-rate:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "cross-currency-rate",
+          "pass": true,
+          "detail": "taux implicite ≈ 631 FCFA/$EU"
+        }
+      ]
+    },
+    {
+      "id": "ETIT-equity-total-2024",
+      "concept": "equity_total",
+      "value": 1133230,
+      "unit": "M XOF",
+      "priorYear": 1029619,
+      "valueUsd": 1794802,
+      "unitUsd": "k USD",
+      "priorYearUsd": 1734455,
+      "sourceRef": {
+        "page": 5
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "cross-currency-rate:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "cross-currency-rate",
+          "pass": true,
+          "detail": "taux implicite ≈ 631 FCFA/$EU"
+        }
+      ]
+    },
+    {
+      "id": "ETIT-total-assets-2024",
+      "concept": "total_assets",
+      "value": 17650776,
+      "unit": "M XOF",
+      "priorYear": 16164541,
+      "valueUsd": 27955172,
+      "unitUsd": "k USD",
+      "priorYearUsd": 27230165,
+      "sourceRef": {
+        "page": 5
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "cross-currency-rate:pass",
+          "balance-identity:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "cross-currency-rate",
+          "pass": true,
+          "detail": "taux implicite ≈ 631 FCFA/$EU"
+        },
+        {
+          "id": "balance-identity",
+          "pass": true,
+          "detail": "actif 17650776 = passif 16517546 + capitaux propres 1133230"
+        }
+      ]
+    }
+  ],
+  "notEvaluated": [
+    {
+      "id": "ETIT-dps-gross-proposed-2024",
+      "concept": "dividend_per_share_gross_proposed",
+      "status": "non évalué",
+      "reason": "libellé 'dividend_per_share_gross_proposed' absent des états du document"
+    }
+  ],
+  "notes": [
+    "Écarts inter-documents documentés (crosscheck-ETIT.md) : les comparatifs 2024 du document FY2025 diffèrent des chiffres imprimés dans cette synthèse certifiée FY2024 sur 8 postes de revenu/EPS (ex. produit net bancaire 1 266 559 vs 1 268 402 ; résultat d'exploitation 401 805 vs 399 354 ; BPA 8,00 vs 8,2 cents $EU) — retraitements entre publications officielles, chaque JSON enregistre ce que son document imprime ; convention proposée : le document le plus récent prévaut en comparatif.",
+    "Convention de page : sourceRef.page = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document peut différer.",
+    "Valeur principale en millions FCFA (= M XOF) ; valueUsd en milliers $EU quand le document fournit les deux monnaies.",
+    "Exercices attribués aux colonnes par les tokens d'années de la page (ordre 2024|2025 ou 2025|2024 géré) ; repli sur la position des colonnes si aucune année détectée."
+  ]
+}
