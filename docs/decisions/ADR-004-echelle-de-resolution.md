@@ -38,8 +38,8 @@ FY(N+1). Deux documents officiels indépendants qui concordent constituent la
 meilleure preuve disponible sans humain — premier backfill Sonatel FY2024 :
 7 concordances exactes sur 9 comparaisons contre les valeurs human_verified du FY2025.
 
-Conséquence sur le protocole de vérification (proposition, à valider par le
-propriétaire) : la revue humaine exhaustive par document est remplacée par
+Conséquence sur le protocole de vérification (**validé par le propriétaire le
+2026-12-07**) : la revue humaine exhaustive par document est remplacée par
 (1) la vérification ciblée des écarts signalés par le recoupement et (2) un
 échantillon aléatoire par document. Le statut `human_verified` (ADR-003) reste
 réservé à l'acceptation humaine ; une valeur corroborée par deux documents mais
