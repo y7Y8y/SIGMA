@@ -70,17 +70,46 @@ def usable_number(token: str) -> bool:
 
 HEADER_YEAR = re.compile(r"^(?:dec|d[ée]c|31[./]12)[.\-/]*(\d{4}|\d{2})$", re.IGNORECASE)
 NOTE_REF = re.compile(r"^\d{1,2}(\.\d{1,2}){2,}$")  # références de notes (10.1.1) — jamais des montants
+MONTH_TOKEN = re.compile(r"^(?:janv?|f[eé]v|fv|mar?s|avr|mai|juin|juil|ao[uû]t|sep?t?|oct|nov|d[eé]c)$", re.IGNORECASE)
 
 
 def year_words_of(words: list[dict]) -> list[dict]:
-    """Tokens d'années : années seules (2025) et en-têtes de colonnes du type
-    « déc-24 », « Dec.-25 » (millésimes sur deux chiffres)."""
+    """Tokens d'années : années seules (2025), en-têtes de colonnes du type
+    « déc-24 », « Dec.-25 » (millésimes sur deux chiffres), « 31.12.2025 »,
+    et paires de millésimes coupées (« Déc | 202 | 4 » → 2024)."""
     out = [w for w in words if YEAR_TOKEN.match(w["text"])]
     for w in words:
         m = HEADER_YEAR.match(w["text"])
         if m:
             yy = m.group(1)
             out.append({"text": yy if len(yy) == 4 else f"20{yy}", "x0": w["x0"], "x1": w["x1"]})
+    rows: list[list[dict]] = []
+    for w in sorted(words, key=lambda w: (w["top"], w["x0"])):
+        if rows and abs(rows[-1][0]["top"] - w["top"]) <= 2:
+            rows[-1].append(w)
+        else:
+            rows.append([w])
+    for row in rows:
+        run: list[dict] = []
+        anchor = False  # millésime coupé : accepté seulement ancré à un mois (« Déc | 202 | 4 »)
+        row_prev: dict | None = None
+        for w in row:
+            if PURE_DIGITS.match(w["text"]) and (not run or w["x0"] - run[-1]["x1"] <= 8):
+                if not run and row_prev is not None and MONTH_TOKEN.match(row_prev["text"]) and w["x0"] - row_prev["x1"] <= 30:
+                    anchor = True
+                run.append(w)
+            else:
+                if len(run) >= 2 and anchor:
+                    concat = "".join(x["text"] for x in run)
+                    if YEAR_TOKEN.match(concat):
+                        out.append({"text": concat, "x0": run[0]["x0"], "x1": run[-1]["x1"]})
+                run = [w] if PURE_DIGITS.match(w["text"]) else []
+                anchor = False
+            row_prev = w
+        if len(run) >= 2 and anchor:
+            concat = "".join(x["text"] for x in run)
+            if YEAR_TOKEN.match(concat):
+                out.append({"text": concat, "x0": run[0]["x0"], "x1": run[-1]["x1"]})
     return out
 
 
@@ -145,10 +174,16 @@ def merge_number_tokens(words: list[dict]) -> list[dict]:
                 prev["text"] = "-" + w["text"]
                 prev["x0"], prev["x1"] = w["x0"], w["x1"]
                 continue
-            if gap < 6 and _extend_partial(prev["text"], w["text"]):
+            fragment = (
+                prev.get("frag", False)
+                and PURE_DIGITS.match(prev["text"])
+                and PURE_DIGITS.match(w["text"])
+            )  # suite d'un montant déjà réparé (« 2 05 4 491 ») — jamais un début de fusion (n° de téléphone)
+            if gap < 6 and (_extend_partial(prev["text"], w["text"]) or fragment):
                 sep = " " if PARTIAL_THOUSANDS.match(prev["text"]) and DIGIT_GROUP.match(w["text"]) else ""
                 prev["text"] = prev["text"] + sep + w["text"]
                 prev["x1"] = w["x1"]
+                prev["frag"] = True
                 continue
         merged.append(dict(w))
     return merged
@@ -574,7 +609,19 @@ BICB_SPECS = [
     ConceptSpec("BICB-share-capital", "share_capital", r"^capital\s+social\b", "M XOF", min_cx=450),
 ]
 
-SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS, "SIBC": SIBC_SPECS, "ORAC": ORAC_SPECS, "BOAS": BOAS_SPECS, "NSBC": NSBC_SPECS, "SDSC": SDSC_SPECS, "BICB": BICB_SPECS}
+ECOC_SPECS = [
+    ConceptSpec("ECOC-revenue", "revenue", r"produit\s+net\s+bancaire", "M XOF"),
+    ConceptSpec("ECOC-profit-before-tax", "profit_before_tax", r"r[ée]sultat\s+avant\s+imp[oô]t", "M XOF"),
+    ConceptSpec("ECOC-tax", "income_tax", r"imp[oô]ts?\s+(?:sur|dur)\s+les\s+b[ée]n[ée]fices", "M XOF"),
+    ConceptSpec("ECOC-net-income", "net_income", r"^r[ée]sultat\s+net$", "M XOF"),
+    ConceptSpec("ECOC-dps", "dps", r"dividende", "XOF/share", kind="eps"),
+    ConceptSpec("ECOC-total-assets", "total_assets", r"^total\s+de\s+l['’]actif\b", "M XOF"),
+    ConceptSpec("ECOC-total-liabilities", "total_liabilities", r"^total\s+du\s+passif\b", "M XOF"),
+    ConceptSpec("ECOC-equity-total", "equity_total", r"capitaux\s+propres\s+et\s+ressources\s+assimil[ée]es", "M XOF"),
+    ConceptSpec("ECOC-share-capital", "share_capital", r"^capital\s+souscrit\b", "M XOF"),
+]
+
+SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS, "SIBC": SIBC_SPECS, "ORAC": ORAC_SPECS, "BOAS": BOAS_SPECS, "NSBC": NSBC_SPECS, "SDSC": SDSC_SPECS, "BICB": BICB_SPECS, "ECOC": ECOC_SPECS}
 
 
 OCR_DPI = 200
