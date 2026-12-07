@@ -29,5 +29,5 @@ Statut : **Spécifié** (implémentation : `engines/src/universe/prioritize.ts`,
 
 ## Mesure
 
-- Source de liquidité : `data/market/liquidity.json` (fenêtre 63 séances, source secondaire avec réserve de recoupement — RISQ-006).
+- Source de liquidité : `data/market/liquidity.json` — **portail officiel bfin.brvm.org** (`pipeline/market.py`, fenêtre 63 séances fraîches, valeur échangée telle que publiée par la cote, non recalculée). La source agrégée `brvm-data` n'est plus la référence de mesure ; elle est conservée pour l'historique profond OHLCV (depuis 1998) avec réserve de recoupement — le recoupement officiel a été effectué (R3 : TEST-LIQ-001 ; 40 écarts tous expliqués par le fractionnement SNTS 1→10).
 - Recalcul à chaque mise à jour du référentiel ; l'historique des classifications est conservé (aucun effacement).

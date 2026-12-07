@@ -37,8 +37,8 @@
 
 - id: TEST-LIQ-001
   requirement: REQ-DATA-004
-  what: "Mesure de liquidité : 49/49 titres BRVM mesurés sur 63 séances (valeur échangée, zéro-volume, fraîcheur), 0 échec."
-  how: "pipeline/liquidity.py → data/market/liquidity.json (source brvm-data, autorité agrégateur, réserves notées)."
+  what: "Mesure de liquidité : 49/49 titres BRVM mesurés sur 63 séances officielles (2026-08-31 → 2026-12-04, source bfin.brvm.org — valeur échangée publiée par la cote, non recalculée), 0 échec. Recoupement vs brvm-data : 1940/1980 clôtures identiques ; les 40 écarts sont tous SNTS avant le fractionnement 1→10 du 26/10/2026 (ratio exactement 10 — brvm-data ajuste l'historique rétroactivement, bfin publie les cours bruts), preuve documentée pour RISQ-007/008."
+  how: "pipeline/market.py --last 70 → data/market/bfin/{courses,indices,meta}.csv|json (postback ASP.NET officiel, 6909 séances disponibles depuis 1998) ; pipeline/liquidity.py --source bfin → data/market/liquidity.json (autorité officielle, empreinte sha256)."
   status: executed-passed
 
 - id: TEST-UNIV-001

@@ -1,7 +1,7 @@
 {
   "meta": {
     "date": "2026-12-07",
-    "liquidityDate": "2026-12-06",
+    "liquidityDate": "2026-12-07",
     "rule": "core = plus petit ensemble de titres actifs dont la liquidité médiane cumulée couvre >= 80 % des volumes du marché (DEC-008) ; inactive = historique < 40 séances, > 10 % zéro-volume, dernière séance > 30 j, ou données absentes",
     "thresholds": {
       "coreCoverage": 0.8,
@@ -11,416 +11,355 @@
       "windowSessions": 63
     },
     "source": {
-      "name": "github.com/balletyanick/brvm-data (richbourse.com)",
-      "authority": "aggregator",
-      "url": "data/market/liquidity.json"
+      "name": "bfin.brvm.org (portail B-FIN, BRVM)",
+      "authority": "official",
+      "url": "https://bfin.brvm.org/Activites_marche.aspx",
+      "liquiditySha256": "a46392ea6aab4292547d7faae0a853ff91fee3fb4bd2b05fbe24660527985b0b"
     },
     "counts": {
-      "core": 0,
-      "watch": 0,
-      "inactive": 49
+      "core": 13,
+      "watch": 32,
+      "inactive": 4
     },
     "notes": [
-      "Source de liquidité arrêtée au 2026-10-28 (dernière séance connue) : les 49 titres sont classés inactive par fraîcheur (dernière séance > 30 jours).",
-      "Ce résultat mesure l'état de la source, pas celui du marché : aucune dérivation du core ne doit en être faite avant un recoupement avec la source officielle (RISQ-006).",
-      "Règle du cœur appliquée et testée (TEST-UNIV-001) ; seuils inscrits dans docs/registres/seuils.yml (DEC-008)."
+      "Source officielle bfin.brvm.org, fenêtre de 63 séances (2026-08-31 → 2026-12-04) — recoupement vs brvm-data : 1940/1980 clôtures identiques, 40 écarts = SNTS avant fractionnement 1→10 (brvm-data ajuste l'historique).",
+      "Règle appliquée et testée (TEST-UNIV-001) ; seuils inscrits dans docs/registres/seuils.yml (DEC-008)."
     ]
   },
   "tiers": {
-    "core": [],
-    "watch": [],
-    "inactive": [
-      {
-        "ticker": "ABJC",
-        "medianDailyTradedValueXOF": 9016700,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "BBGC",
-        "medianDailyTradedValueXOF": 128440950,
-        "tier": "inactive",
-        "reasons": [
-          "historique trop court (25 séances sur la fenêtre)",
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
+    "core": [
       {
         "ticker": "BICB",
-        "medianDailyTradedValueXOF": 58292095,
-        "tier": "inactive",
+        "medianDailyTradedValueXOF": 32906235,
+        "tier": "core",
         "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "BICC",
-        "medianDailyTradedValueXOF": 14812950,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "BNBC",
-        "medianDailyTradedValueXOF": 4252100,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "BOAB",
-        "medianDailyTradedValueXOF": 40524600,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "BOABF",
-        "medianDailyTradedValueXOF": 34783200,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
+          "liquidité médiane 32 906 235 XOF/jour : dans le cœur (couverture cumulée 75,4 % des volumes du marché)"
         ]
       },
       {
         "ticker": "BOAC",
-        "medianDailyTradedValueXOF": 102396525,
-        "tier": "inactive",
+        "medianDailyTradedValueXOF": 81778780,
+        "tier": "core",
         "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "BOAM",
-        "medianDailyTradedValueXOF": 31138170,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "BOAN",
-        "medianDailyTradedValueXOF": 31610565,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
+          "liquidité médiane 81 778 780 XOF/jour : dans le cœur (couverture cumulée 57,2 % des volumes du marché)"
         ]
       },
       {
         "ticker": "BOAS",
-        "medianDailyTradedValueXOF": 77359620,
-        "tier": "inactive",
+        "medianDailyTradedValueXOF": 47322930,
+        "tier": "core",
         "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "CABC",
-        "medianDailyTradedValueXOF": 4051890,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "CBIBF",
-        "medianDailyTradedValueXOF": 32944860,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "CFAC",
-        "medianDailyTradedValueXOF": 4501920,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
+          "liquidité médiane 47 322 930 XOF/jour : dans le cœur (couverture cumulée 69,5 % des volumes du marché)"
         ]
       },
       {
         "ticker": "CIEC",
-        "medianDailyTradedValueXOF": 32215680,
-        "tier": "inactive",
+        "medianDailyTradedValueXOF": 30727580,
+        "tier": "core",
         "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
+          "liquidité médiane 30 727 580 XOF/jour : dans le cœur (couverture cumulée 80,4 % des volumes du marché)"
         ]
       },
       {
         "ticker": "ECOC",
-        "medianDailyTradedValueXOF": 36816000,
-        "tier": "inactive",
+        "medianDailyTradedValueXOF": 32768890,
+        "tier": "core",
         "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
+          "liquidité médiane 32 768 890 XOF/jour : dans le cœur (couverture cumulée 77,1 % des volumes du marché)"
         ]
       },
       {
         "ticker": "ETIT",
-        "medianDailyTradedValueXOF": 66750950,
-        "tier": "inactive",
+        "medianDailyTradedValueXOF": 55684032,
+        "tier": "core",
         "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "FTSC",
-        "medianDailyTradedValueXOF": 5441650,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "LNBB",
-        "medianDailyTradedValueXOF": 16710900,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "NEIC",
-        "medianDailyTradedValueXOF": 4723400,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
+          "liquidité médiane 55 684 032 XOF/jour : dans le cœur (couverture cumulée 64,1 % des volumes du marché)"
         ]
       },
       {
         "ticker": "NSBC",
-        "medianDailyTradedValueXOF": 58926000,
-        "tier": "inactive",
+        "medianDailyTradedValueXOF": 42809160,
+        "tier": "core",
         "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "NTLC",
-        "medianDailyTradedValueXOF": 14365000,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "ONTBF",
-        "medianDailyTradedValueXOF": 13977825,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
+          "liquidité médiane 42 809 160 XOF/jour : dans le cœur (couverture cumulée 71,8 % des volumes du marché)"
         ]
       },
       {
         "ticker": "ORAC",
-        "medianDailyTradedValueXOF": 57371700,
-        "tier": "inactive",
+        "medianDailyTradedValueXOF": 53665575,
+        "tier": "core",
         "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "ORGT",
-        "medianDailyTradedValueXOF": 9891000,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "PALC",
-        "medianDailyTradedValueXOF": 23195595,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "PRSC",
-        "medianDailyTradedValueXOF": 2393765,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "SAFC",
-        "medianDailyTradedValueXOF": 23842530,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "SCRC",
-        "medianDailyTradedValueXOF": 19882005,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "SDCC",
-        "medianDailyTradedValueXOF": 19140030,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
+          "liquidité médiane 53 665 575 XOF/jour : dans le cœur (couverture cumulée 67,0 % des volumes du marché)"
         ]
       },
       {
         "ticker": "SDSC",
-        "medianDailyTradedValueXOF": 39826990,
-        "tier": "inactive",
+        "medianDailyTradedValueXOF": 34264800,
+        "tier": "core",
         "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "SEMC",
-        "medianDailyTradedValueXOF": 6668460,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 82 jours : titre décoté ou suspendu ?"
+          "liquidité médiane 34 264 800 XOF/jour : dans le cœur (couverture cumulée 73,6 % des volumes du marché)"
         ]
       },
       {
         "ticker": "SGBC",
-        "medianDailyTradedValueXOF": 179910500,
-        "tier": "inactive",
+        "medianDailyTradedValueXOF": 138818225,
+        "tier": "core",
         "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "SHEC",
-        "medianDailyTradedValueXOF": 10437080,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
+          "liquidité médiane 138 818 225 XOF/jour : dans le cœur (couverture cumulée 52,9 % des volumes du marché)"
         ]
       },
       {
         "ticker": "SIBC",
-        "medianDailyTradedValueXOF": 82124280,
-        "tier": "inactive",
+        "medianDailyTradedValueXOF": 73244800,
+        "tier": "core",
         "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "SICC",
-        "medianDailyTradedValueXOF": 526690,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 82 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "SIVC",
-        "medianDailyTradedValueXOF": 6050300,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "SLBC",
-        "medianDailyTradedValueXOF": 17565275,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "SMBC",
-        "medianDailyTradedValueXOF": 14652000,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
+          "liquidité médiane 73 244 800 XOF/jour : dans le cœur (couverture cumulée 61,1 % des volumes du marché)"
         ]
       },
       {
         "ticker": "SNTS",
-        "medianDailyTradedValueXOF": 809174000,
-        "tier": "inactive",
+        "medianDailyTradedValueXOF": 851874210,
+        "tier": "core",
         "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "SOGC",
-        "medianDailyTradedValueXOF": 15096900,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "SPHC",
-        "medianDailyTradedValueXOF": 27144400,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "STAC",
-        "medianDailyTradedValueXOF": 9164390,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
+          "liquidité médiane 851 874 210 XOF/jour : dans le cœur (couverture cumulée 45,5 % des volumes du marché)"
         ]
       },
       {
         "ticker": "STBC",
-        "medianDailyTradedValueXOF": 55909035,
+        "medianDailyTradedValueXOF": 31288220,
+        "tier": "core",
+        "reasons": [
+          "liquidité médiane 31 288 220 XOF/jour : dans le cœur (couverture cumulée 78,8 % des volumes du marché)"
+        ]
+      }
+    ],
+    "watch": [
+      {
+        "ticker": "ABJC",
+        "medianDailyTradedValueXOF": 4718110,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "BICC",
+        "medianDailyTradedValueXOF": 10243195,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "BNBC",
+        "medianDailyTradedValueXOF": 1716915,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "BOAB",
+        "medianDailyTradedValueXOF": 25274900,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "BOABF",
+        "medianDailyTradedValueXOF": 20787480,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "BOAM",
+        "medianDailyTradedValueXOF": 24202580,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "BOAN",
+        "medianDailyTradedValueXOF": 28135190,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "CABC",
+        "medianDailyTradedValueXOF": 2762140,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "CBIBF",
+        "medianDailyTradedValueXOF": 27324420,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "CFAC",
+        "medianDailyTradedValueXOF": 2997065,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "FTSC",
+        "medianDailyTradedValueXOF": 4319205,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "LNBB",
+        "medianDailyTradedValueXOF": 10117575,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "NEIC",
+        "medianDailyTradedValueXOF": 3106815,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "NTLC",
+        "medianDailyTradedValueXOF": 11212885,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "ONTBF",
+        "medianDailyTradedValueXOF": 11766145,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "ORGT",
+        "medianDailyTradedValueXOF": 5789610,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "PALC",
+        "medianDailyTradedValueXOF": 21911920,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "PRSC",
+        "medianDailyTradedValueXOF": 1959200,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "SAFC",
+        "medianDailyTradedValueXOF": 13295430,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "SCRC",
+        "medianDailyTradedValueXOF": 17844225,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "SDCC",
+        "medianDailyTradedValueXOF": 13791870,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "SHEC",
+        "medianDailyTradedValueXOF": 7239730,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "SIVC",
+        "medianDailyTradedValueXOF": 3344960,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "SLBC",
+        "medianDailyTradedValueXOF": 13030810,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "SMBC",
+        "medianDailyTradedValueXOF": 13037970,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "SOGC",
+        "medianDailyTradedValueXOF": 8961925,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "SPHC",
+        "medianDailyTradedValueXOF": 18388195,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "STAC",
+        "medianDailyTradedValueXOF": 8379215,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "TTLC",
+        "medianDailyTradedValueXOF": 8907950,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "TTLS",
+        "medianDailyTradedValueXOF": 9269595,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "UNLC",
+        "medianDailyTradedValueXOF": 420500,
+        "tier": "watch",
+        "reasons": []
+      },
+      {
+        "ticker": "UNXC",
+        "medianDailyTradedValueXOF": 12270805,
+        "tier": "watch",
+        "reasons": []
+      }
+    ],
+    "inactive": [
+      {
+        "ticker": "BBGC",
+        "medianDailyTradedValueXOF": 69855570,
         "tier": "inactive",
         "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
+          "11/63 séances sans transaction sur la fenêtre"
+        ]
+      },
+      {
+        "ticker": "SEMC",
+        "medianDailyTradedValueXOF": 0,
+        "tier": "inactive",
+        "reasons": [
+          "58/63 séances sans transaction sur la fenêtre",
+          "dernière séance il y a 83 jours : titre décoté ou suspendu ?"
+        ]
+      },
+      {
+        "ticker": "SICC",
+        "medianDailyTradedValueXOF": 0,
+        "tier": "inactive",
+        "reasons": [
+          "58/63 séances sans transaction sur la fenêtre",
+          "dernière séance il y a 83 jours : titre décoté ou suspendu ?"
         ]
       },
       {
         "ticker": "SVOC",
-        "medianDailyTradedValueXOF": 29000,
+        "medianDailyTradedValueXOF": 0,
         "tier": "inactive",
         "reasons": [
-          "dernière séance il y a 2767 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "TTLC",
-        "medianDailyTradedValueXOF": 14160360,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "TTLS",
-        "medianDailyTradedValueXOF": 8332950,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "UNLC",
-        "medianDailyTradedValueXOF": 754000,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
-        ]
-      },
-      {
-        "ticker": "UNXC",
-        "medianDailyTradedValueXOF": 20245680,
-        "tier": "inactive",
-        "reasons": [
-          "dernière séance il y a 39 jours : titre décoté ou suspendu ?"
+          "63/63 séances sans transaction sur la fenêtre"
         ]
       }
     ]
