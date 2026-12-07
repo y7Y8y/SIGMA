@@ -47,6 +47,13 @@
   treatment: "Vérification émetteur par émetteur depuis les publications officielles avant tout calcul de BPA ; champ absent = null avec raison (jamais deviné) ; événements sur titres tracés (RISQ-007)."
   status: open
 
+- id: RISQ-010
+  severity: S3
+  title: "Incohérences de classement sur le site officiel BRVM"
+  description: "Les pages « rapports société cotée » contiennent des lignes d'un autre émetteur ou des fichiers erratum : « ONATEL BF » sur la page Sonatel, « SUCRIVOIRE » (erratum AGM) sur la page Solibra, « ECOBANK CI » et « ECOBANK GROUP » sur la page Ecobank ETIT, libellés sans pays, re-publications en double (mêmes rapports, deux dates de fichier)."
+  treatment: "Le catalogue (pipeline/catalogue.py) signale ces lignes dans `anomalies` sans les corriger ni les exclure ; toute utilisation d'une publication anomalique exige un recoupement manuel avec la page de l'émetteur concerné."
+  status: mitigated-by-design
+
 - id: RISQ-007
   severity: S2
   title: "Événements sur titres non traités (fractionnement Sonatel 26/10/2026, 1→10)"

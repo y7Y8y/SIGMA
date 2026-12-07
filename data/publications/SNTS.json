@@ -1,0 +1,1017 @@
+{
+  "ticker": "SNTS",
+  "slug": "sonatel",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official",
+    "url": "https://www.brvm.org/fr/rapports-societe-cotes/sonatel"
+  },
+  "fetchedAt": "2026-12-07",
+  "rights": "usage privé d'analyse — référencer l'URL publique ; ne pas redistribuer le contenu des fichiers",
+  "typeFacets": {
+    "58": "Rapports annuels",
+    "57": "Etats Financiers",
+    "59": "Rapports semestriels",
+    "60": "Rapports trimestriels",
+    "56": "Commentaires sur l'activité"
+  },
+  "count": 103,
+  "anomalies": [
+    {
+      "title": "ONATEL BF : Rapport d'activité du 3ème trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221028_-_rapport_dactivite_-_3eme_trimestre_2022_-_onatel_bf.pdf",
+      "issue": "libellé « ONATEL BF » hors émetteur de la page (SONATEL)"
+    },
+    {
+      "title": "Résultats au premier semestre 2017_ONATEL-SA",
+      "url": "https://www.brvm.org/sites/default/files/20170721-resultats_au_premier_semestre_2017_onatel-sa_1.pdf",
+      "issue": "libellé « Résultats au premier semestre 2017_ONATEL-SA » hors émetteur de la page (SONATEL)"
+    },
+    {
+      "title": "Rapport financier Exercice 2004 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20050429_-_efp_-_sonatel_sn_-_exercice_2004_0.pdf",
+      "issue": "type non reconnu — classé « autre » (titre brut conservé)"
+    }
+  ],
+  "publications": [
+    {
+      "title": "SONATEL SN : Rapport d'activités - 3e trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20261029_-_rapport_dactivites_-_3e_trimestre_2026_-_sonatel_sn.pdf",
+      "publishedAt": "2026-10-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2026
+      }
+    },
+    {
+      "title": "SONATEL SN : Rapport d'activités - 1er semestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20260724_-_rapport_dactivites_-_1er_semestre_2026_-_sonatel_sn.pdf",
+      "publishedAt": "2026-07-24",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "SONATEL SN : Rapport d'activités - 1er trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20260417_-_rapport_dactivites_-_1er_trimestre_2026_-_sonatel_sn.pdf",
+      "publishedAt": "2026-04-17",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "SONATEL SN : Etats financiers et attestation des Commissaires Aux Comptes – Exercice 2025",
+      "url": "https://www.brvm.org/sites/default/files/20260216_-_etats_financiers_2025_et_attestation_des_cac_-_sonatel_sn.pdf",
+      "publishedAt": "2026-02-16",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Rapport d'activités - 3ème trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20251031_-_rapport_dactivites_-_3eme_trimestre_2025_-_sonatel_sn.pdf",
+      "publishedAt": "2025-10-31",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Rapport d'activités - 1er semestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20250725_-_rapport_dactivites_-_1er_semestre_2025_-_sonatel_sn.pdf",
+      "publishedAt": "2025-07-25",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Rapport d'activités - 1er trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20250418_-_rapport_dactivites_-_1er_trimestre_2025_-_sonatel_sn.pdf",
+      "publishedAt": "2025-04-18",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Rapport d'activités annuel - Exercice 2024",
+      "url": "https://www.brvm.org/sites/default/files/20250418_-_rapport_dactivites_annuel_-_exercice_2024_-_sonatel_sn.pdf",
+      "publishedAt": "2025-04-18",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2024
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Etats financiers - Exercice 2024",
+      "url": "https://www.brvm.org/sites/default/files/20250221_-_etats_financiers_-_exercice_2024_-_sonatel_sn.pdf",
+      "publishedAt": "2025-02-21",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2024
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Rapport d'activités - 3ème Trimestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20241025_-_rapport_dactivites_-_3eme_trimestre_2024_-_sonatel_sn.pdf",
+      "publishedAt": "2024-10-25",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2024
+      }
+    },
+    {
+      "title": "SONATEL SN : Rapport d'activités - 1er semestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20240726_-_rapport_dactivites_-_1er_semestre_2024_-_sonatel_sn.pdf",
+      "publishedAt": "2024-07-26",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Rapport RSE - Exercice 2023",
+      "url": "https://www.brvm.org/sites/default/files/20240718_-_rapport_rse_-_exercice_2023_-_sonatel_sn.pdf",
+      "publishedAt": "2024-07-18",
+      "type": "rapport_rse",
+      "period": {
+        "type": "FY",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SONATEL SN : Rapport d'activités - 1er trimestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20240426_-_rapport_dactivites_-_1er_trimestre_2024_-_sonatel_sn.pdf",
+      "publishedAt": "2024-04-26",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Etats financiers - Exercice 2023",
+      "url": "https://www.brvm.org/sites/default/files/20240222_-_etats_financiers_-_exercice_2023_-_sonatel_sn.pdf",
+      "publishedAt": "2024-02-22",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Résultats consolidés - Exercice 2023",
+      "url": "https://www.brvm.org/sites/default/files/20240222_-_resultats_consolides_-_exercice_2023_-_sonatel_sn_0.pdf",
+      "publishedAt": "2024-02-22",
+      "type": "resultats_financiers",
+      "period": {
+        "type": "FY",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Rapport d'activités - 3ème trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20231031_-_rapport_dactivites_-_3eme_trimestre_2023_-_sonatel_sn.pdf",
+      "publishedAt": "2023-10-31",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Résultat financier du 1er Semestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20230721_-_rapport_dactivites_-_1er_semestre_2023_-_sonatel_sn.pdf",
+      "publishedAt": "2023-07-21",
+      "type": "resultats_financiers",
+      "period": {
+        "type": "H1",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Rapport d'activité du 1er trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/comfi_groupe_sonatel_t1_2023_brvm_vf_fr.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2023
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Résultats financiers exercice 2022",
+      "url": "https://www.brvm.org/sites/default/files/comfi_groupe_sonatel_resultats_financiers_2022_fr_v_finale_brvm.pdf",
+      "publishedAt": null,
+      "type": "resultats_financiers",
+      "period": {
+        "type": "FY",
+        "year": 2022
+      }
+    },
+    {
+      "title": "ONATEL BF : Rapport d'activité du 3ème trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221028_-_rapport_dactivite_-_3eme_trimestre_2022_-_onatel_bf.pdf",
+      "publishedAt": "2022-10-28",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2022
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Rapport d'activité du 3ème trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221028_-_rapport_dactivite_-_3eme_trimestre_2022_-_sonatel_sn.pdf",
+      "publishedAt": "2022-10-28",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2022
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Résultats financiers du 1er semestre 2022 (Annule et remplace le précédent)",
+      "url": "https://www.brvm.org/sites/default/files/20220725_-_resultats_financiers_-_1er_semestre_2022_-_sonatel_sn_annule_et_remplace_le_precedent.pdf",
+      "publishedAt": "2022-07-25",
+      "type": "resultats_financiers",
+      "period": {
+        "type": "H1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Résultats financiers du 1er semestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20220721_-_resultats_financiers_-_1er_semestre_2022_-_sonatel_sn.pdf",
+      "publishedAt": "2022-07-21",
+      "type": "resultats_financiers",
+      "period": {
+        "type": "H1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Synthèse du Rapport de gestion juin 2022",
+      "url": "https://www.brvm.org/sites/default/files/20220721_-_synthese_-_rapport_de_gestion_juin_2022_-_sonatel_sn.pdf",
+      "publishedAt": "2022-07-21",
+      "type": "rapport_de_gestion",
+      "period": null
+    },
+    {
+      "title": "SONATEL : Rapport d'activité 1er trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20220429_-_rapport_dactivite_-_1er_trimestre_2022_-_sonatel.pdf",
+      "publishedAt": "2022-04-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Résultats financiers 2021",
+      "url": "https://www.brvm.org/sites/default/files/20220224_-_resultats_financiers_2021_-_sonatel_sn_0.pdf",
+      "publishedAt": "2022-02-24",
+      "type": "resultats_financiers",
+      "period": null
+    },
+    {
+      "title": "SONATEL SENEGAL : Rapport de gestion exercice 2021",
+      "url": "https://www.brvm.org/sites/default/files/20220224_-_rapport_de_gestion_exercice_2021_-_sonatel_sn.pdf",
+      "publishedAt": "2022-02-24",
+      "type": "rapport_de_gestion",
+      "period": {
+        "type": "FY",
+        "year": 2021
+      }
+    },
+    {
+      "title": "SONATEL : Résultat financiers au 3ème trimestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20211028_-_resultat_financiers_au_3eme_trimestre_2021_-_sonatel.pdf",
+      "publishedAt": "2021-10-28",
+      "type": "resultats_financiers",
+      "period": {
+        "type": "Q3",
+        "year": 2021
+      }
+    },
+    {
+      "title": "SONATEL : Rapport de Gestion au 3ème trimestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20211028_-_rapport_de_gestion_au_3eme_trimestre_2021_-_sonatel.pdf",
+      "publishedAt": "2021-10-28",
+      "type": "rapport_de_gestion",
+      "period": {
+        "type": "Q3",
+        "year": 2021
+      }
+    },
+    {
+      "title": "SONATEL : Rapport de Gestion au 1er semestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20210716_-_rapport_de_gestion_au_1er_semestre_2021_-_sonatel.pdf",
+      "publishedAt": "2021-07-16",
+      "type": "rapport_de_gestion",
+      "period": {
+        "type": "H1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "SONATEL : Rapport d'activités au 1er semestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20210716_-_rapport_dactivites_au_1er_semestre_2021_-_sonatel.pdf",
+      "publishedAt": "2021-07-16",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Financial results - first quarter 2021",
+      "url": "https://www.brvm.org/sites/default/files/20210506_-_financial_results_-_first_quarter_2021_-_sonatel_0.pdf",
+      "publishedAt": "2021-05-06",
+      "type": "resultats_financiers",
+      "period": null
+    },
+    {
+      "title": "SONATEL : Rapport d'activités au 1er trimestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20210430_-_rapport_dactivites_au_1er_trimestre_2021_-_sonatel.pdf",
+      "publishedAt": "2021-04-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Financial results 2020 (Cancel and replace the previous)",
+      "url": "https://www.brvm.org/sites/default/files/20210303_-_financials_results_2020_-_sonatel_sn.pdf",
+      "publishedAt": "2021-03-03",
+      "type": "resultats_financiers",
+      "period": null
+    },
+    {
+      "title": "SONATEL SENEGAL : 2020 Financial result",
+      "url": "https://www.brvm.org/sites/default/files/20210301_-_financial_result_2020_-_sonatel_sn_0.pdf",
+      "publishedAt": "2021-03-01",
+      "type": "resultats_financiers",
+      "period": null
+    },
+    {
+      "title": "SONATEL SENEGAL : Résultats financiers 2020 (Annule et remplace le précédent)",
+      "url": "https://www.brvm.org/sites/default/files/sonatel_presentation_resultats_2020_vf_26_02_2021_definitive.pdf",
+      "publishedAt": null,
+      "type": "resultats_financiers",
+      "period": null
+    },
+    {
+      "title": "SONATEL SENEGAL : Résultats financiers 2020",
+      "url": "https://www.brvm.org/sites/default/files/sonatel_presentation_resultats_2020_vf_25_02_2021.pdf",
+      "publishedAt": null,
+      "type": "resultats_financiers",
+      "period": null
+    },
+    {
+      "title": "SONATEL SENEGAL : Rapport de gestion exercice 2020",
+      "url": "https://www.brvm.org/sites/default/files/sonatel_rapport_de_gestion_2020_vf_25022021.pdf",
+      "publishedAt": null,
+      "type": "rapport_de_gestion",
+      "period": {
+        "type": "FY",
+        "year": 2020
+      }
+    },
+    {
+      "title": "SONATEL SN: Synthèse Rapport de gestion - septembre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20201026-synthese_rapport_de_gestion_-_septembre_2020_-_sonatel_sn.pdf",
+      "publishedAt": null,
+      "type": "rapport_de_gestion",
+      "period": null
+    },
+    {
+      "title": "SONATEL SN: Résultats financiers - 3ème trimestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20201026-resultats_financiers_-_3eme_trimestre_2020_-_sonatel_sn.pdf",
+      "publishedAt": null,
+      "type": "resultats_financiers",
+      "period": {
+        "type": "Q3",
+        "year": 2020
+      }
+    },
+    {
+      "title": "SONATEL : Rapport d'activité du 1er semestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20200729_-_rapport_dactivite_-_1er_semestre_2020_-_sonatel.pdf",
+      "publishedAt": "2020-07-29",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "SONATEL : Rapport d'activité du 1er trimestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20200430_-_rapport_dactivite_du_1er_trimestre_2020_-_sonatel.pdf",
+      "publishedAt": "2020-04-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "SONATEL : Résultats financiers 2019",
+      "url": "https://www.brvm.org/sites/default/files/sonatel_presentation_resultats_de_2019_vdef_eng.pdf",
+      "publishedAt": null,
+      "type": "resultats_financiers",
+      "period": null
+    },
+    {
+      "title": "SONATEL SENEGAL : Présentation des résultats de l’exercice 2019 (Annule et remplace celui du 27/02/2020)",
+      "url": "https://www.brvm.org/sites/default/files/sonatel_presentation_resultats_de_2019_vdef_dg_27022020_definitif.pdf",
+      "publishedAt": null,
+      "type": "resultats_financiers",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Attestation de sincérité sur les états financiers consolidés (Annule et remplace celui du 27/02/2020)",
+      "url": "https://www.brvm.org/sites/default/files/attestation_de_sincerite_sonatel_31-12-2019_signee.pdf",
+      "publishedAt": null,
+      "type": "etats_financiers_annuels",
+      "period": null
+    },
+    {
+      "title": "SONATEL SENEGAL : Présentation des résultats de l’exercice 2019",
+      "url": "https://www.brvm.org/sites/default/files/sonatel_presentation_resultats_de_2019_vdef_dg_27022020_brvm.pdf",
+      "publishedAt": null,
+      "type": "resultats_financiers",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Financial results of 2019",
+      "url": "https://www.brvm.org/sites/default/files/sonatel_presentation_resultats_de_2019_vdef_dg_27022020_brvm_0.pdf",
+      "publishedAt": null,
+      "type": "resultats_financiers",
+      "period": null
+    },
+    {
+      "title": "SONATEL SENEGAL : Attestation de sincérité sur les états financiers consolidés",
+      "url": "https://www.brvm.org/sites/default/files/att_sincerite_sonatel_31-12-2019_signee.pdf",
+      "publishedAt": null,
+      "type": "etats_financiers_annuels",
+      "period": null
+    },
+    {
+      "title": "SONATEL SENEGAL : Synthèse du rapport de gestion 2019",
+      "url": "https://www.brvm.org/sites/default/files/synthese_rapport_de_gestion_2019_250220_vf_4.pdf",
+      "publishedAt": null,
+      "type": "rapport_de_gestion",
+      "period": null
+    },
+    {
+      "title": "SONATEL : Rapport d'activités du 3e trimestre 2019 (Annule et remplace celui du 25/10/2019)",
+      "url": "https://www.brvm.org/sites/default/files/20191028_-_rapport_dactivite_du_3eme_trimestre_2019_-_sonatel.pdf",
+      "publishedAt": "2019-10-28",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SONATEL : Rapport d'activités du 3e trimestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20191025_-_rapport_dactivite_du_3eme_trimestre_2019_-_sonatel.pdf",
+      "publishedAt": "2019-10-25",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SONATEL : Rapport Annuel 2018",
+      "url": "https://www.brvm.org/sites/default/files/rapport_annuel_2018_sonatel.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_annuel",
+      "period": null
+    },
+    {
+      "title": "SONATEL SN : Rapport d’activités du 1er semestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20190731_-_presentation_des_resultats_du_1er_semestre_2019_-_sonatel_sn.pdf",
+      "publishedAt": "2019-07-31",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SONATEL SENEGAL : Rapport d’activités du 1er trimestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20190510_-_rapport_dactivites_du_1er_trimestre_2019_-_sonatel_sn.pdf",
+      "publishedAt": "2019-05-10",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "SONATEL 2018 : Financial statements",
+      "url": "https://www.brvm.org/sites/default/files/20190225_-_sonatel_presentation_resultats_2018_vf_25_02_2019.pdf",
+      "publishedAt": "2019-02-25",
+      "type": "etats_financiers_annuels",
+      "period": null
+    },
+    {
+      "title": "Résultats financiers - SONATEL 1er semestre 2018 VF",
+      "url": "https://www.brvm.org/sites/default/files/resultats_financiers_-_sonatel_1er_semestre_2018_vf.pdf",
+      "publishedAt": null,
+      "type": "resultats_financiers",
+      "period": {
+        "type": "H1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "SONATEL : Résultats financiers 2017",
+      "url": "https://www.brvm.org/sites/default/files/presentation_resultats_financiers_2017_sonatel.pdf",
+      "publishedAt": null,
+      "type": "resultats_financiers",
+      "period": null
+    },
+    {
+      "title": "Résultats au premier semestre 2017_ONATEL-SA",
+      "url": "https://www.brvm.org/sites/default/files/20170721-resultats_au_premier_semestre_2017_onatel-sa_1.pdf",
+      "publishedAt": null,
+      "type": "resultats_financiers",
+      "period": null
+    },
+    {
+      "title": "Rapport d'activités_ 1er semestre 2017 - SONATEL",
+      "url": "https://www.brvm.org/sites/default/files/20170724-_rapport_dactivites_1er_semestre_2017_-_sonatel.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2017
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2015 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20160222_-_ra_-_sonatel_sn_-_exercice_2015.pdf",
+      "publishedAt": "2016-02-22",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Rapport semestriel - SONATEL SN - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20150723_-_rs_-_sonatel_sn_-_exercice_2015.pdf",
+      "publishedAt": "2015-07-23",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Etats financiers consolidés - SONATEL SN - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20150218_-_efc_-_sonatel_sn_-_exercice_2014.pdf",
+      "publishedAt": "2015-02-18",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2014 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20150218_-_ra_-_sonatel_sn_-_exercice_2014.pdf",
+      "publishedAt": "2015-02-18",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport semestriel - SONATEL SN - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20140721_-_rs_-_sonatel_sn_-_exercice_2014.pdf",
+      "publishedAt": "2014-07-21",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport semestriel - SONATEL SN - EXERCICE 2014. Eng",
+      "url": "https://www.brvm.org/sites/default/files/20140624_-_rs_-_sonatel_sn_-_exercice_2014._eng.pdf",
+      "publishedAt": "2014-06-24",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2013 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20140522_-_ra_-_sonatel_sn_-_exercice_2013.pdf",
+      "publishedAt": "2014-05-22",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Rapport semestriel - SONATEL SN - Exercice 2013",
+      "url": "https://www.brvm.org/sites/default/files/20130716_-_rs_-_sonatel_sn_-_exercice_2013.pdf",
+      "publishedAt": "2013-07-16",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2012 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20130212_-_ra_-_sonatel_sn_-_exercice_2012.pdf",
+      "publishedAt": "2013-02-12",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2011 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20120522_-_ra_-_sonatel_sn_-_exercice_2011.pdf",
+      "publishedAt": "2012-05-22",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SONATEL SN - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20120206_-_efp_-_sonatel_sn_-_exercice_2011.pdf",
+      "publishedAt": "2012-02-06",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2010 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20110810_-_ra_-_sonatel_sn_-_exercice_2010.pdf",
+      "publishedAt": "2011-08-10",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - SONATEL SN - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20110627_-_efa_-_sonatel_sn_-_exercice_2010.pdf",
+      "publishedAt": "2011-06-27",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Rapport semestriel - SONATEL SN - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20100816_-_rs_-_sonatel_sn_-_exercice_2010.pdf",
+      "publishedAt": "2010-08-16",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2009 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20100601_-_ra_-_sonatel_sn_-_exercice_2009.pdf",
+      "publishedAt": "2010-06-01",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SONATEL SN - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20100225_-_efp_-_sonatel_sn_-_exercice_2009.pdf",
+      "publishedAt": "2010-02-25",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Rapport semestriel - SONATEL SN - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20090805_-_rs_-_sonatel_sn_-_exercice_2009.pdf",
+      "publishedAt": "2009-08-05",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Commentaires sur activités semestrielles - SONATEL SN - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20090805_-_cas_-_sonatel_sn_-_exercice_2009.pdf",
+      "publishedAt": "2009-08-05",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2003 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20090629_-_ra_-_sonatel_sn_-_exercice_2003.pdf",
+      "publishedAt": "2009-06-29",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2003
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 1998 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20090629_-_ra_-_sonatel_sn_-_exercice_1998.pdf",
+      "publishedAt": "2009-06-29",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 1998
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 1999 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20090629_-_ra_-_sonatel_sn_-_exercice_1999.pdf",
+      "publishedAt": "2009-06-29",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 1999
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2002 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20090629_-_ra_-_sonatel_sn_-_exercice_2002.pdf",
+      "publishedAt": "2009-06-29",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2002
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 1999 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sonatel_sn_-_exercice_1999.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 1999
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2000 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sonatel_sn_-_exercice_2000.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2000
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2001 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sonatel_sn_-_exercice_2001.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2001
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2002 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sonatel_sn_-_exercice_2002.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2002
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2003 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sonatel_sn_-_exercice_2003.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2003
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 1998 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_sonatel_sn_-_exercice_1998.pdf",
+      "publishedAt": "2009-05-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 1998
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2008 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20090514_-_ra_-_sonatel_sn_-_exercice_2008.pdf",
+      "publishedAt": "2009-05-14",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2008
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - SONATEL SN - Exercice 2008",
+      "url": "https://www.brvm.org/sites/default/files/20090320_-_efa_-_sonatel_sn_-_exercice_2008.pdf",
+      "publishedAt": "2009-03-20",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2008
+      }
+    },
+    {
+      "title": "Rapport de gestion Exercice 2005 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20090320_-_rg_-_sonatel_sn_-_exercice_2005.pdf",
+      "publishedAt": "2009-03-20",
+      "type": "rapport_de_gestion",
+      "period": {
+        "type": "FY",
+        "year": 2005
+      }
+    },
+    {
+      "title": "Rapport de gestion Exercice 2006 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20090320_-_rg_-_sonatel_sn_-_exercice_2006.pdf",
+      "publishedAt": "2009-03-20",
+      "type": "rapport_de_gestion",
+      "period": {
+        "type": "FY",
+        "year": 2006
+      }
+    },
+    {
+      "title": "Rapport de gestion Exercice 2007 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20090320_-_rg_-_sonatel_sn_-_exercice_2007.pdf",
+      "publishedAt": "2009-03-20",
+      "type": "rapport_de_gestion",
+      "period": {
+        "type": "FY",
+        "year": 2007
+      }
+    },
+    {
+      "title": "Rapport semestriel - SONATEL SN - Exercice 2008",
+      "url": "https://www.brvm.org/sites/default/files/20080902_-_rs_-_sonatel_sn_-_exercice_2008.pdf",
+      "publishedAt": "2008-09-02",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2008
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SONATEL SN - Exercice 2007",
+      "url": "https://www.brvm.org/sites/default/files/20080313_-_efp_-_sonatel_sn_-_exercice_2007.pdf",
+      "publishedAt": "2008-03-13",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2007
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2007 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20080313_-_ra_-_sonatel_sn_-_exercice_2007.pdf",
+      "publishedAt": "2008-03-13",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2007
+      }
+    },
+    {
+      "title": "Rapport semestriel - SONATEL SN - Exercice 2007",
+      "url": "https://www.brvm.org/sites/default/files/20070914_-_rs_-_sonatel_sn_-_exercice_2007.pdf",
+      "publishedAt": "2007-09-14",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2007
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SONATEL SN - Exercice 2006",
+      "url": "https://www.brvm.org/sites/default/files/20070223_-_efp_-_sonatel_sn_-_exercice_2006.pdf",
+      "publishedAt": "2007-02-23",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2006
+      }
+    },
+    {
+      "title": "Rapport semestriel - SONATEL SN - Exercice 2006",
+      "url": "https://www.brvm.org/sites/default/files/20060814_-_rs_-_sonatel_sn_-_exercice_2006.pdf",
+      "publishedAt": "2006-08-14",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2006
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SONATEL SN - Exercice 2005",
+      "url": "https://www.brvm.org/sites/default/files/20060316_-_efp_-_sonatel_sn_-_exercice_2005.pdf",
+      "publishedAt": "2006-03-16",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2005
+      }
+    },
+    {
+      "title": "Rapport semestriel - SONATEL SN - Exercice 2005",
+      "url": "https://www.brvm.org/sites/default/files/20050928_-_rs_-_sonatel_sn_-_exercice_2005.pdf",
+      "publishedAt": "2005-09-28",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2005
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - SONATEL SN - Exercice 2004",
+      "url": "https://www.brvm.org/sites/default/files/20050429_-_efp_-_sonatel_sn_-_exercice_2004.pdf",
+      "publishedAt": "2005-04-29",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2004
+      }
+    },
+    {
+      "title": "Rapport financier Exercice 2004 SONATEL SN",
+      "url": "https://www.brvm.org/sites/default/files/20050429_-_efp_-_sonatel_sn_-_exercice_2004_0.pdf",
+      "publishedAt": "2005-04-29",
+      "type": "autre",
+      "period": {
+        "type": "FY",
+        "year": 2004
+      }
+    },
+    {
+      "title": "Rapport semestriel - SONATEL SN - Exercice 2003",
+      "url": "https://www.brvm.org/sites/default/files/20040423_-_rs_-_sonatel_sn_-_exercice_2003.pdf",
+      "publishedAt": "2004-04-23",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2003
+      }
+    }
+  ]
+}
