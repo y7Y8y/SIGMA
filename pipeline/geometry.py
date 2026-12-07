@@ -71,6 +71,7 @@ def usable_number(token: str) -> bool:
 HEADER_YEAR = re.compile(r"^(?:dec|d[ée]c|31[./]12)[.\-/]*(\d{4}|\d{2})$", re.IGNORECASE)
 NOTE_REF = re.compile(r"^\d{1,2}(\.\d{1,2}){2,}$")  # références de notes (10.1.1) — jamais des montants
 MONTH_TOKEN = re.compile(r"^(?:janv?|f[eé]v|fv|mar?s|avr|mai|juin|juil|ao[uû]t|sep?t?|oct|nov|d[eé]c)$", re.IGNORECASE)
+AMOUNT_PER_ACTION = re.compile(r"(\d[\d\s.]*)\s*(?:FCFA|XOF)\s+par\s+action", re.IGNORECASE)
 
 
 def year_words_of(words: list[dict]) -> list[dict]:
@@ -303,6 +304,18 @@ def find_concept(page: PageGeometry, spec: ConceptSpec) -> dict | None:
         if per_share and not re.search(r"par action|per share", line.label, re.IGNORECASE):
             continue
         if len(nums) < (1 if per_share else 2):
+            if per_share and not nums:
+                m = AMOUNT_PER_ACTION.search(line.label)
+                if m:
+                    token = re.sub(r"\D", "", m.group(1))
+                    try:
+                        parse_number(token)
+                    except ParseError:
+                        token = None
+                    if token:
+                        candidate = {"line": line, "cols": {0: [{"token": token, "cx": 0.0}]}, "margin": 999.0}
+                        if best is None or candidate["margin"] < best["margin"]:
+                            best = candidate
             continue
         if per_share and not page.columns:
             if len(nums) != 1:
@@ -404,6 +417,7 @@ def label_unique_check(page: PageGeometry, spec: ConceptSpec) -> dict:
     candidates = [
         l for l in page.lines
         if len(line_numbers(l)) >= min_nums and re.search(spec.label_pattern, l.label, re.IGNORECASE)
+        or (per_share and AMOUNT_PER_ACTION.search(l.label) and re.search(spec.label_pattern, l.label, re.IGNORECASE))
     ]
     hits = len(candidates)
     if hits > 1:
@@ -621,7 +635,18 @@ ECOC_SPECS = [
     ConceptSpec("ECOC-share-capital", "share_capital", r"^capital\s+souscrit\b", "M XOF"),
 ]
 
-SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS, "SIBC": SIBC_SPECS, "ORAC": ORAC_SPECS, "BOAS": BOAS_SPECS, "NSBC": NSBC_SPECS, "SDSC": SDSC_SPECS, "BICB": BICB_SPECS, "ECOC": ECOC_SPECS}
+STBC_SPECS = [
+    ConceptSpec("STBC-revenue", "revenue", r"ventes\s+de\s+marchandises", "XOF"),
+    ConceptSpec("STBC-operating-result", "operating_result", r"r[ée]sultat\s+d['’]exploitation", "XOF"),
+    ConceptSpec("STBC-tax", "income_tax", r"imp[oô]ts\s+sur\s+le\s+r[ée]sultat", "XOF", sign=-1),
+    ConceptSpec("STBC-net-income", "net_income", r"^b[ée]n[ée]fice\s+net$", "XOF"),
+    ConceptSpec("STBC-dps", "dps", r"dividende\s+brut", "XOF/share", kind="eps"),
+    ConceptSpec("STBC-total-assets", "total_assets", r"total\s+actif", "XOF"),
+    ConceptSpec("STBC-total-liabilities", "total_liabilities", r"total\s+passif", "XOF"),
+    ConceptSpec("STBC-share-capital", "share_capital", r"\bcapital$", "XOF", min_cx=400),
+]
+
+SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS, "SIBC": SIBC_SPECS, "ORAC": ORAC_SPECS, "BOAS": BOAS_SPECS, "NSBC": NSBC_SPECS, "SDSC": SDSC_SPECS, "BICB": BICB_SPECS, "ECOC": ECOC_SPECS, "STBC": STBC_SPECS}
 
 
 OCR_DPI = 200
