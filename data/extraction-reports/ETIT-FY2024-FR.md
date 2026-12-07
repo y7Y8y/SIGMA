@@ -24,3 +24,5 @@ Date : 2026-12-07 — outil : `pipeline/geometry.py` — **taux : 91% (10/11)**
 Ouvrir le PDF original (ETIT-FY2024-FR, empreinte dans `data/documents/ETIT-FY2024-FR.json`) et vérifier les valeurs ci-dessus. Toute valeur vérifiée peut être requalifiée en enlevant la réserve.
 
 Convention : « Page » = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document peut différer (couverture non numérotée).
+
+> Vérification humaine effectuée par propriétaire le 2026-12-07 : revue des 10 valeurs contre le PDF original (brvm.org), pages 4-5 — toutes conformes, réserve `agent_extracted` levée (`human_verified`).
