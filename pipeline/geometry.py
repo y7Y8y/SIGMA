@@ -44,6 +44,8 @@ def parse_number(token: str, comma_decimal: bool = False) -> float:
     digits = re.sub(r"[^\d.]", "", body)
     if comma_decimal and re.fullmatch(r"\d{1,3},\d{3}", body):
         value = float(body.replace(",", "."))
+    elif comma_decimal and re.fullmatch(r"\d+,\d{1,2}", body):
+        value = float(body.replace(",", "."))
     elif DECIMAL_COMMA.match(body):
         value = float(body.replace(",", "."))
     elif INT_THOUSANDS.match(body) or (digits.isdigit() and "." not in digits and "," not in body):
@@ -97,6 +99,7 @@ class ConceptSpec:
     kind: str = "statement"  # statement | eps
     check_only: bool = False
     min_cx: float | None = None  # région horizontale (tables jumelles côte à côte)
+    use_minors: bool = False  # inclure les décimales < 3 chiffres (montants en milliards : 6,0)
 
 
 @dataclass
@@ -251,24 +254,33 @@ def find_concept(page: PageGeometry, spec: ConceptSpec) -> dict | None:
     for line in page.lines:
         if not rx.search(line.label):
             continue
-        nums = sorted(line.numbers + line.minor_numbers, key=lambda n: n["cx"]) if per_share else line.numbers
+        nums = (
+            sorted(line.numbers + line.minor_numbers, key=lambda n: n["cx"])
+            if per_share or spec.use_minors
+            else line.numbers
+        )
         if spec.min_cx is not None:
             nums = [n for n in nums if n["cx"] >= spec.min_cx]
         if per_share and not re.search(r"par action|per share", line.label, re.IGNORECASE):
             continue
         if len(nums) < (1 if per_share else 2):
             continue
-        cols: dict[int, list[dict]] = {}
-        for n in nums:
-            cols.setdefault(column_index(page, n), []).append(n)
-        if len(cols) < (1 if per_share else 2):
-            continue
-        margin = max(
-            (abs(page.columns[i]["cx"] - n["cx"]) for i, ns in cols.items() for n in ns),
-            default=999.0,
-        )
-        candidate = {"line": line, "cols": cols, "margin": margin}
-        if best is None or margin < best["margin"]:
+        if per_share and not page.columns:
+            if len(nums) != 1:
+                continue
+            candidate = {"line": line, "cols": {0: nums}, "margin": 999.0}
+        else:
+            cols: dict[int, list[dict]] = {}
+            for n in nums:
+                cols.setdefault(column_index(page, n), []).append(n)
+            if len(cols) < (1 if per_share else 2):
+                continue
+            margin = max(
+                (abs(page.columns[i]["cx"] - n["cx"]) for i, ns in cols.items() for n in ns),
+                default=999.0,
+            )
+            candidate = {"line": line, "cols": cols, "margin": margin}
+        if best is None or candidate["margin"] < best["margin"]:
             best = candidate
     return best
 
@@ -280,7 +292,7 @@ def value_from(candidate: dict, page: PageGeometry, spec: ConceptSpec) -> dict:
     xof_cols = [i for i, c in enumerate(page.columns) if c["currency"] == "XOF"]
     usd_cols = [i for i, c in enumerate(page.columns) if c["currency"] == "USD"]
     cur_year, prior_year = year_pair(page)
-    comma_decimal = spec.kind == "eps" and page.comma_is_decimal
+    comma_decimal = page.comma_is_decimal
 
     def pick(col_ids, year, side):
         if year is not None:
@@ -340,7 +352,11 @@ def label_unique_check(page: PageGeometry, spec: ConceptSpec) -> dict:
     min_nums = 1 if per_share else 2
 
     def line_numbers(l: Line) -> list[dict]:
-        return sorted(l.numbers + l.minor_numbers, key=lambda n: n["cx"]) if per_share else l.numbers
+        return (
+            sorted(l.numbers + l.minor_numbers, key=lambda n: n["cx"])
+            if per_share or spec.use_minors
+            else l.numbers
+        )
 
     candidates = [
         l for l in page.lines
@@ -484,7 +500,22 @@ SIBC_SPECS = [
     ConceptSpec("SIBC-dps-gross-proposed", "dividend_per_share_gross_proposed", r"dividende", "XOF/share", kind="eps"),
 ]
 
-SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS, "SIBC": SIBC_SPECS}
+ORAC_SPECS = [
+    ConceptSpec("ORAC-revenue", "revenue", r"chiffre d['’]affaires", "Md XOF"),
+    ConceptSpec("ORAC-operating-result", "operating_result", r"r[ée]sultat d['’]exploitation", "Md XOF"),
+    ConceptSpec("ORAC-tax", "income_tax", r"imp[ôo]t sur les soci[ée]t[ée]s\s+\d+\.\d+", "Md XOF"),
+    ConceptSpec("ORAC-net-income-consolidated", "net_income_consolidated", r"r[ée]sultat net de l['’]ensemble consolid[ée]", "Md XOF"),
+    ConceptSpec("ORAC-net-income-parent", "net_income_parent", r"r[ée]sultat net attribuable aux propri[ée]taires de la maison m[èe]re", "Md XOF"),
+    ConceptSpec("ORAC-equity-parent", "equity_parent", r"capitaux propres attribuables aux propri[ée]taires de la soci[ée]t[ée] m[èe]re", "Md XOF"),
+    ConceptSpec("ORAC-equity-total", "equity_total", r"^total capitaux propres", "Md XOF"),
+    ConceptSpec("ORAC-total-assets", "total_assets", r"^total de l['’]actif(?!\s+(?:non\s+)?courant)", "Md XOF"),
+    ConceptSpec("ORAC-total-liabilities", "total_liabilities", r"^total du passif", "Md XOF", check_only=True),
+    ConceptSpec("ORAC-share-capital", "share_capital", r"^capital social", "Md XOF", use_minors=True),
+    ConceptSpec("ORAC-eps-basic", "earnings_per_share_basic", r"r[ée]sultat net par actions?", "XOF/share", kind="eps", min_cx=540),
+    ConceptSpec("ORAC-dps-gross-proposed", "dividend_per_share_gross_proposed", r"dividende brut par action", "XOF/share", kind="eps"),
+]
+
+SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS, "SIBC": SIBC_SPECS, "ORAC": ORAC_SPECS}
 
 
 def iter_pages(pdf_path: Path, backend: str = "pymupdf"):
@@ -509,7 +540,8 @@ def iter_pages(pdf_path: Path, backend: str = "pymupdf"):
 
 
 def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") -> tuple[list[dict], list[dict]]:
-    pages = []
+    pages: list[PageGeometry] = []
+    prose_pages: list[PageGeometry] = []  # sans colonnes : dividendes annoncés en texte (p. affectation du résultat)
     for page_number, words in iter_pages(pdf_path, backend):
         geo_lines = build_lines(words)
         geo = PageGeometry(
@@ -519,6 +551,7 @@ def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") 
             year_words=year_words_of(words),
             comma_is_decimal=any(
                 re.fullmatch(r"\(?\d{1,3}( \d{3})+\)?", n["token"])
+                or re.fullmatch(r"\(?\d{4,},\d{1,2}\)?", n["token"])
                 for line in geo_lines for n in line.numbers
             ),
         )
@@ -526,6 +559,24 @@ def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") 
         detect_years(geo)
         if geo.columns:
             pages.append(geo)
+        else:
+            prose_pages.append(geo)
+
+    def attempt(spec: ConceptSpec, page: PageGeometry):
+        candidate = find_concept(page, spec)
+        if not candidate:
+            return None, False
+        try:
+            vals = value_from(candidate, page, spec)
+        except ParseError:
+            return None, True
+        checks = [label_unique_check(page, spec)]
+        rc = rate_check(spec, vals)
+        if rc:
+            checks.append(rc)
+        return {"id": spec.id, "concept": spec.concept, **vals,
+                "sourceRef": {"page": page.page_number},
+                "checks": checks, "margin": candidate["margin"]}, False
 
     results_by_concept: dict[str, dict] = {}
     ordered: list[tuple[ConceptSpec, dict | None]] = []
@@ -533,20 +584,18 @@ def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") 
         found = None
         unreadable = False
         for page in pages:
-            candidate = find_concept(page, spec)
-            if candidate:
-                try:
-                    vals = value_from(candidate, page, spec)
-                except ParseError:
+            res, bad = attempt(spec, page)
+            if res:
+                found = res
+            elif bad:
+                unreadable = True
+        if found is None and "/share" in spec.unit:
+            for page in prose_pages:
+                res, bad = attempt(spec, page)
+                if res:
+                    found = res
+                elif bad:
                     unreadable = True
-                    continue
-                checks = [label_unique_check(page, spec)]
-                rc = rate_check(spec, vals)
-                if rc:
-                    checks.append(rc)
-                found = {"id": spec.id, "concept": spec.concept, **vals,
-                         "sourceRef": {"page": page.page_number},
-                         "checks": checks, "margin": candidate["margin"]}
         ordered.append((spec, found, unreadable))
         if found:
             results_by_concept[spec.concept] = found
