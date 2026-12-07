@@ -68,7 +68,8 @@ def usable_number(token: str) -> bool:
     return len(digits) >= 3
 
 
-HEADER_YEAR = re.compile(r"^(?:dec|d[ée]c|31/12)[.\-/]*(\d{4}|\d{2})$", re.IGNORECASE)
+HEADER_YEAR = re.compile(r"^(?:dec|d[ée]c|31[./]12)[.\-/]*(\d{4}|\d{2})$", re.IGNORECASE)
+NOTE_REF = re.compile(r"^\d{1,2}(\.\d{1,2}){2,}$")  # références de notes (10.1.1) — jamais des montants
 
 
 def year_words_of(words: list[dict]) -> list[dict]:
@@ -166,7 +167,7 @@ def build_lines(words: list[dict], tol: float = 2.5) -> list[Line]:
         ws = merge_number_tokens(sorted(rows[top], key=lambda w: w["x0"]))
         nums, minors, label_words = [], [], []
         for w in ws:
-            if NUM_TOKEN.match(w["text"]) and usable_number(w["text"]):
+            if NUM_TOKEN.match(w["text"]) and usable_number(w["text"]) and not NOTE_REF.match(w["text"]):
                 nums.append({"token": w["text"], "x0": w["x0"], "x1": w["x1"], "cx": (w["x0"] + w["x1"]) / 2})
             elif NUM_TOKEN.match(w["text"]) and DECIMAL_COMMA.match(w["text"]):
                 minors.append({"token": w["text"], "x0": w["x0"], "x1": w["x1"], "cx": (w["x0"] + w["x1"]) / 2})
@@ -560,7 +561,20 @@ SDSC_SPECS = [
     ConceptSpec("SDSC-share-capital", "share_capital", r"incorporelles\s+capital\b", "k XOF", min_cx=600),
 ]
 
-SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS, "SIBC": SIBC_SPECS, "ORAC": ORAC_SPECS, "BOAS": BOAS_SPECS, "NSBC": NSBC_SPECS, "SDSC": SDSC_SPECS}
+BICB_SPECS = [
+    ConceptSpec("BICB-revenue", "revenue", r"produit\s+net\s+bancaire", "M XOF"),
+    ConceptSpec("BICB-operating-result", "operating_result", r"r[ée]sultat\s+d['’]exploitation", "M XOF"),
+    ConceptSpec("BICB-profit-before-tax", "profit_before_tax", r"r[ée]sultat\s+avant\s+imp[oô]t", "M XOF"),
+    ConceptSpec("BICB-tax", "income_tax", r"imp[oô]ts?\s+sur\s+les\s+b[ée]n[ée]fices", "M XOF"),
+    ConceptSpec("BICB-net-income", "net_income", r"^r[ée]sultat\s+net$", "M XOF"),
+    ConceptSpec("BICB-eps", "eps", r"r[ée]sultat\s+net\s+par\s+action", "XOF/share", kind="eps"),
+    ConceptSpec("BICB-total-assets", "total_assets", r"^total\s+actif\b", "M XOF", min_cx=450),
+    ConceptSpec("BICB-total-liabilities", "total_liabilities", r"^total\s+passif$", "M XOF", min_cx=450),
+    ConceptSpec("BICB-equity-total", "equity_total", r"total\s+des\s+capitaux\s+propres", "M XOF", min_cx=450),
+    ConceptSpec("BICB-share-capital", "share_capital", r"^capital\s+social\b", "M XOF", min_cx=450),
+]
+
+SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS, "SIBC": SIBC_SPECS, "ORAC": ORAC_SPECS, "BOAS": BOAS_SPECS, "NSBC": NSBC_SPECS, "SDSC": SDSC_SPECS, "BICB": BICB_SPECS}
 
 
 OCR_DPI = 200

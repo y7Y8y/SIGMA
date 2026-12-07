@@ -1,0 +1,274 @@
+{
+  "company": "BICB",
+  "year": 2025,
+  "period": {
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "type": "FY"
+  },
+  "document": "BICB-FY2025-FR",
+  "extraction": {
+    "tool": "pipeline/geometry.py",
+    "engine": "geometry (pymupdf/pdfplumber) + exercices par tokens d'années + décimales à virgule per-share + checks R1 + confiance + OCR RapidOCR (pages scannées)",
+    "date": "2026-12-07",
+    "rate": "100%",
+    "found": 10,
+    "total": 10,
+    "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)"
+  },
+  "values": [
+    {
+      "id": "BICB-revenue-2025",
+      "concept": "revenue",
+      "value": 52805,
+      "unit": "M XOF",
+      "priorYear": 45330,
+      "sourceRef": {
+        "page": 20
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "BICB-operating-result-2025",
+      "concept": "operating_result",
+      "value": 41446,
+      "unit": "M XOF",
+      "priorYear": 30662,
+      "sourceRef": {
+        "page": 20
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "BICB-profit-before-tax-2025",
+      "concept": "profit_before_tax",
+      "value": 41446,
+      "unit": "M XOF",
+      "priorYear": 30733,
+      "sourceRef": {
+        "page": 20
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "BICB-tax-2025",
+      "concept": "income_tax",
+      "value": -5209,
+      "unit": "M XOF",
+      "priorYear": -1675,
+      "sourceRef": {
+        "page": 20
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "BICB-net-income-2025",
+      "concept": "net_income",
+      "value": 36237,
+      "unit": "M XOF",
+      "priorYear": 29058,
+      "sourceRef": {
+        "page": 20
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "BICB-eps-2025",
+      "concept": "eps",
+      "value": 627,
+      "unit": "XOF/share",
+      "priorYear": 503,
+      "sourceRef": {
+        "page": 20
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "BICB-total-assets-2025",
+      "concept": "total_assets",
+      "value": 1844600,
+      "unit": "M XOF",
+      "priorYear": 1516850,
+      "sourceRef": {
+        "page": 17
+      },
+      "confidence": {
+        "score": 0.98,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "balance-identity:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "balance-identity",
+          "pass": true,
+          "detail": "actif 1844600 = passif 1709482 + capitaux propres 135118"
+        }
+      ]
+    },
+    {
+      "id": "BICB-total-liabilities-2025",
+      "concept": "total_liabilities",
+      "value": 1709482,
+      "unit": "M XOF",
+      "priorYear": 1402230,
+      "sourceRef": {
+        "page": 18
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "BICB-equity-total-2025",
+      "concept": "equity_total",
+      "value": 135118,
+      "unit": "M XOF",
+      "priorYear": 114620,
+      "sourceRef": {
+        "page": 18
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "BICB-share-capital-2025",
+      "concept": "share_capital",
+      "value": 82514,
+      "unit": "M XOF",
+      "priorYear": 82514,
+      "sourceRef": {
+        "page": 18
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    }
+  ],
+  "notEvaluated": [],
+  "notes": [
+    "Convention de page : sourceRef.page = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document peut différer.",
+    "Valeur principale en millions FCFA (= M XOF) ; valueUsd en milliers $EU quand le document fournit les deux monnaies.",
+    "Exercices attribués aux colonnes par les tokens d'années de la page (ordre 2024|2025 ou 2025|2024 géré) ; repli sur la position des colonnes si aucune année détectée.",
+    "Pages scannées : texte reconstitué par OCR (RapidOCR) ; libellés parfois privés d'espaces — vérification humaine renforcée requise."
+  ]
+}
