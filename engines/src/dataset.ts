@@ -86,8 +86,10 @@ export function toDataRecord(company: DatasetCompany, record: StatementRecord, v
     source: {
       name: record.document,
       authority: "official",
-      url: record.provenance.url,
-      publishedAt: record.provenance.publishedAt,
+      ...(record.provenance.url === undefined ? {} : { url: record.provenance.url }),
+      ...(record.provenance.publishedAt === undefined
+        ? {}
+        : { publishedAt: record.provenance.publishedAt }),
       acquiredAt: record.provenance.acquiredAt ?? record.extraction.date,
     },
   };
