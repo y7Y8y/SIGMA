@@ -151,8 +151,8 @@
 
 - id: TEST-UX-001
   requirement: REQ-UX-001
-  what: "Command Center : états vides explicites, aucune métrique inventée."
-  how: "Revue UI manuelle (à automatiser en Phase 8)."
+  what: "Command Center : états vides explicites, aucune métrique inventée. Passe langage clair (2026-12-08) : navigation par 2 onglets (Vue d'ensemble — aide, état, couverture et indices BRVM — et Émetteurs ; contenu rendu à l'onglet actif, plus une seule longue page ; Décisions/Portefeuille reviendront en onglets quand les moteurs D2–D5 et le portefeuille produiront du contenu réel, un onglet vide n'a pas de rôle) ; badges en français courant (« Donnée fiable », « À vérifier avant de s'en servir », « Ne pas utiliser », « Nombre d'actions vérifié/douteux ») avec les libellés techniques relégués en info-bulles ; section repliable « Comment lire ce site » (signification des couleurs, du « — » non évalué, du P/E et de l'ajustement des cours) ; P/E explicité en info-bulle."
+  how: "Revue UI manuelle + smoke SSR (barre d'onglets présente, onglet actif, contenu marché absent du rendu par défaut, aide visible) ; tsc site + build (à automatiser en Phase 8)."
   status: executed-passed
 
 - id: TEST-CAT-001
