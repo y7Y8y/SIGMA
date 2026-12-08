@@ -379,9 +379,6 @@ function Market() {
 const TABS = [
   { id: "overview", label: "Vue d'ensemble" },
   { id: "issuers", label: "Émetteurs" },
-  { id: "market", label: "Marché" },
-  { id: "decisions", label: "Décisions" },
-  { id: "portfolio", label: "Portefeuille" },
 ] as const;
 
 type TabId = (typeof TABS)[number]["id"];
@@ -451,26 +448,10 @@ export function App() {
           <HowToRead />
           <EngineStatus />
           <Overview />
+          <Market />
         </>
       ) : null}
       {tab === "issuers" ? <Companies /> : null}
-      {tab === "market" ? <Market /> : null}
-      {tab === "decisions" ? (
-        <Space
-          title="Décisions"
-          mission="Examiner ce qui mérite une action ou une surveillance."
-          emptyMessage="Aucune décision à examiner : les moteurs D2–D5 et la synthèse explicable arrivent en Phases 5 et 6."
-          phase="Phase 6"
-        />
-      ) : null}
-      {tab === "portfolio" ? (
-        <Space
-          title="Portefeuille"
-          mission="Suivre le patrimoine et les investissements."
-          emptyMessage="Aucune position enregistrée. Vos données patrimoniales resteront locales à votre navigateur, jamais publiées."
-          phase="Phase 7"
-        />
-      ) : null}
 
       <footer>
         <p>
@@ -483,26 +464,3 @@ export function App() {
   );
 }
 
-interface SpaceProps {
-  title: string;
-  mission: string;
-  emptyMessage: string;
-  phase: string;
-}
-
-function Space({ title, mission, emptyMessage, phase }: SpaceProps) {
-  return (
-    <section className="space" aria-labelledby={`space-${title}`}>
-      <h2 id={`space-${title}`}>{title}</h2>
-      <p className="mission">{mission}</p>
-      <div className="empty-state" role="status">
-        <span className="dot" aria-hidden="true" />
-        <div>
-          <p className="empty-title">Non évalué — état vide</p>
-          <p>{emptyMessage}</p>
-        </div>
-      </div>
-      <p className="phase">{phase}</p>
-    </section>
-  );
-}
