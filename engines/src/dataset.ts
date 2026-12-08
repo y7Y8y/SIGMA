@@ -50,17 +50,84 @@ export interface StatementRecord {
   notEvaluated: NotEvaluated[];
 }
 
+export interface ShareDerivation {
+  year: number;
+  periodEnd: string;
+  derivedShares?: number | null;
+  splitFactorApplied?: number | null;
+  adjustedShares?: number | null;
+  ratioVsReferential?: number | null;
+  status: string;
+  reasons: string[];
+}
+
+export interface ShareVerification {
+  referentialShares: number | null;
+  status: string;
+  reasons: string[];
+  derivations: ShareDerivation[];
+}
+
+export interface CompanyMarket {
+  lastClose: number;
+  lastDate: string;
+  prevClose?: number | null;
+  changePct?: number | null;
+  windowHigh: number;
+  windowLow: number;
+  windowSessions: number;
+}
+
+export interface CompanyValuation {
+  epsYear: number | null;
+  epsPublished: number | null;
+  epsAdjusted: number | null;
+  indicativePER: number | null;
+  reason: string | null;
+}
+
+export interface MarketIndexPoint {
+  indice: string;
+  fermeture: number;
+  variationPct: number | null;
+  date: string;
+}
+
+export interface MarketMeta {
+  window: { first: string; last: string };
+  indices: MarketIndexPoint[];
+  source: { name: string; url: string; authority: string };
+  rights: string;
+}
+
 export interface DatasetCompany {
   ticker: string;
   tier: "core" | "watch" | "inactive";
   name: string | null;
   medianDailyTradedValueXOF: number | null;
   records: StatementRecord[];
+  market?: CompanyMarket | null;
+  shares?: ShareVerification | null;
+  valuation?: CompanyValuation | null;
 }
 
 export interface Dataset {
   generatedAt: string;
   companies: DatasetCompany[];
+  marketMeta?: MarketMeta | null;
+}
+
+export function indicativePer(
+  close: number | null | undefined,
+  epsAdjusted: number | null | undefined,
+): number | null {
+  if (
+    close === null || close === undefined || !Number.isFinite(close) || close <= 0 ||
+    epsAdjusted === null || epsAdjusted === undefined || !Number.isFinite(epsAdjusted) || epsAdjusted <= 0
+  ) {
+    return null;
+  }
+  return close / epsAdjusted;
 }
 
 export function isHumanVerified(verification: unknown): boolean {

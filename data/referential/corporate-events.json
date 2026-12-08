@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "date": "2026-12-08",
+    "purpose": "Événements sur titres (traite RISQ-007) : tout calcul multi-dates de cours, BPA ou nombres d'actions passe par ces facteurs. Aucune comparaison inter-époques sans ajustement explicite.",
+    "status": "pending_human_crosscheck",
+    "note": "Fractionnement SNTS confirmé empiriquement sur le portail officiel B-FIN (data/market/bfin/courses.csv) : clôture 43 850 (2026-10-23) → 4 700 (2026-10-26), soit exactement ÷10, avec volumes ×~10. Les CSV brvm-data (pipeline/originals/prices/SNTS.daily.csv) sont ajustés rétroactivement (4 385 le 2026-10-23) — 40 écarts de recoupement ×10 sur les seules séances antérieures au 26/10/2026 (data/market/bfin/meta.json). Reste à recouper avec l'avis de fractionnement officiel."
+  },
+  "events": [
+    {
+      "id": "EVT-SNTS-SPLIT-20261026",
+      "ticker": "SNTS",
+      "type": "split",
+      "date": "2026-10-26",
+      "factorNewPerOld": 10,
+      "description": "Fractionnement Sonatel 1→10 : 10 actions nouvelles pour 1 ancienne (RISQ-007, RISQ-008).",
+      "source": {
+        "authority": "official",
+        "evidence": "Portail B-FIN (cours nominaux ÷10 le 2026-10-26) et recoupement brvm-data (séries rétro-ajustées ×10)",
+        "crosscheck": "pending — avis de fractionnement BRVM à joindre"
+      }
+    }
+  ]
+}

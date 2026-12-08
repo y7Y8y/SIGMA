@@ -4,20 +4,96 @@
     "rule": "statements extraits par pipeline/geometry.py, referentiel data/referential",
     "universeDate": "2026-12-07"
   },
+  "marketMeta": {
+    "window": {
+      "first": "2026-08-31",
+      "last": "2026-12-07"
+    },
+    "indices": [
+      {
+        "indice": "BRVM COMPOSITE",
+        "fermeture": 485.85,
+        "variationPct": -0.55,
+        "date": "2026-12-07"
+      },
+      {
+        "indice": "BRVM-30",
+        "fermeture": 235.42,
+        "variationPct": -0.7,
+        "date": "2026-12-07"
+      }
+    ],
+    "source": {
+      "name": "bfin.brvm.org (portail B-FIN, BRVM)",
+      "url": "https://bfin.brvm.org/Activites_marche.aspx",
+      "authority": "official"
+    },
+    "rights": "usage privé d'analyse — référencer la source ; ne pas redistribuer"
+  },
   "companies": [
     {
       "ticker": "ABJC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 9016700,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 2550.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 2550.0,
+        "changePct": 0.0,
+        "windowHigh": 4095.0,
+        "windowLow": 2400.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "ABJC",
+        "referentialShares": 10912000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "BBGC",
       "tier": "inactive",
       "name": null,
       "medianDailyTradedValueXOF": 128440950,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 8290.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 8400.0,
+        "changePct": -1.3095238095238049,
+        "windowHigh": 10495.0,
+        "windowLow": 7255.0,
+        "windowSessions": 53
+      },
+      "shares": {
+        "ticker": "BBGC",
+        "referentialShares": 50000000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "BICB",
@@ -322,35 +398,182 @@
           ],
           "notEvaluated": []
         }
-      ]
+      ],
+      "market": {
+        "lastClose": 7600.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 7700.0,
+        "changePct": -1.2987012987012991,
+        "windowHigh": 10790.0,
+        "windowLow": 6950.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "BICB",
+        "referentialShares": 57759800,
+        "status": "not_derivable",
+        "reasons": [
+          "aucune paire BPA + résultat parent dérivable — non évalué"
+        ],
+        "derivations": [
+          {
+            "year": 2025,
+            "periodEnd": "2025-12-31",
+            "document": "BICB-FY2025-FR",
+            "epsValue": 627,
+            "epsUnit": "XOF/share",
+            "netIncomeParentValue": null,
+            "netIncomeParentUnit": null,
+            "inputConfidence": [
+              "high",
+              null
+            ],
+            "derivedShares": null,
+            "splitFactorApplied": null,
+            "adjustedShares": null,
+            "ratioVsReferential": null,
+            "status": "not_derivable",
+            "reasons": [
+              "résultat net part du groupe absent — non évalué"
+            ]
+          }
+        ]
+      },
+      "valuation": {
+        "epsYear": 2025,
+        "epsPublished": 627,
+        "epsAdjusted": 627.0,
+        "indicativePER": 12.121212121212121,
+        "reason": null
+      }
     },
     {
       "ticker": "BICC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 14812950,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 30000.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 30895.0,
+        "changePct": -2.896908884932836,
+        "windowHigh": 34895.0,
+        "windowLow": 28000.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "BICC",
+        "referentialShares": 16666670,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "BNBC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 4252100,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 1760.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 1880.0,
+        "changePct": -6.382978723404253,
+        "windowHigh": 2400.0,
+        "windowLow": 1645.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "BNBC",
+        "referentialShares": 6624000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "BOAB",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 40524600,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 8280.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 8500.0,
+        "changePct": -2.5882352941176467,
+        "windowHigh": 10350.0,
+        "windowLow": 8000.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "BOAB",
+        "referentialShares": 40561048,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "BOABF",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 34783200,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 7700.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 7800.0,
+        "changePct": -1.2820512820512775,
+        "windowHigh": 9000.0,
+        "windowLow": 6800.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "BOABF",
+        "referentialShares": 44000000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "BOAC",
@@ -601,21 +824,118 @@
           ],
           "notEvaluated": []
         }
-      ]
+      ],
+      "market": {
+        "lastClose": 11650.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 11660.0,
+        "changePct": -0.08576329331045907,
+        "windowHigh": 12500.0,
+        "windowLow": 10500.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "BOAC",
+        "referentialShares": 40000000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucune paire BPA + résultat parent dérivable — non évalué"
+        ],
+        "derivations": [
+          {
+            "year": 2024,
+            "periodEnd": "2024-12-31",
+            "document": "BOAC-FY2024-FR",
+            "epsValue": null,
+            "epsUnit": null,
+            "netIncomeParentValue": null,
+            "netIncomeParentUnit": null,
+            "inputConfidence": [
+              null,
+              null
+            ],
+            "derivedShares": null,
+            "splitFactorApplied": null,
+            "adjustedShares": null,
+            "ratioVsReferential": null,
+            "status": "not_derivable",
+            "reasons": [
+              "BPA absent des valeurs extraites — non évalué"
+            ]
+          }
+        ]
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "BOAM",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 31138170,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 5390.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 5540.0,
+        "changePct": -2.7075812274368283,
+        "windowHigh": 7195.0,
+        "windowLow": 4810.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "BOAM",
+        "referentialShares": 27450000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "BOAN",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 31610565,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 4440.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 4400.0,
+        "changePct": 0.9090909090909038,
+        "windowHigh": 5595.0,
+        "windowLow": 4105.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "BOAN",
+        "referentialShares": 20800000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "BOAS",
@@ -866,28 +1186,150 @@
           ],
           "notEvaluated": []
         }
-      ]
+      ],
+      "market": {
+        "lastClose": 8000.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 7900.0,
+        "changePct": 1.2658227848101333,
+        "windowHigh": 8400.0,
+        "windowLow": 7405.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "BOAS",
+        "referentialShares": 36000000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucune paire BPA + résultat parent dérivable — non évalué"
+        ],
+        "derivations": [
+          {
+            "year": 2025,
+            "periodEnd": "2025-12-31",
+            "document": "BOAS-FY2025-FR",
+            "epsValue": null,
+            "epsUnit": null,
+            "netIncomeParentValue": null,
+            "netIncomeParentUnit": null,
+            "inputConfidence": [
+              null,
+              null
+            ],
+            "derivedShares": null,
+            "splitFactorApplied": null,
+            "adjustedShares": null,
+            "ratioVsReferential": null,
+            "status": "not_derivable",
+            "reasons": [
+              "BPA absent des valeurs extraites — non évalué"
+            ]
+          }
+        ]
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "CABC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 4051890,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 2500.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 2520.0,
+        "changePct": -0.7936507936507908,
+        "windowHigh": 3550.0,
+        "windowLow": 2490.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "CABC",
+        "referentialShares": 5920000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "CBIBF",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 32944860,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 30000.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 29905.0,
+        "changePct": 0.3176726299949806,
+        "windowHigh": 34450.0,
+        "windowLow": 23050.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "CBIBF",
+        "referentialShares": 32000000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "CFAC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 4501920,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 1250.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 1195.0,
+        "changePct": 4.602510460251041,
+        "windowHigh": 1755.0,
+        "windowLow": 1100.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "CFAC",
+        "referentialShares": 181371900,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "CIEC",
@@ -1219,7 +1661,61 @@
           ],
           "notEvaluated": []
         }
-      ]
+      ],
+      "market": {
+        "lastClose": 4505.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 4650.0,
+        "changePct": -3.118279569892468,
+        "windowHigh": 7400.0,
+        "windowLow": 4000.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "CIEC",
+        "referentialShares": 56000000,
+        "status": "consistent",
+        "reasons": [
+          "dérivation FY2025 cohérente avec le référentiel"
+        ],
+        "derivations": [
+          {
+            "year": 2025,
+            "periodEnd": "2025-12-31",
+            "document": "CIEC-FY2025-FR",
+            "epsValue": 234,
+            "epsUnit": "XOF/share",
+            "netIncomeParentValue": 13100,
+            "netIncomeParentUnit": "M XOF",
+            "inputConfidence": [
+              "high",
+              "high"
+            ],
+            "derivedShares": 55982905.982905984,
+            "splitFactorApplied": null,
+            "adjustedShares": null,
+            "ratioVsReferential": 0.9996947496947497,
+            "status": "consistent",
+            "reasons": []
+          }
+        ],
+        "latest": {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "derivedShares": 55982905.982905984,
+          "splitFactorApplied": null,
+          "adjustedShares": null,
+          "ratioVsReferential": 0.9996947496947497,
+          "status": "consistent"
+        }
+      },
+      "valuation": {
+        "epsYear": 2025,
+        "epsPublished": 234,
+        "epsAdjusted": 234.0,
+        "indicativePER": 19.252136752136753,
+        "reason": null
+      }
     },
     {
       "ticker": "ECOC",
@@ -1497,7 +1993,54 @@
           ],
           "notEvaluated": []
         }
-      ]
+      ],
+      "market": {
+        "lastClose": 13700.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 13700.0,
+        "changePct": 0.0,
+        "windowHigh": 17725.0,
+        "windowLow": 13700.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "ECOC",
+        "referentialShares": 55050600,
+        "status": "not_derivable",
+        "reasons": [
+          "aucune paire BPA + résultat parent dérivable — non évalué"
+        ],
+        "derivations": [
+          {
+            "year": 2025,
+            "periodEnd": "2025-12-31",
+            "document": "ECOC-FY2025-FR",
+            "epsValue": null,
+            "epsUnit": null,
+            "netIncomeParentValue": null,
+            "netIncomeParentUnit": null,
+            "inputConfidence": [
+              null,
+              null
+            ],
+            "derivedShares": null,
+            "splitFactorApplied": null,
+            "adjustedShares": null,
+            "ratioVsReferential": null,
+            "status": "not_derivable",
+            "reasons": [
+              "BPA absent des valeurs extraites — non évalué"
+            ]
+          }
+        ]
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "ETIT",
@@ -2249,28 +2792,180 @@
             }
           ]
         }
-      ]
+      ],
+      "market": {
+        "lastClose": 49.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 50.0,
+        "changePct": -2.0000000000000018,
+        "windowHigh": 71.0,
+        "windowLow": 49.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "ETIT",
+        "referentialShares": 18084106722,
+        "status": "mismatch",
+        "reasons": [
+          "écart 30.9% avec le référentiel — référentiel probablement obsolète ou faux, non écrasé"
+        ],
+        "derivations": [
+          {
+            "year": 2024,
+            "periodEnd": "2024-12-31",
+            "document": "ETIT-FY2024-FR",
+            "epsValue": 8.2,
+            "epsUnit": "XOF/share",
+            "netIncomeParentValue": 202286,
+            "netIncomeParentUnit": "M XOF",
+            "inputConfidence": [
+              "high",
+              "high"
+            ],
+            "derivedShares": 24669024390.243904,
+            "splitFactorApplied": null,
+            "adjustedShares": null,
+            "ratioVsReferential": 1.3641273395181364,
+            "status": "mismatch",
+            "reasons": [
+              "écart 36.4% avec le référentiel — référentiel probablement obsolète ou faux, non écrasé"
+            ]
+          },
+          {
+            "year": 2025,
+            "periodEnd": "2025-12-31",
+            "document": "ETIT-FY2025-FR",
+            "epsValue": 10,
+            "epsUnit": "XOF/share",
+            "netIncomeParentValue": 236781,
+            "netIncomeParentUnit": "M XOF",
+            "inputConfidence": [
+              "high",
+              "high"
+            ],
+            "derivedShares": 23678100000.0,
+            "splitFactorApplied": null,
+            "adjustedShares": null,
+            "ratioVsReferential": 1.3093320208730408,
+            "status": "mismatch",
+            "reasons": [
+              "écart 30.9% avec le référentiel — référentiel probablement obsolète ou faux, non écrasé"
+            ]
+          }
+        ],
+        "latest": {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "derivedShares": 23678100000.0,
+          "splitFactorApplied": null,
+          "adjustedShares": null,
+          "ratioVsReferential": 1.3093320208730408,
+          "status": "mismatch"
+        }
+      },
+      "valuation": {
+        "epsYear": 2025,
+        "epsPublished": 10,
+        "epsAdjusted": 10.0,
+        "indicativePER": 4.9,
+        "reason": null
+      }
     },
     {
       "ticker": "FTSC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 5441650,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 1500.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 1430.0,
+        "changePct": 4.895104895104896,
+        "windowHigh": 2180.0,
+        "windowLow": 1350.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "FTSC",
+        "referentialShares": 14103740,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "LNBB",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 16710900,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 3795.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 3800.0,
+        "changePct": -0.1315789473684159,
+        "windowHigh": 4100.0,
+        "windowLow": 3655.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "LNBB",
+        "referentialShares": 20000000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "NEIC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 4723400,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 1600.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 1600.0,
+        "changePct": 0.0,
+        "windowHigh": 3000.0,
+        "windowLow": 1600.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "NEIC",
+        "referentialShares": 12765825,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "NSBC",
@@ -2521,21 +3216,118 @@
           ],
           "notEvaluated": []
         }
-      ]
+      ],
+      "market": {
+        "lastClose": 16700.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 16525.0,
+        "changePct": 1.0590015128593144,
+        "windowHigh": 24885.0,
+        "windowLow": 15000.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "NSBC",
+        "referentialShares": 24734572,
+        "status": "not_derivable",
+        "reasons": [
+          "aucune paire BPA + résultat parent dérivable — non évalué"
+        ],
+        "derivations": [
+          {
+            "year": 2025,
+            "periodEnd": "2025-12-31",
+            "document": "NSBC-FY2025-FR",
+            "epsValue": null,
+            "epsUnit": null,
+            "netIncomeParentValue": null,
+            "netIncomeParentUnit": null,
+            "inputConfidence": [
+              null,
+              null
+            ],
+            "derivedShares": null,
+            "splitFactorApplied": null,
+            "adjustedShares": null,
+            "ratioVsReferential": null,
+            "status": "not_derivable",
+            "reasons": [
+              "BPA absent des valeurs extraites — non évalué"
+            ]
+          }
+        ]
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "NTLC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 14365000,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 12500.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 12500.0,
+        "changePct": 0.0,
+        "windowHigh": 18000.0,
+        "windowLow": 11700.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "NTLC",
+        "referentialShares": 22070400,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "ONTBF",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 13977825,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 2885.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 2880.0,
+        "changePct": 0.17361111111111605,
+        "windowHigh": 3115.0,
+        "windowLow": 2760.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "ONTBF",
+        "referentialShares": 68000000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "ORAC",
@@ -2867,49 +3659,253 @@
           ],
           "notEvaluated": []
         }
-      ]
+      ],
+      "market": {
+        "lastClose": 19600.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 19350.0,
+        "changePct": 1.2919896640826822,
+        "windowHigh": 22500.0,
+        "windowLow": 17195.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "ORAC",
+        "referentialShares": 150655350,
+        "status": "consistent",
+        "reasons": [
+          "dérivation FY2025 cohérente avec le référentiel"
+        ],
+        "derivations": [
+          {
+            "year": 2025,
+            "periodEnd": "2025-12-31",
+            "document": "ORAC-FY2025-FR",
+            "epsValue": 857.2,
+            "epsUnit": "XOF/share",
+            "netIncomeParentValue": 129.1,
+            "netIncomeParentUnit": "Md XOF",
+            "inputConfidence": [
+              "high",
+              "high"
+            ],
+            "derivedShares": 150606626.22491834,
+            "splitFactorApplied": null,
+            "adjustedShares": null,
+            "ratioVsReferential": 0.9996765878206006,
+            "status": "consistent",
+            "reasons": []
+          }
+        ],
+        "latest": {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "derivedShares": 150606626.22491834,
+          "splitFactorApplied": null,
+          "adjustedShares": null,
+          "ratioVsReferential": 0.9996765878206006,
+          "status": "consistent"
+        }
+      },
+      "valuation": {
+        "epsYear": 2025,
+        "epsPublished": 857.2,
+        "epsAdjusted": 857.2,
+        "indicativePER": 22.865142323845077,
+        "reason": null
+      }
     },
     {
       "ticker": "ORGT",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 9891000,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 2665.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 2480.0,
+        "changePct": 7.459677419354849,
+        "windowHigh": 3400.0,
+        "windowLow": 2250.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "ORGT",
+        "referentialShares": 69415031,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "PALC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 23195595,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 7500.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 7400.0,
+        "changePct": 1.3513513513513598,
+        "windowHigh": 9395.0,
+        "windowLow": 7200.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "PALC",
+        "referentialShares": 15459316,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "PRSC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 2393765,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 3945.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 3800.0,
+        "changePct": 3.815789473684217,
+        "windowHigh": 4495.0,
+        "windowLow": 3300.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "PRSC",
+        "referentialShares": 10240000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "SAFC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 23842530,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 3445.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 3550.0,
+        "changePct": -2.9577464788732355,
+        "windowHigh": 6200.0,
+        "windowLow": 2800.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "SAFC",
+        "referentialShares": 11869750,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "SCRC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 19882005,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 1350.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 1390.0,
+        "changePct": -2.877697841726623,
+        "windowHigh": 3625.0,
+        "windowLow": 1230.0,
+        "windowSessions": 67
+      },
+      "shares": {
+        "ticker": "SCRC",
+        "referentialShares": 19600000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "SDCC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 19140030,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 10395.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 10450.0,
+        "changePct": -0.5263157894736858,
+        "windowHigh": 13885.0,
+        "windowLow": 10005.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "SDCC",
+        "referentialShares": 9000000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "SDSC",
@@ -3133,14 +4129,86 @@
           ],
           "notEvaluated": []
         }
-      ]
+      ],
+      "market": {
+        "lastClose": 2350.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 2450.0,
+        "changePct": -4.081632653061229,
+        "windowHigh": 3205.0,
+        "windowLow": 2350.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "SDSC",
+        "referentialShares": 54435300,
+        "status": "not_derivable",
+        "reasons": [
+          "aucune paire BPA + résultat parent dérivable — non évalué"
+        ],
+        "derivations": [
+          {
+            "year": 2025,
+            "periodEnd": "2025-12-31",
+            "document": "SDSC-FY2025-FR",
+            "epsValue": null,
+            "epsUnit": null,
+            "netIncomeParentValue": null,
+            "netIncomeParentUnit": null,
+            "inputConfidence": [
+              null,
+              null
+            ],
+            "derivedShares": null,
+            "splitFactorApplied": null,
+            "adjustedShares": null,
+            "ratioVsReferential": null,
+            "status": "not_derivable",
+            "reasons": [
+              "BPA absent des valeurs extraites — non évalué"
+            ]
+          }
+        ]
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "SEMC",
       "tier": "inactive",
       "name": null,
       "medianDailyTradedValueXOF": 6668460,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 1495.0,
+        "lastDate": "2026-09-15",
+        "prevClose": 1520.0,
+        "changePct": -1.6447368421052655,
+        "windowHigh": 1580.0,
+        "windowLow": 1495.0,
+        "windowSessions": 12
+      },
+      "shares": {
+        "ticker": "SEMC",
+        "referentialShares": 25189600,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "SGBC",
@@ -3418,14 +4486,86 @@
           ],
           "notEvaluated": []
         }
-      ]
+      ],
+      "market": {
+        "lastClose": 37075.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 37370.0,
+        "changePct": -0.7894032646507898,
+        "windowHigh": 39995.0,
+        "windowLow": 36000.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "SGBC",
+        "referentialShares": 31111110,
+        "status": "not_derivable",
+        "reasons": [
+          "aucune paire BPA + résultat parent dérivable — non évalué"
+        ],
+        "derivations": [
+          {
+            "year": 2025,
+            "periodEnd": "2025-12-31",
+            "document": "SGBC-FY2025-FR",
+            "epsValue": null,
+            "epsUnit": null,
+            "netIncomeParentValue": null,
+            "netIncomeParentUnit": null,
+            "inputConfidence": [
+              null,
+              null
+            ],
+            "derivedShares": null,
+            "splitFactorApplied": null,
+            "adjustedShares": null,
+            "ratioVsReferential": null,
+            "status": "not_derivable",
+            "reasons": [
+              "BPA absent des valeurs extraites — non évalué"
+            ]
+          }
+        ]
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "SHEC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 10437080,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 1990.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 2000.0,
+        "changePct": -0.5000000000000004,
+        "windowHigh": 2980.0,
+        "windowLow": 1750.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "SHEC",
+        "referentialShares": 63000000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "SIBC",
@@ -3703,21 +4843,118 @@
           ],
           "notEvaluated": []
         }
-      ]
+      ],
+      "market": {
+        "lastClose": 7500.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 7550.0,
+        "changePct": -0.6622516556291425,
+        "windowHigh": 9300.0,
+        "windowLow": 7115.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "SIBC",
+        "referentialShares": 100000000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucune paire BPA + résultat parent dérivable — non évalué"
+        ],
+        "derivations": [
+          {
+            "year": 2025,
+            "periodEnd": "2025-12-31",
+            "document": "SIBC-FY2025-FR",
+            "epsValue": null,
+            "epsUnit": null,
+            "netIncomeParentValue": null,
+            "netIncomeParentUnit": null,
+            "inputConfidence": [
+              null,
+              null
+            ],
+            "derivedShares": null,
+            "splitFactorApplied": null,
+            "adjustedShares": null,
+            "ratioVsReferential": null,
+            "status": "not_derivable",
+            "reasons": [
+              "BPA absent des valeurs extraites — non évalué"
+            ]
+          }
+        ]
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "SICC",
       "tier": "inactive",
       "name": null,
       "medianDailyTradedValueXOF": 526690,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 8400.0,
+        "lastDate": "2026-09-15",
+        "prevClose": 8495.0,
+        "changePct": -1.1183048852266064,
+        "windowHigh": 8500.0,
+        "windowLow": 7800.0,
+        "windowSessions": 12
+      },
+      "shares": {
+        "ticker": "SICC",
+        "referentialShares": 600000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "SIVC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 6050300,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 1500.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 1490.0,
+        "changePct": 0.6711409395973256,
+        "windowHigh": 2425.0,
+        "windowLow": 1225.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "SIVC",
+        "referentialShares": 8734000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "SLBC",
@@ -4139,14 +5376,107 @@
             }
           ]
         }
-      ]
+      ],
+      "market": {
+        "lastClose": 36525.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 37600.0,
+        "changePct": -2.859042553191493,
+        "windowHigh": 42950.0,
+        "windowLow": 34005.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "SLBC",
+        "referentialShares": 16460840,
+        "status": "not_derivable",
+        "reasons": [
+          "aucune paire BPA + résultat parent dérivable — non évalué"
+        ],
+        "derivations": [
+          {
+            "year": 2024,
+            "periodEnd": "2024-12-31",
+            "document": "SLBC-FY2024-FR",
+            "epsValue": null,
+            "epsUnit": null,
+            "netIncomeParentValue": null,
+            "netIncomeParentUnit": null,
+            "inputConfidence": [
+              null,
+              null
+            ],
+            "derivedShares": null,
+            "splitFactorApplied": null,
+            "adjustedShares": null,
+            "ratioVsReferential": null,
+            "status": "not_derivable",
+            "reasons": [
+              "BPA absent des valeurs extraites — non évalué"
+            ]
+          },
+          {
+            "year": 2025,
+            "periodEnd": "2025-12-31",
+            "document": "SLBC-FY2025-FR",
+            "epsValue": null,
+            "epsUnit": null,
+            "netIncomeParentValue": null,
+            "netIncomeParentUnit": null,
+            "inputConfidence": [
+              null,
+              null
+            ],
+            "derivedShares": null,
+            "splitFactorApplied": null,
+            "adjustedShares": null,
+            "ratioVsReferential": null,
+            "status": "not_derivable",
+            "reasons": [
+              "BPA absent des valeurs extraites — non évalué"
+            ]
+          }
+        ]
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "SMBC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 14652000,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 18000.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 17500.0,
+        "changePct": 2.857142857142847,
+        "windowHigh": 18500.0,
+        "windowLow": 14395.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "SMBC",
+        "referentialShares": 7795200,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "SNTS",
@@ -4595,28 +5925,182 @@
           ],
           "notEvaluated": []
         }
-      ]
+      ],
+      "market": {
+        "lastClose": 4000.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 4100.0,
+        "changePct": -2.4390243902439046,
+        "windowHigh": 4700.0,
+        "windowLow": 3575.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "SNTS",
+        "referentialShares": 1000000000,
+        "status": "reserve",
+        "reasons": [
+          "fractionnement appliqué depuis un référentiel d'événements en attente de recoupement humain",
+          "entrées sans confiance haute (extraction ancienne ou réserve)"
+        ],
+        "derivations": [
+          {
+            "year": 2024,
+            "periodEnd": "2024-12-31",
+            "document": "SNTS-FY2024-FR",
+            "epsValue": null,
+            "epsUnit": null,
+            "netIncomeParentValue": 328750,
+            "netIncomeParentUnit": "M XOF",
+            "inputConfidence": [
+              null,
+              "high"
+            ],
+            "derivedShares": null,
+            "splitFactorApplied": null,
+            "adjustedShares": null,
+            "ratioVsReferential": null,
+            "status": "not_derivable",
+            "reasons": [
+              "BPA absent des valeurs extraites — non évalué"
+            ]
+          },
+          {
+            "year": 2025,
+            "periodEnd": "2025-12-31",
+            "document": "SNTS-FY2025-FR",
+            "epsValue": 3420,
+            "epsUnit": "XOF/share",
+            "netIncomeParentValue": 341963,
+            "netIncomeParentUnit": "M XOF",
+            "inputConfidence": [
+              null,
+              null
+            ],
+            "derivedShares": 99989181.2865497,
+            "splitFactorApplied": 10.0,
+            "adjustedShares": 999891812.865497,
+            "ratioVsReferential": 0.999891812865497,
+            "status": "reserve",
+            "reasons": [
+              "fractionnement appliqué depuis un référentiel d'événements en attente de recoupement humain",
+              "entrées sans confiance haute (extraction ancienne ou réserve)"
+            ]
+          }
+        ],
+        "latest": {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "derivedShares": 99989181.2865497,
+          "splitFactorApplied": 10.0,
+          "adjustedShares": 999891812.865497,
+          "ratioVsReferential": 0.999891812865497,
+          "status": "reserve"
+        }
+      },
+      "valuation": {
+        "epsYear": 2025,
+        "epsPublished": 3420,
+        "epsAdjusted": 342.0,
+        "indicativePER": 11.695906432748538,
+        "reason": null
+      }
     },
     {
       "ticker": "SOGC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 15096900,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 7355.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 7350.0,
+        "changePct": 0.06802721088434716,
+        "windowHigh": 8875.0,
+        "windowLow": 7150.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "SOGC",
+        "referentialShares": 21601840,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "SPHC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 27144400,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 7650.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 7770.0,
+        "changePct": -1.5444015444015413,
+        "windowHigh": 10300.0,
+        "windowLow": 7440.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "SPHC",
+        "referentialShares": 25558005,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "STAC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 9164390,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 2150.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 2200.0,
+        "changePct": -2.2727272727272707,
+        "windowHigh": 2830.0,
+        "windowLow": 1745.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "STAC",
+        "referentialShares": 13440000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "STBC",
@@ -4867,42 +6351,206 @@
           ],
           "notEvaluated": []
         }
-      ]
+      ],
+      "market": {
+        "lastClose": 20800.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 20500.0,
+        "changePct": 1.4634146341463428,
+        "windowHigh": 22500.0,
+        "windowLow": 20000.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "STBC",
+        "referentialShares": 17955000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucune paire BPA + résultat parent dérivable — non évalué"
+        ],
+        "derivations": [
+          {
+            "year": 2025,
+            "periodEnd": "2025-12-31",
+            "document": "STBC-FY2025-FR",
+            "epsValue": null,
+            "epsUnit": null,
+            "netIncomeParentValue": null,
+            "netIncomeParentUnit": null,
+            "inputConfidence": [
+              null,
+              null
+            ],
+            "derivedShares": null,
+            "splitFactorApplied": null,
+            "adjustedShares": null,
+            "ratioVsReferential": null,
+            "status": "not_derivable",
+            "reasons": [
+              "BPA absent des valeurs extraites — non évalué"
+            ]
+          }
+        ]
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "SVOC",
       "tier": "inactive",
       "name": null,
       "medianDailyTradedValueXOF": 29000,
-      "records": []
+      "records": [],
+      "market": null,
+      "shares": {
+        "ticker": "SVOC",
+        "referentialShares": 835625,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "TTLC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 14160360,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 2850.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 2900.0,
+        "changePct": -1.7241379310344862,
+        "windowHigh": 3395.0,
+        "windowLow": 2805.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "TTLC",
+        "referentialShares": 62961600,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "TTLS",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 8332950,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 3550.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 3550.0,
+        "changePct": 0.0,
+        "windowHigh": 4000.0,
+        "windowLow": 3315.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "TTLS",
+        "referentialShares": 32577700,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "UNLC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 754000,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 43000.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 40000.0,
+        "changePct": 7.499999999999996,
+        "windowHigh": 54800.0,
+        "windowLow": 38850.0,
+        "windowSessions": 68
+      },
+      "shares": {
+        "ticker": "UNLC",
+        "referentialShares": 9183400,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     },
     {
       "ticker": "UNXC",
       "tier": "watch",
       "name": null,
       "medianDailyTradedValueXOF": 20245680,
-      "records": []
+      "records": [],
+      "market": {
+        "lastClose": 1830.0,
+        "lastDate": "2026-12-07",
+        "prevClose": 1845.0,
+        "changePct": -0.8130081300813052,
+        "windowHigh": 2450.0,
+        "windowLow": 1690.0,
+        "windowSessions": 71
+      },
+      "shares": {
+        "ticker": "UNXC",
+        "referentialShares": 20750000,
+        "status": "not_derivable",
+        "reasons": [
+          "aucun état financier extrait — non évalué"
+        ],
+        "derivations": []
+      },
+      "valuation": {
+        "epsYear": null,
+        "epsPublished": null,
+        "epsAdjusted": null,
+        "indicativePER": null,
+        "reason": "BPA non extrait pour cet émetteur — non évalué"
+      }
     }
   ]
 }

@@ -51,7 +51,7 @@ Provenance totale (empreinte + URL + date par document), convention « jamais de
 | Rang | Action | Débloque | Effort estimé |
 |---|---|---|---|
 | P1 | Brancher les données réelles dans le site : transform `data/statements` + `data/market` → D1 réel → vues données (émetteur, exercice, confiance, écarts) | Objectif 9 ; rend visible tout le travail 1–2 | Sessions 2–3 |
-| P2 | Cours quotidiens automatisés (bfin) + vérification des nombres d'actions | D3 valorisation (objectif 5) ; RISQ-007/008 | Sessions 1–2 |
+| P2 | ~~Cours quotidiens automatisés (bfin) + vérification des nombres d'actions~~ **LIVRÉ 2026-12-08 (E2)** : 71 séances B-FIN, recoupement brvm-data 1940/1980 (40 écarts = fractionnement SNTS ×10, référentiel d'événements créé) ; actions recoupées CIEC/ORAC/SNTS, ETIT en écart 30,9 % signalé ; P/E indicatif 5 émetteurs | D3 valorisation amorcée ; RISQ-007 alimenté, RISQ-008 mitigated-partially | Faits (TEST-MKT-001, TEST-SHR-001, TEST-VAL-001) |
 | P3 | Backfills FY2023–2025 des 10 émetteurs du cœur restants | Tendances ; D2/D5 (objectifs 3, 6) | Sessions 3–5 |
 | P4 | Orchestration GitHub Actions programmée (acquisition → extraction → recoupement → publication) + file « à vérifier » | Suivi passif ; « fini » condition 1 | Session 1–2 |
 | P5 | Vérification humaine échantillonnée (~30 valeurs bien choisies, 1 h) | Calibre la confiance du moteur ; RISQ-002 | 1 h propriétaire |

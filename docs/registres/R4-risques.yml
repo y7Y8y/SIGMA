@@ -44,8 +44,8 @@
   severity: S2
   title: "Nombres d'actions de l'agrégateur non vérifiés"
   description: "Les sharesOutstanding du référentiel proviennent de brvm-data (richbourse) ; certains sont obsolètes ou faux — ex. Sonatel après fractionnement 1→10 (26/10/2026) : 1 Md d'actions attendu, pas 100 M. Un BPA faux en découle directement."
-  treatment: "Vérification émetteur par émetteur depuis les publications officielles avant tout calcul de BPA ; champ absent = null avec raison (jamais deviné) ; événements sur titres tracés (RISQ-007)."
-  status: open
+  treatment: "Vérification émetteur par émetteur depuis les publications officielles avant tout calcul de BPA ; champ absent = null avec raison (jamais deviné) ; événements sur titres tracés (RISQ-007). Mise en œuvre (pipeline/sharecount.py, TEST-SHR-001) : dérivation tracée résultat net part du groupe ÷ BPA de base, comparée au référentiel (consistent ≤2 %, reserve ≤10 %, mismatch >10 % jamais écrasé). Résultat 2026-12-08 : CIEC et ORAC recoupés (écart 0,03 %) ; SNTS recoupé après application du fractionnement (0,01 %, réserve) ; ETIT en écart 30,9 % — référentiel probablement obsolète, à corriger après vérification humaine de la publication officielle."
+  status: mitigated-partially
 
 - id: RISQ-010
   severity: S3
@@ -57,8 +57,8 @@
 - id: RISQ-007
   severity: S2
   title: "Événements sur titres non traités (fractionnement Sonatel 26/10/2026, 1→10)"
-  description: "Un fractionnement invalide les comparaisons de cours et de BPA si l'historique n'est pas ajusté explicitement."
-  treatment: "Référentiel d'événements sur titres (splits, dividendes, suspensions) alimenté avant tout calcul multi-années en Phase 4."
+  description: "Un fractionnement invalide les comparaisons de cours et de BPA si l'historique n'est pas ajusté explicitement. Matérialisé dans les données : le portail officiel B-FIN publie des cours nominaux (43 850 → 4 700 le 26/10/2026) tandis que brvm-data est rétro-ajusté — 40 écarts de recoupement ×10 sur les seules séances SNTS antérieures."
+  treatment: "Référentiel d'événements sur titres alimenté (data/referential/corporate-events.json — EVT-SNTS-SPLIT-20261026, facteur 10, confirmé empiriquement prix ÷10 / volumes ×10) ; corporate_events.py est le passage obligé de tout ajustement inter-époques (cours, BPA, nombres d'actions) — jamais implicite. Reste : recoupement humain avec l'avis de fractionnement officiel (statut pending_human_crosscheck), puis alimentation des dividendes et suspensions."
   status: open
 
 - id: RISQ-009

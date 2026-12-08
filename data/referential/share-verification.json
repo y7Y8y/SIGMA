@@ -1,0 +1,860 @@
+{
+  "meta": {
+    "date": "2026-12-08",
+    "method": "résultat net part du groupe ÷ BPA de base (valeurs extraites, jamais devinées), fractionnements appliqués explicitement (corporate-events.json, RISQ-007)",
+    "statuses": {
+      "not_derivable": 45,
+      "consistent": 2,
+      "mismatch": 1,
+      "reserve": 1
+    }
+  },
+  "issuers": {
+    "ABJC": {
+      "ticker": "ABJC",
+      "referentialShares": 10912000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "BBGC": {
+      "ticker": "BBGC",
+      "referentialShares": 50000000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "BICB": {
+      "ticker": "BICB",
+      "referentialShares": 57759800,
+      "status": "not_derivable",
+      "reasons": [
+        "aucune paire BPA + résultat parent dérivable — non évalué"
+      ],
+      "derivations": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "BICB-FY2025-FR",
+          "epsValue": 627,
+          "epsUnit": "XOF/share",
+          "netIncomeParentValue": null,
+          "netIncomeParentUnit": null,
+          "inputConfidence": [
+            "high",
+            null
+          ],
+          "derivedShares": null,
+          "splitFactorApplied": null,
+          "adjustedShares": null,
+          "ratioVsReferential": null,
+          "status": "not_derivable",
+          "reasons": [
+            "résultat net part du groupe absent — non évalué"
+          ]
+        }
+      ]
+    },
+    "BICC": {
+      "ticker": "BICC",
+      "referentialShares": 16666670,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "BNBC": {
+      "ticker": "BNBC",
+      "referentialShares": 6624000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "BOAB": {
+      "ticker": "BOAB",
+      "referentialShares": 40561048,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "BOABF": {
+      "ticker": "BOABF",
+      "referentialShares": 44000000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "BOAC": {
+      "ticker": "BOAC",
+      "referentialShares": 40000000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucune paire BPA + résultat parent dérivable — non évalué"
+      ],
+      "derivations": [
+        {
+          "year": 2024,
+          "periodEnd": "2024-12-31",
+          "document": "BOAC-FY2024-FR",
+          "epsValue": null,
+          "epsUnit": null,
+          "netIncomeParentValue": null,
+          "netIncomeParentUnit": null,
+          "inputConfidence": [
+            null,
+            null
+          ],
+          "derivedShares": null,
+          "splitFactorApplied": null,
+          "adjustedShares": null,
+          "ratioVsReferential": null,
+          "status": "not_derivable",
+          "reasons": [
+            "BPA absent des valeurs extraites — non évalué"
+          ]
+        }
+      ]
+    },
+    "BOAM": {
+      "ticker": "BOAM",
+      "referentialShares": 27450000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "BOAN": {
+      "ticker": "BOAN",
+      "referentialShares": 20800000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "BOAS": {
+      "ticker": "BOAS",
+      "referentialShares": 36000000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucune paire BPA + résultat parent dérivable — non évalué"
+      ],
+      "derivations": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "BOAS-FY2025-FR",
+          "epsValue": null,
+          "epsUnit": null,
+          "netIncomeParentValue": null,
+          "netIncomeParentUnit": null,
+          "inputConfidence": [
+            null,
+            null
+          ],
+          "derivedShares": null,
+          "splitFactorApplied": null,
+          "adjustedShares": null,
+          "ratioVsReferential": null,
+          "status": "not_derivable",
+          "reasons": [
+            "BPA absent des valeurs extraites — non évalué"
+          ]
+        }
+      ]
+    },
+    "CABC": {
+      "ticker": "CABC",
+      "referentialShares": 5920000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "CBIBF": {
+      "ticker": "CBIBF",
+      "referentialShares": 32000000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "CFAC": {
+      "ticker": "CFAC",
+      "referentialShares": 181371900,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "CIEC": {
+      "ticker": "CIEC",
+      "referentialShares": 56000000,
+      "status": "consistent",
+      "reasons": [
+        "dérivation FY2025 cohérente avec le référentiel"
+      ],
+      "derivations": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "CIEC-FY2025-FR",
+          "epsValue": 234,
+          "epsUnit": "XOF/share",
+          "netIncomeParentValue": 13100,
+          "netIncomeParentUnit": "M XOF",
+          "inputConfidence": [
+            "high",
+            "high"
+          ],
+          "derivedShares": 55982905.982905984,
+          "splitFactorApplied": null,
+          "adjustedShares": null,
+          "ratioVsReferential": 0.9996947496947497,
+          "status": "consistent",
+          "reasons": []
+        }
+      ],
+      "latest": {
+        "year": 2025,
+        "periodEnd": "2025-12-31",
+        "derivedShares": 55982905.982905984,
+        "splitFactorApplied": null,
+        "adjustedShares": null,
+        "ratioVsReferential": 0.9996947496947497,
+        "status": "consistent"
+      }
+    },
+    "ECOC": {
+      "ticker": "ECOC",
+      "referentialShares": 55050600,
+      "status": "not_derivable",
+      "reasons": [
+        "aucune paire BPA + résultat parent dérivable — non évalué"
+      ],
+      "derivations": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "ECOC-FY2025-FR",
+          "epsValue": null,
+          "epsUnit": null,
+          "netIncomeParentValue": null,
+          "netIncomeParentUnit": null,
+          "inputConfidence": [
+            null,
+            null
+          ],
+          "derivedShares": null,
+          "splitFactorApplied": null,
+          "adjustedShares": null,
+          "ratioVsReferential": null,
+          "status": "not_derivable",
+          "reasons": [
+            "BPA absent des valeurs extraites — non évalué"
+          ]
+        }
+      ]
+    },
+    "ETIT": {
+      "ticker": "ETIT",
+      "referentialShares": 18084106722,
+      "status": "mismatch",
+      "reasons": [
+        "écart 30.9% avec le référentiel — référentiel probablement obsolète ou faux, non écrasé"
+      ],
+      "derivations": [
+        {
+          "year": 2024,
+          "periodEnd": "2024-12-31",
+          "document": "ETIT-FY2024-FR",
+          "epsValue": 8.2,
+          "epsUnit": "XOF/share",
+          "netIncomeParentValue": 202286,
+          "netIncomeParentUnit": "M XOF",
+          "inputConfidence": [
+            "high",
+            "high"
+          ],
+          "derivedShares": 24669024390.243904,
+          "splitFactorApplied": null,
+          "adjustedShares": null,
+          "ratioVsReferential": 1.3641273395181364,
+          "status": "mismatch",
+          "reasons": [
+            "écart 36.4% avec le référentiel — référentiel probablement obsolète ou faux, non écrasé"
+          ]
+        },
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "ETIT-FY2025-FR",
+          "epsValue": 10,
+          "epsUnit": "XOF/share",
+          "netIncomeParentValue": 236781,
+          "netIncomeParentUnit": "M XOF",
+          "inputConfidence": [
+            "high",
+            "high"
+          ],
+          "derivedShares": 23678100000.0,
+          "splitFactorApplied": null,
+          "adjustedShares": null,
+          "ratioVsReferential": 1.3093320208730408,
+          "status": "mismatch",
+          "reasons": [
+            "écart 30.9% avec le référentiel — référentiel probablement obsolète ou faux, non écrasé"
+          ]
+        }
+      ],
+      "latest": {
+        "year": 2025,
+        "periodEnd": "2025-12-31",
+        "derivedShares": 23678100000.0,
+        "splitFactorApplied": null,
+        "adjustedShares": null,
+        "ratioVsReferential": 1.3093320208730408,
+        "status": "mismatch"
+      }
+    },
+    "FTSC": {
+      "ticker": "FTSC",
+      "referentialShares": 14103740,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "LNBB": {
+      "ticker": "LNBB",
+      "referentialShares": 20000000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "NEIC": {
+      "ticker": "NEIC",
+      "referentialShares": 12765825,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "NSBC": {
+      "ticker": "NSBC",
+      "referentialShares": 24734572,
+      "status": "not_derivable",
+      "reasons": [
+        "aucune paire BPA + résultat parent dérivable — non évalué"
+      ],
+      "derivations": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "NSBC-FY2025-FR",
+          "epsValue": null,
+          "epsUnit": null,
+          "netIncomeParentValue": null,
+          "netIncomeParentUnit": null,
+          "inputConfidence": [
+            null,
+            null
+          ],
+          "derivedShares": null,
+          "splitFactorApplied": null,
+          "adjustedShares": null,
+          "ratioVsReferential": null,
+          "status": "not_derivable",
+          "reasons": [
+            "BPA absent des valeurs extraites — non évalué"
+          ]
+        }
+      ]
+    },
+    "NTLC": {
+      "ticker": "NTLC",
+      "referentialShares": 22070400,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "ONTBF": {
+      "ticker": "ONTBF",
+      "referentialShares": 68000000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "ORAC": {
+      "ticker": "ORAC",
+      "referentialShares": 150655350,
+      "status": "consistent",
+      "reasons": [
+        "dérivation FY2025 cohérente avec le référentiel"
+      ],
+      "derivations": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "ORAC-FY2025-FR",
+          "epsValue": 857.2,
+          "epsUnit": "XOF/share",
+          "netIncomeParentValue": 129.1,
+          "netIncomeParentUnit": "Md XOF",
+          "inputConfidence": [
+            "high",
+            "high"
+          ],
+          "derivedShares": 150606626.22491834,
+          "splitFactorApplied": null,
+          "adjustedShares": null,
+          "ratioVsReferential": 0.9996765878206006,
+          "status": "consistent",
+          "reasons": []
+        }
+      ],
+      "latest": {
+        "year": 2025,
+        "periodEnd": "2025-12-31",
+        "derivedShares": 150606626.22491834,
+        "splitFactorApplied": null,
+        "adjustedShares": null,
+        "ratioVsReferential": 0.9996765878206006,
+        "status": "consistent"
+      }
+    },
+    "ORGT": {
+      "ticker": "ORGT",
+      "referentialShares": 69415031,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "PALC": {
+      "ticker": "PALC",
+      "referentialShares": 15459316,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "PRSC": {
+      "ticker": "PRSC",
+      "referentialShares": 10240000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "SAFC": {
+      "ticker": "SAFC",
+      "referentialShares": 11869750,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "SCRC": {
+      "ticker": "SCRC",
+      "referentialShares": 19600000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "SDCC": {
+      "ticker": "SDCC",
+      "referentialShares": 9000000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "SDSC": {
+      "ticker": "SDSC",
+      "referentialShares": 54435300,
+      "status": "not_derivable",
+      "reasons": [
+        "aucune paire BPA + résultat parent dérivable — non évalué"
+      ],
+      "derivations": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "SDSC-FY2025-FR",
+          "epsValue": null,
+          "epsUnit": null,
+          "netIncomeParentValue": null,
+          "netIncomeParentUnit": null,
+          "inputConfidence": [
+            null,
+            null
+          ],
+          "derivedShares": null,
+          "splitFactorApplied": null,
+          "adjustedShares": null,
+          "ratioVsReferential": null,
+          "status": "not_derivable",
+          "reasons": [
+            "BPA absent des valeurs extraites — non évalué"
+          ]
+        }
+      ]
+    },
+    "SEMC": {
+      "ticker": "SEMC",
+      "referentialShares": 25189600,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "SGBC": {
+      "ticker": "SGBC",
+      "referentialShares": 31111110,
+      "status": "not_derivable",
+      "reasons": [
+        "aucune paire BPA + résultat parent dérivable — non évalué"
+      ],
+      "derivations": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "SGBC-FY2025-FR",
+          "epsValue": null,
+          "epsUnit": null,
+          "netIncomeParentValue": null,
+          "netIncomeParentUnit": null,
+          "inputConfidence": [
+            null,
+            null
+          ],
+          "derivedShares": null,
+          "splitFactorApplied": null,
+          "adjustedShares": null,
+          "ratioVsReferential": null,
+          "status": "not_derivable",
+          "reasons": [
+            "BPA absent des valeurs extraites — non évalué"
+          ]
+        }
+      ]
+    },
+    "SHEC": {
+      "ticker": "SHEC",
+      "referentialShares": 63000000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "SIBC": {
+      "ticker": "SIBC",
+      "referentialShares": 100000000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucune paire BPA + résultat parent dérivable — non évalué"
+      ],
+      "derivations": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "SIBC-FY2025-FR",
+          "epsValue": null,
+          "epsUnit": null,
+          "netIncomeParentValue": null,
+          "netIncomeParentUnit": null,
+          "inputConfidence": [
+            null,
+            null
+          ],
+          "derivedShares": null,
+          "splitFactorApplied": null,
+          "adjustedShares": null,
+          "ratioVsReferential": null,
+          "status": "not_derivable",
+          "reasons": [
+            "BPA absent des valeurs extraites — non évalué"
+          ]
+        }
+      ]
+    },
+    "SICC": {
+      "ticker": "SICC",
+      "referentialShares": 600000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "SIVC": {
+      "ticker": "SIVC",
+      "referentialShares": 8734000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "SLBC": {
+      "ticker": "SLBC",
+      "referentialShares": 16460840,
+      "status": "not_derivable",
+      "reasons": [
+        "aucune paire BPA + résultat parent dérivable — non évalué"
+      ],
+      "derivations": [
+        {
+          "year": 2024,
+          "periodEnd": "2024-12-31",
+          "document": "SLBC-FY2024-FR",
+          "epsValue": null,
+          "epsUnit": null,
+          "netIncomeParentValue": null,
+          "netIncomeParentUnit": null,
+          "inputConfidence": [
+            null,
+            null
+          ],
+          "derivedShares": null,
+          "splitFactorApplied": null,
+          "adjustedShares": null,
+          "ratioVsReferential": null,
+          "status": "not_derivable",
+          "reasons": [
+            "BPA absent des valeurs extraites — non évalué"
+          ]
+        },
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "SLBC-FY2025-FR",
+          "epsValue": null,
+          "epsUnit": null,
+          "netIncomeParentValue": null,
+          "netIncomeParentUnit": null,
+          "inputConfidence": [
+            null,
+            null
+          ],
+          "derivedShares": null,
+          "splitFactorApplied": null,
+          "adjustedShares": null,
+          "ratioVsReferential": null,
+          "status": "not_derivable",
+          "reasons": [
+            "BPA absent des valeurs extraites — non évalué"
+          ]
+        }
+      ]
+    },
+    "SMBC": {
+      "ticker": "SMBC",
+      "referentialShares": 7795200,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "SNTS": {
+      "ticker": "SNTS",
+      "referentialShares": 1000000000,
+      "status": "reserve",
+      "reasons": [
+        "fractionnement appliqué depuis un référentiel d'événements en attente de recoupement humain",
+        "entrées sans confiance haute (extraction ancienne ou réserve)"
+      ],
+      "derivations": [
+        {
+          "year": 2024,
+          "periodEnd": "2024-12-31",
+          "document": "SNTS-FY2024-FR",
+          "epsValue": null,
+          "epsUnit": null,
+          "netIncomeParentValue": 328750,
+          "netIncomeParentUnit": "M XOF",
+          "inputConfidence": [
+            null,
+            "high"
+          ],
+          "derivedShares": null,
+          "splitFactorApplied": null,
+          "adjustedShares": null,
+          "ratioVsReferential": null,
+          "status": "not_derivable",
+          "reasons": [
+            "BPA absent des valeurs extraites — non évalué"
+          ]
+        },
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "SNTS-FY2025-FR",
+          "epsValue": 3420,
+          "epsUnit": "XOF/share",
+          "netIncomeParentValue": 341963,
+          "netIncomeParentUnit": "M XOF",
+          "inputConfidence": [
+            null,
+            null
+          ],
+          "derivedShares": 99989181.2865497,
+          "splitFactorApplied": 10.0,
+          "adjustedShares": 999891812.865497,
+          "ratioVsReferential": 0.999891812865497,
+          "status": "reserve",
+          "reasons": [
+            "fractionnement appliqué depuis un référentiel d'événements en attente de recoupement humain",
+            "entrées sans confiance haute (extraction ancienne ou réserve)"
+          ]
+        }
+      ],
+      "latest": {
+        "year": 2025,
+        "periodEnd": "2025-12-31",
+        "derivedShares": 99989181.2865497,
+        "splitFactorApplied": 10.0,
+        "adjustedShares": 999891812.865497,
+        "ratioVsReferential": 0.999891812865497,
+        "status": "reserve"
+      }
+    },
+    "SOGC": {
+      "ticker": "SOGC",
+      "referentialShares": 21601840,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "SPHC": {
+      "ticker": "SPHC",
+      "referentialShares": 25558005,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "STAC": {
+      "ticker": "STAC",
+      "referentialShares": 13440000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "STBC": {
+      "ticker": "STBC",
+      "referentialShares": 17955000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucune paire BPA + résultat parent dérivable — non évalué"
+      ],
+      "derivations": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "STBC-FY2025-FR",
+          "epsValue": null,
+          "epsUnit": null,
+          "netIncomeParentValue": null,
+          "netIncomeParentUnit": null,
+          "inputConfidence": [
+            null,
+            null
+          ],
+          "derivedShares": null,
+          "splitFactorApplied": null,
+          "adjustedShares": null,
+          "ratioVsReferential": null,
+          "status": "not_derivable",
+          "reasons": [
+            "BPA absent des valeurs extraites — non évalué"
+          ]
+        }
+      ]
+    },
+    "SVOC": {
+      "ticker": "SVOC",
+      "referentialShares": 835625,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "TTLC": {
+      "ticker": "TTLC",
+      "referentialShares": 62961600,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "TTLS": {
+      "ticker": "TTLS",
+      "referentialShares": 32577700,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "UNLC": {
+      "ticker": "UNLC",
+      "referentialShares": 9183400,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    },
+    "UNXC": {
+      "ticker": "UNXC",
+      "referentialShares": 20750000,
+      "status": "not_derivable",
+      "reasons": [
+        "aucun état financier extrait — non évalué"
+      ],
+      "derivations": []
+    }
+  }
+}

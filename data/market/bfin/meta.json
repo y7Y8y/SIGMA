@@ -1,6 +1,6 @@
 {
   "meta": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "sessionsDone": [
       "2026-08-31",
       "2026-09-01",
@@ -71,7 +71,8 @@
       "2026-12-01",
       "2026-12-02",
       "2026-12-03",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-07"
     ],
     "source": {
       "name": "bfin.brvm.org (portail B-FIN, BRVM)",
@@ -79,12 +80,12 @@
       "url": "https://bfin.brvm.org/Activites_marche.aspx"
     },
     "rights": "usage privé d'analyse — référencer la source ; ne pas redistribuer",
-    "sessionsFetched": 0,
-    "sessionsCovered": 70,
+    "sessionsFetched": 1,
+    "sessionsCovered": 71,
     "firstDate": "2026-08-31",
-    "lastDate": "2026-12-04",
-    "coursesSha256": "a46392ea6aab4292547d7faae0a853ff91fee3fb4bd2b05fbe24660527985b0b",
-    "rows": 3219,
+    "lastDate": "2026-12-07",
+    "coursesSha256": "08acb9b7ecd1f2626415095cfeba65b7489b1d9df47287de91d69b6b400684fc",
+    "rows": 3265,
     "crosscheckVsBrvmData": {
       "checked": 1980,
       "matches": 1940,
@@ -331,7 +332,7 @@
         }
       ],
       "mismatchCount": 40,
-      "missingLocalCsv": 1239
+      "missingLocalCsv": 1285
     }
   }
 }

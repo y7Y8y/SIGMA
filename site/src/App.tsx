@@ -9,6 +9,50 @@ import {
   type StatementValue,
 } from "@sigma/engines";
 import { timeWeightedReturn } from "@sigma/engines";
+
+function fmtDec(n: number | null | undefined, digits = 2): string {
+  if (n === null || n === undefined) return "—";
+  return n.toLocaleString("fr-FR", { minimumFractionDigits: digits, maximumFractionDigits: digits });
+}
+
+function changeBadge(changePct: number | null | undefined) {
+  if (changePct === null || changePct === undefined) return null;
+  const cls = changePct > 0 ? "chg-up" : changePct < 0 ? "chg-down" : "chg-flat";
+  const sign = changePct > 0 ? "+" : "";
+  return (
+    <span className={`chg ${cls}`}>
+      {sign}
+      {fmtDec(changePct)} %
+    </span>
+  );
+}
+
+function sharesBadge(company: DatasetCompany) {
+  const shares = company.shares;
+  if (!shares) return null;
+  const label =
+    {
+      consistent: "actions : recoupées",
+      reserve: "actions : réserve",
+      mismatch: "actions : écart référentiel",
+      not_derivable: "actions : non recoupées",
+    }[shares.status] ?? "actions : non recoupées";
+  const cls =
+    {
+      consistent: "badge-verified",
+      reserve: "badge-reserve",
+      mismatch: "badge-mismatch",
+      not_derivable: "badge-reserve",
+    }[shares.status] ?? "badge-reserve";
+  return (
+    <span
+      className={`badge ${cls}`}
+      title={shares.reasons.join(" ; ") || "dérivation BPA ÷ résultat, recoupée au référentiel"}
+    >
+      {label}
+    </span>
+  );
+}
 import datasetJson from "./data/dataset.json";
 
 const dataset = datasetJson as unknown as Dataset;
@@ -134,6 +178,13 @@ function Companies() {
                   {c.records.length} exercice{c.records.length > 1 ? "s" : ""} — {latest.extraction.rate} (FY
                   {latest.year})
                 </span>
+                {c.market ? (
+                  <span className="company-price">
+                    {fmtDec(c.market.lastClose, 0)} XOF <small>({c.market.lastDate})</small> {changeBadge(c.market.changePct)}
+                  </span>
+                ) : (
+                  <span className="company-price">cours : non acquis</span>
+                )}
               </button>
               {selected === c.ticker ? <CompanyDetail company={c} /> : null}
             </li>
@@ -166,6 +217,35 @@ function CompanyDetail({ company }: { company: DatasetCompany }) {
             ) : null}
             {record.provenance.publishedAt ? `, publié le ${record.provenance.publishedAt}` : ""}
           </p>
+          {company.market ? (
+            <p className="record-doc">
+              Cours officiel ({company.market.lastDate}) : <strong>{fmtDec(company.market.lastClose, 0)} XOF</strong>{" "}
+              {changeBadge(company.market.changePct)} — fenêtre de {company.market.windowSessions} séances :{" "}
+              {fmtDec(company.market.windowLow, 0)} → {fmtDec(company.market.windowHigh, 0)} XOF (base d'actions
+              actuelle, fractionnements appliqués explicitement).
+            </p>
+          ) : (
+            <p className="record-doc">Cours officiel : non acquis — non évalué.</p>
+          )}
+          {company.valuation ? (
+            <p className="record-doc">
+              {company.valuation.indicativePER !== null && company.valuation.indicativePER !== undefined ? (
+                <>
+                  P/E indicatif : <strong>{fmtDec(company.valuation.indicativePER, 1)}×</strong> — dernier cours officiel
+                  ÷ BPA publié FY{company.valuation.epsYear}
+                  {company.valuation.epsAdjusted !== null &&
+                  company.valuation.epsPublished !== null &&
+                  company.valuation.epsAdjusted !== company.valuation.epsPublished
+                    ? ` (ajusté du fractionnement : ${fmtDec(company.valuation.epsPublished, 0)} → ${fmtDec(company.valuation.epsAdjusted, 0)} XOF/action)`
+                    : ""}
+                  . Dérivation arithmétique traçable, pas une recommandation.
+                </>
+              ) : (
+                <>P/E indicatif : non évalué — {company.valuation.reason}</>
+              )}
+            </p>
+          ) : null}
+          {company.shares ? sharesBadge(company) : null}
           <table>
             <thead>
               <tr>
@@ -227,14 +307,45 @@ function Market() {
     for (const c of dataset.companies) t[c.tier] += 1;
     return t;
   }, []);
+  const meta = dataset.marketMeta;
   return (
     <section className="space" aria-labelledby="market-title">
       <h2 id="market-title">Marché</h2>
       <p className="mission">
         Référentiel des {dataset.companies.length} tickers BRVM mesuré sur données officielles : {tiers.core} cœur /{" "}
-        {tiers.watch} surveillance / {tiers.inactive} inactif. Le classement complet et les cours quotidiens
-        automatisés arrivent en Phase 4.
+        {tiers.watch} surveillance / {tiers.inactive} inactif.
+        {meta ? (
+          <>
+            {" "}
+            Cours officiels acquis du {meta.window.first} au {meta.window.last} sur{" "}
+            <a href={meta.source.url} target="_blank" rel="noreferrer">
+              {meta.source.name}
+            </a>
+            .
+          </>
+        ) : null}
       </p>
+      {meta && meta.indices.length > 0 ? (
+        <div className="kpis">
+          {meta.indices.map((i) => (
+            <div className="kpi" key={i.indice}>
+              <span className="kpi-value">
+                {fmtDec(i.fermeture)} {changeBadge(i.variationPct)}
+              </span>
+              <span className="kpi-label">
+                {i.indice} — {i.date}
+              </span>
+            </div>
+          ))}
+          <div className="kpi">
+            <span className="kpi-value">
+              {fmt(dataset.companies.filter((c) => c.market).length)} / {dataset.companies.length}
+            </span>
+            <span className="kpi-label">Émetteurs avec cours officiel</span>
+          </div>
+        </div>
+      ) : null}
+      {meta ? <p className="phase">{meta.rights}</p> : null}
     </section>
   );
 }
