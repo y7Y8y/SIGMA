@@ -21,8 +21,8 @@ export interface StatementValue {
   valueUsd?: number;
   unitUsd?: string;
   sourceRef?: { page: number };
-  confidence: StatementConfidence;
-  checks: StatementCheck[];
+  confidence?: StatementConfidence | null;
+  checks?: StatementCheck[] | null;
 }
 
 export interface NotEvaluated {
@@ -133,7 +133,7 @@ export function coverage(dataset: Dataset): Coverage {
       total += record.extraction.total;
       values += record.values.length;
       nonEvaluated += record.notEvaluated.length;
-      highConfidence += record.values.filter((v) => v.confidence.level === "high").length;
+      highConfidence += record.values.filter((v) => v.confidence?.level === "high").length;
       if (isHumanVerified(record.verification)) humanVerified += 1;
     }
   }
