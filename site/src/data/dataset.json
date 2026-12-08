@@ -1,0 +1,4908 @@
+{
+  "generatedAt": "2026-12-08",
+  "source": {
+    "rule": "statements extraits par pipeline/geometry.py, referentiel data/referential",
+    "universeDate": "2026-12-07"
+  },
+  "companies": [
+    {
+      "ticker": "ABJC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 9016700,
+      "records": []
+    },
+    {
+      "ticker": "BBGC",
+      "tier": "inactive",
+      "name": null,
+      "medianDailyTradedValueXOF": 128440950,
+      "records": []
+    },
+    {
+      "ticker": "BICB",
+      "tier": "core",
+      "name": null,
+      "medianDailyTradedValueXOF": 58292095,
+      "records": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "BICB-FY2025-FR",
+          "provenance": {
+            "url": "https://www.brvm.org/sites/default/files/20260619_-_rapport_dactivites_annuel_et_etats_financiers_ifrs_-_exercice_2025_-_biic.pdf",
+            "sha256": "b5940f76a0502976889f3c8afa0b8551d113b9973620d528e3a12110274612c2",
+            "publishedAt": "2026-06-19",
+            "acquiredAt": "2026-12-07"
+          },
+          "extraction": {
+            "found": 10,
+            "total": 10,
+            "rate": "100%",
+            "date": "2026-12-07"
+          },
+          "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)",
+          "values": [
+            {
+              "id": "BICB-revenue-2025",
+              "concept": "revenue",
+              "value": 52805,
+              "priorYear": 45330,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 20
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BICB-operating-result-2025",
+              "concept": "operating_result",
+              "value": 41446,
+              "priorYear": 30662,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 20
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BICB-profit-before-tax-2025",
+              "concept": "profit_before_tax",
+              "value": 41446,
+              "priorYear": 30733,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 20
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BICB-tax-2025",
+              "concept": "income_tax",
+              "value": -5209,
+              "priorYear": -1675,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 20
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BICB-net-income-2025",
+              "concept": "net_income",
+              "value": 36237,
+              "priorYear": 29058,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 20
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BICB-eps-2025",
+              "concept": "eps",
+              "value": 627,
+              "priorYear": 503,
+              "unit": "XOF/share",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 20
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BICB-total-assets-2025",
+              "concept": "total_assets",
+              "value": 1844600,
+              "priorYear": 1516850,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 17
+              },
+              "confidence": {
+                "score": 0.98,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "balance-identity:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "balance-identity",
+                  "pass": true,
+                  "detail": "actif 1844600 = passif 1709482 + capitaux propres 135118"
+                }
+              ]
+            },
+            {
+              "id": "BICB-total-liabilities-2025",
+              "concept": "total_liabilities",
+              "value": 1709482,
+              "priorYear": 1402230,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 18
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BICB-equity-total-2025",
+              "concept": "equity_total",
+              "value": 135118,
+              "priorYear": 114620,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 18
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BICB-share-capital-2025",
+              "concept": "share_capital",
+              "value": 82514,
+              "priorYear": 82514,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 18
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            }
+          ],
+          "notEvaluated": []
+        }
+      ]
+    },
+    {
+      "ticker": "BICC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 14812950,
+      "records": []
+    },
+    {
+      "ticker": "BNBC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 4252100,
+      "records": []
+    },
+    {
+      "ticker": "BOAB",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 40524600,
+      "records": []
+    },
+    {
+      "ticker": "BOABF",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 34783200,
+      "records": []
+    },
+    {
+      "ticker": "BOAC",
+      "tier": "core",
+      "name": null,
+      "medianDailyTradedValueXOF": 102396525,
+      "records": [
+        {
+          "year": 2024,
+          "periodEnd": "2024-12-31",
+          "document": "BOAC-FY2024-FR",
+          "provenance": {
+            "url": "https://www.brvm.org/sites/default/files/20250402_-_etats_financiers_-_exercice_2024_-_boa_ci.pdf",
+            "sha256": "cd9d6e6ee7b7fbd9f1b73ea959a105e5341e91e415d848bc5bfe52ba4e49b1c5",
+            "publishedAt": "2025-04-02",
+            "acquiredAt": "2026-12-07"
+          },
+          "extraction": {
+            "found": 8,
+            "total": 8,
+            "rate": "100%",
+            "date": "2026-12-07"
+          },
+          "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)",
+          "values": [
+            {
+              "id": "BOAC-revenue-2024",
+              "concept": "revenue",
+              "value": 72724,
+              "priorYear": 60811,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 2
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BOAC-operating-result-2024",
+              "concept": "operating_result",
+              "value": 39222,
+              "priorYear": 31018,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 2
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BOAC-profit-before-tax-2024",
+              "concept": "profit_before_tax",
+              "value": 39261,
+              "priorYear": 30675,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 2
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BOAC-tax-2024",
+              "concept": "income_tax",
+              "value": -7217,
+              "priorYear": -4600,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 2
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BOAC-net-income-2024",
+              "concept": "net_income",
+              "value": 32044,
+              "priorYear": 26075,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 2
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BOAC-equity-total-2024",
+              "concept": "equity_total",
+              "value": 112644,
+              "priorYear": 95800,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BOAC-total-assets-2024",
+              "concept": "total_assets",
+              "value": 1075479,
+              "priorYear": 938738,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "balance-identity:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "2 lignes candidates, valeurs identiques (ex. actif/passif)"
+                },
+                {
+                  "id": "balance-identity",
+                  "pass": true,
+                  "detail": "actif 1075479 vs passif 1075479"
+                }
+              ]
+            },
+            {
+              "id": "BOAC-share-capital-2024",
+              "concept": "share_capital",
+              "value": 40000,
+              "priorYear": 20000,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            }
+          ],
+          "notEvaluated": []
+        }
+      ]
+    },
+    {
+      "ticker": "BOAM",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 31138170,
+      "records": []
+    },
+    {
+      "ticker": "BOAN",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 31610565,
+      "records": []
+    },
+    {
+      "ticker": "BOAS",
+      "tier": "core",
+      "name": null,
+      "medianDailyTradedValueXOF": 77359620,
+      "records": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "BOAS-FY2025-FR",
+          "provenance": {
+            "url": "https://www.brvm.org/sites/default/files/20260317_-_etats_financiers_-_exercice_2025_-_boa_sn.pdf",
+            "sha256": "2f0747f66c10a120de26a26d0d5d260125a80e4a9024dc77dac96e16c6fcfd51",
+            "publishedAt": "2026-03-17",
+            "acquiredAt": "2026-12-07"
+          },
+          "extraction": {
+            "found": 8,
+            "total": 8,
+            "rate": "100%",
+            "date": "2026-12-07"
+          },
+          "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)",
+          "values": [
+            {
+              "id": "BOAS-revenue-2025",
+              "concept": "revenue",
+              "value": 51926,
+              "priorYear": 49666,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BOAS-operating-result-2025",
+              "concept": "operating_result",
+              "value": 24723,
+              "priorYear": 22673,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BOAS-profit-before-tax-2025",
+              "concept": "profit_before_tax",
+              "value": 25140,
+              "priorYear": 22888,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BOAS-tax-2025",
+              "concept": "income_tax",
+              "value": -3235,
+              "priorYear": -2904,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BOAS-net-income-2025",
+              "concept": "net_income",
+              "value": 21905,
+              "priorYear": 19984,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BOAS-equity-total-2025",
+              "concept": "equity_total",
+              "value": 96526,
+              "priorYear": 88621,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 2
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "BOAS-total-assets-2025",
+              "concept": "total_assets",
+              "value": 836158,
+              "priorYear": 783173,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "balance-identity:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "balance-identity",
+                  "pass": true,
+                  "detail": "actif 836158 vs passif 836158"
+                }
+              ]
+            },
+            {
+              "id": "BOAS-share-capital-2025",
+              "concept": "share_capital",
+              "value": 36000,
+              "priorYear": 36000,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 2
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            }
+          ],
+          "notEvaluated": []
+        }
+      ]
+    },
+    {
+      "ticker": "CABC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 4051890,
+      "records": []
+    },
+    {
+      "ticker": "CBIBF",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 32944860,
+      "records": []
+    },
+    {
+      "ticker": "CFAC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 4501920,
+      "records": []
+    },
+    {
+      "ticker": "CIEC",
+      "tier": "core",
+      "name": null,
+      "medianDailyTradedValueXOF": 32215680,
+      "records": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "CIEC-FY2025-FR",
+          "provenance": {
+            "url": "https://www.brvm.org/sites/default/files/20260520_-_etats_financiers_syscohada_et_ifrs_-_exercice_2025_-_cie_ci.pdf",
+            "sha256": "567587d32dd6fc2b19d04fb0315022845f881215f89172d2566edc8e3941966c",
+            "publishedAt": "2026-05-20",
+            "acquiredAt": "2026-12-07"
+          },
+          "extraction": {
+            "found": 11,
+            "total": 11,
+            "rate": "100%",
+            "date": "2026-12-07"
+          },
+          "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)",
+          "values": [
+            {
+              "id": "CIEC-revenue-2025",
+              "concept": "revenue",
+              "value": 306786,
+              "priorYear": 264472,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 3
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "CIEC-operating-result-2025",
+              "concept": "operating_result",
+              "value": 22652,
+              "priorYear": 18200,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 3
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "CIEC-profit-before-tax-2025",
+              "concept": "profit_before_tax",
+              "value": 18282,
+              "priorYear": 14312,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 3
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "CIEC-tax-2025",
+              "concept": "income_tax",
+              "value": -5111,
+              "priorYear": -3764,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 3
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "CIEC-net-income-consolidated-2025",
+              "concept": "net_income_consolidated",
+              "value": 13121,
+              "priorYear": 10555,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 3
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "CIEC-net-income-parent-2025",
+              "concept": "net_income_parent",
+              "value": 13100,
+              "priorYear": 10526,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 3
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "CIEC-eps-basic-2025",
+              "concept": "earnings_per_share_basic",
+              "value": 234,
+              "priorYear": 188,
+              "unit": "XOF/share",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 3
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "CIEC-total-assets-2025",
+              "concept": "total_assets",
+              "value": 579552,
+              "priorYear": 563746,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 3
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "balance-identity:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "balance-identity",
+                  "pass": true,
+                  "detail": "actif 579552 vs passif 579552"
+                }
+              ]
+            },
+            {
+              "id": "CIEC-total-liabilities-2025",
+              "concept": "total_liabilities",
+              "value": 579552,
+              "priorYear": 563746,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 3
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "CIEC-equity-total-2025",
+              "concept": "equity_total",
+              "value": 43024,
+              "priorYear": 40037,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 3
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "CIEC-share-capital-2025",
+              "concept": "share_capital",
+              "value": 14000,
+              "priorYear": 14000,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 3
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            }
+          ],
+          "notEvaluated": []
+        }
+      ]
+    },
+    {
+      "ticker": "ECOC",
+      "tier": "core",
+      "name": null,
+      "medianDailyTradedValueXOF": 36816000,
+      "records": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "ECOC-FY2025-FR",
+          "provenance": {
+            "url": "https://www.brvm.org/sites/default/files/20260414_-_rapport_dactivites_et_etats_financiers_-_exercice_2025_-_ecobank_ci.pdf",
+            "sha256": "0a0d3314f6bea6a92fe1565ac942e109c632d2047de3de7f36509712f0b77d48",
+            "publishedAt": "2026-04-14",
+            "acquiredAt": "2026-12-07"
+          },
+          "extraction": {
+            "found": 9,
+            "total": 9,
+            "rate": "100%",
+            "date": "2026-12-07"
+          },
+          "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)",
+          "values": [
+            {
+              "id": "ECOC-revenue-2025",
+              "concept": "revenue",
+              "value": 132725,
+              "priorYear": 122316,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 11
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "ECOC-profit-before-tax-2025",
+              "concept": "profit_before_tax",
+              "value": 74027,
+              "priorYear": 64432,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 11
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "ECOC-tax-2025",
+              "concept": "income_tax",
+              "value": -10545,
+              "priorYear": -6955,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 11
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "ECOC-net-income-2025",
+              "concept": "net_income",
+              "value": 63482,
+              "priorYear": 57477,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 11
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "ECOC-dps-2025",
+              "concept": "dps",
+              "value": 888,
+              "priorYear": null,
+              "unit": "XOF/share",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 6
+              },
+              "confidence": {
+                "score": 0.9,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "ECOC-total-assets-2025",
+              "concept": "total_assets",
+              "value": 2054491,
+              "priorYear": 2050681,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 8
+              },
+              "confidence": {
+                "score": 0.98,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "balance-identity:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "balance-identity",
+                  "pass": true,
+                  "detail": "actif 2054491 vs passif 2054491"
+                }
+              ]
+            },
+            {
+              "id": "ECOC-total-liabilities-2025",
+              "concept": "total_liabilities",
+              "value": 2054491,
+              "priorYear": 2050681,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 9
+              },
+              "confidence": {
+                "score": 0.98,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "ECOC-equity-total-2025",
+              "concept": "equity_total",
+              "value": 218573,
+              "priorYear": 199352,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 9
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "ECOC-share-capital-2025",
+              "concept": "share_capital",
+              "value": 27525,
+              "priorYear": 27525,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 9
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            }
+          ],
+          "notEvaluated": []
+        }
+      ]
+    },
+    {
+      "ticker": "ETIT",
+      "tier": "core",
+      "name": "Ecobank Transnational Incorporated (Togo) — vérifié via la page officielle BRVM 'Rapports sociétés cotées'",
+      "medianDailyTradedValueXOF": 66750950,
+      "records": [
+        {
+          "year": 2024,
+          "periodEnd": "2024-12-31",
+          "document": "ETIT-FY2024-FR",
+          "provenance": {
+            "url": "https://www.brvm.org/sites/default/files/20250328_-_etats_financiers_certifies_par_les_commissaires_aux_comptes_-_exercice_2024_-_eti_tg.pdf",
+            "sha256": "ebc521320c7bcc57131517e56611ff4a9d4985e0b85e51f2da5809d4c9a8bb3d",
+            "publishedAt": "2025-03-28",
+            "acquiredAt": "2026-12-07"
+          },
+          "extraction": {
+            "found": 10,
+            "total": 11,
+            "rate": "91%",
+            "date": "2026-12-07"
+          },
+          "verification": {
+            "status": "human_verified",
+            "date": "2026-12-07",
+            "verifier": "propriétaire",
+            "method": "revue des 10 valeurs contre le PDF original (brvm.org), pages 4-5 — toutes conformes"
+          },
+          "values": [
+            {
+              "id": "ETIT-revenue-2024",
+              "concept": "revenue",
+              "value": 1268402,
+              "priorYear": 1251676,
+              "unit": "M XOF",
+              "unitUsd": "k USD",
+              "valueUsd": 2089118,
+              "priorYearUsd": 2063666,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "cross-currency-rate:pass",
+                  "pnb-identity:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "cross-currency-rate",
+                  "pass": true,
+                  "detail": "taux implicite ≈ 607 FCFA/$EU"
+                },
+                {
+                  "id": "pnb-identity",
+                  "pass": true,
+                  "detail": "713621 + 554781 = 1268402 vs 1268402"
+                }
+              ]
+            },
+            {
+              "id": "ETIT-operating-result-2024",
+              "concept": "operating_result",
+              "value": 399354,
+              "priorYear": 376759,
+              "unit": "M XOF",
+              "unitUsd": "k USD",
+              "valueUsd": 657755,
+              "priorYearUsd": 621172,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "cross-currency-rate:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "cross-currency-rate",
+                  "pass": true,
+                  "detail": "taux implicite ≈ 607 FCFA/$EU"
+                }
+              ]
+            },
+            {
+              "id": "ETIT-profit-before-tax-2024",
+              "concept": "profit_before_tax",
+              "value": 399399,
+              "priorYear": 352614,
+              "unit": "M XOF",
+              "unitUsd": "k USD",
+              "valueUsd": 657829,
+              "priorYearUsd": 581362,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "cross-currency-rate:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "cross-currency-rate",
+                  "pass": true,
+                  "detail": "taux implicite ≈ 607 FCFA/$EU"
+                }
+              ]
+            },
+            {
+              "id": "ETIT-tax-2024",
+              "concept": "income_tax",
+              "value": -99693,
+              "priorYear": -105803,
+              "unit": "M XOF",
+              "unitUsd": "k USD",
+              "valueUsd": -164199,
+              "priorYearUsd": -174439,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "cross-currency-rate:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "cross-currency-rate",
+                  "pass": true,
+                  "detail": "taux implicite ≈ 607 FCFA/$EU"
+                }
+              ]
+            },
+            {
+              "id": "ETIT-net-income-consolidated-2024",
+              "concept": "net_income_consolidated",
+              "value": 299706,
+              "priorYear": 246811,
+              "unit": "M XOF",
+              "unitUsd": "k USD",
+              "valueUsd": 493630,
+              "priorYearUsd": 406923,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "cross-currency-rate:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "cross-currency-rate",
+                  "pass": true,
+                  "detail": "taux implicite ≈ 607 FCFA/$EU"
+                }
+              ]
+            },
+            {
+              "id": "ETIT-net-income-parent-2024",
+              "concept": "net_income_parent",
+              "value": 202286,
+              "priorYear": 174574,
+              "unit": "M XOF",
+              "unitUsd": "k USD",
+              "valueUsd": 333175,
+              "priorYearUsd": 287824,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "cross-currency-rate:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "cross-currency-rate",
+                  "pass": true,
+                  "detail": "taux implicite ≈ 607 FCFA/$EU"
+                }
+              ]
+            },
+            {
+              "id": "ETIT-eps-basic-2024",
+              "concept": "earnings_per_share_basic",
+              "value": 8.2,
+              "priorYear": 7.1,
+              "unit": "XOF/share",
+              "unitUsd": "cents USD/share",
+              "valueUsd": 1.355,
+              "priorYearUsd": 1.17,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 0.98,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "ETIT-equity-parent-2024",
+              "concept": "equity_parent",
+              "value": 681301,
+              "priorYear": 625659,
+              "unit": "M XOF",
+              "unitUsd": "k USD",
+              "valueUsd": 1079040,
+              "priorYearUsd": 1053961,
+              "sourceRef": {
+                "page": 5
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "cross-currency-rate:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "cross-currency-rate",
+                  "pass": true,
+                  "detail": "taux implicite ≈ 631 FCFA/$EU"
+                }
+              ]
+            },
+            {
+              "id": "ETIT-equity-total-2024",
+              "concept": "equity_total",
+              "value": 1133230,
+              "priorYear": 1029619,
+              "unit": "M XOF",
+              "unitUsd": "k USD",
+              "valueUsd": 1794802,
+              "priorYearUsd": 1734455,
+              "sourceRef": {
+                "page": 5
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "cross-currency-rate:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "cross-currency-rate",
+                  "pass": true,
+                  "detail": "taux implicite ≈ 631 FCFA/$EU"
+                }
+              ]
+            },
+            {
+              "id": "ETIT-total-assets-2024",
+              "concept": "total_assets",
+              "value": 17650776,
+              "priorYear": 16164541,
+              "unit": "M XOF",
+              "unitUsd": "k USD",
+              "valueUsd": 27955172,
+              "priorYearUsd": 27230165,
+              "sourceRef": {
+                "page": 5
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "cross-currency-rate:pass",
+                  "balance-identity:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "cross-currency-rate",
+                  "pass": true,
+                  "detail": "taux implicite ≈ 631 FCFA/$EU"
+                },
+                {
+                  "id": "balance-identity",
+                  "pass": true,
+                  "detail": "actif 17650776 = passif 16517546 + capitaux propres 1133230"
+                }
+              ]
+            }
+          ],
+          "notEvaluated": [
+            {
+              "id": "ETIT-dps-gross-proposed-2024",
+              "concept": "dividend_per_share_gross_proposed",
+              "status": "non évalué",
+              "reason": "libellé 'dividend_per_share_gross_proposed' absent des états du document"
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "ETIT-FY2025-FR",
+          "provenance": {
+            "url": "https://www.brvm.org/sites/default/files/20260413_-_etats_financiers_ifrs_-_exercice_2025_-_eti_tg.pdf",
+            "sha256": "ec2d5388b18c579a283c52882ae40d6b77ac6dd462ae20c895a9f64aad52d0f6",
+            "publishedAt": "2026-04-13",
+            "acquiredAt": "2026-12-06"
+          },
+          "extraction": {
+            "found": 10,
+            "total": 11,
+            "rate": "91%",
+            "date": "2026-12-07"
+          },
+          "verification": {
+            "status": "human_verified",
+            "date": "2026-12-06",
+            "verifier": "propriétaire",
+            "method": "revue des 10 valeurs contre le PDF original (brvm.org), pages 3-4 — toutes conformes"
+          },
+          "values": [
+            {
+              "id": "ETIT-revenue-2025",
+              "concept": "revenue",
+              "value": 1424261,
+              "priorYear": 1266559,
+              "unit": "M XOF",
+              "unitUsd": "k USD",
+              "valueUsd": 2448994,
+              "priorYearUsd": 2086073,
+              "sourceRef": {
+                "page": 3
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "cross-currency-rate:pass",
+                  "pnb-identity:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "cross-currency-rate",
+                  "pass": true,
+                  "detail": "taux implicite ≈ 582 FCFA/$EU"
+                },
+                {
+                  "id": "pnb-identity",
+                  "pass": true,
+                  "detail": "820691 + 603570 = 1424261 vs 1424261"
+                }
+              ]
+            },
+            {
+              "id": "ETIT-operating-result-2025",
+              "concept": "operating_result",
+              "value": 465618,
+              "priorYear": 401805,
+              "unit": "M XOF",
+              "unitUsd": "k USD",
+              "valueUsd": 800623,
+              "priorYearUsd": 661789,
+              "sourceRef": {
+                "page": 3
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "cross-currency-rate:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "cross-currency-rate",
+                  "pass": true,
+                  "detail": "taux implicite ≈ 582 FCFA/$EU"
+                }
+              ]
+            },
+            {
+              "id": "ETIT-profit-before-tax-2025",
+              "concept": "profit_before_tax",
+              "value": 465782,
+              "priorYear": 401850,
+              "unit": "M XOF",
+              "unitUsd": "k USD",
+              "valueUsd": 800905,
+              "priorYearUsd": 661863,
+              "sourceRef": {
+                "page": 3
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "cross-currency-rate:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "cross-currency-rate",
+                  "pass": true,
+                  "detail": "taux implicite ≈ 582 FCFA/$EU"
+                }
+              ]
+            },
+            {
+              "id": "ETIT-tax-2025",
+              "concept": "income_tax",
+              "value": -116677,
+              "priorYear": -99644,
+              "unit": "M XOF",
+              "unitUsd": "k USD",
+              "valueUsd": -200624,
+              "priorYearUsd": -164118,
+              "sourceRef": {
+                "page": 3
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "cross-currency-rate:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "cross-currency-rate",
+                  "pass": true,
+                  "detail": "taux implicite ≈ 582 FCFA/$EU"
+                }
+              ]
+            },
+            {
+              "id": "ETIT-net-income-consolidated-2025",
+              "concept": "net_income_consolidated",
+              "value": 345523,
+              "priorYear": 299708,
+              "unit": "M XOF",
+              "unitUsd": "k USD",
+              "valueUsd": 594122,
+              "priorYearUsd": 493630,
+              "sourceRef": {
+                "page": 3
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "cross-currency-rate:pass",
+                  "pbt-to-net-identity:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "cross-currency-rate",
+                  "pass": true,
+                  "detail": "taux implicite ≈ 582 FCFA/$EU"
+                },
+                {
+                  "id": "pbt-to-net-identity",
+                  "pass": true,
+                  "detail": "465782 + (-116677) + (-3582) = 345523 vs 345523"
+                }
+              ]
+            },
+            {
+              "id": "ETIT-net-income-parent-2025",
+              "concept": "net_income_parent",
+              "value": 236781,
+              "priorYear": 202287,
+              "unit": "M XOF",
+              "unitUsd": "k USD",
+              "valueUsd": 407141,
+              "priorYearUsd": 333175,
+              "sourceRef": {
+                "page": 3
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "cross-currency-rate:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "cross-currency-rate",
+                  "pass": true,
+                  "detail": "taux implicite ≈ 582 FCFA/$EU"
+                }
+              ]
+            },
+            {
+              "id": "ETIT-eps-basic-2025",
+              "concept": "earnings_per_share_basic",
+              "value": 10,
+              "priorYear": 8,
+              "unit": "XOF/share",
+              "unitUsd": "cents USD/share",
+              "valueUsd": 1.68,
+              "priorYearUsd": 1.37,
+              "sourceRef": {
+                "page": 3
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "ETIT-equity-parent-2025",
+              "concept": "equity_parent",
+              "value": 1077652,
+              "priorYear": 681298,
+              "unit": "M XOF",
+              "unitUsd": "k USD",
+              "valueUsd": 1931276,
+              "priorYearUsd": 1079040,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "cross-currency-rate:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "cross-currency-rate",
+                  "pass": true,
+                  "detail": "taux implicite ≈ 558 FCFA/$EU"
+                }
+              ]
+            },
+            {
+              "id": "ETIT-equity-total-2025",
+              "concept": "equity_total",
+              "value": 1597846,
+              "priorYear": 1133230,
+              "unit": "M XOF",
+              "unitUsd": "k USD",
+              "valueUsd": 2863523,
+              "priorYearUsd": 1794802,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "cross-currency-rate:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "cross-currency-rate",
+                  "pass": true,
+                  "detail": "taux implicite ≈ 558 FCFA/$EU"
+                }
+              ]
+            },
+            {
+              "id": "ETIT-total-assets-2025",
+              "concept": "total_assets",
+              "value": 19243865,
+              "priorYear": 17650776,
+              "unit": "M XOF",
+              "unitUsd": "k USD",
+              "valueUsd": 34487211,
+              "priorYearUsd": 27955172,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "cross-currency-rate:pass",
+                  "balance-identity:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "cross-currency-rate",
+                  "pass": true,
+                  "detail": "taux implicite ≈ 558 FCFA/$EU"
+                },
+                {
+                  "id": "balance-identity",
+                  "pass": true,
+                  "detail": "actif 19243865 vs passif 19243865"
+                }
+              ]
+            }
+          ],
+          "notEvaluated": [
+            {
+              "id": "ETIT-dps-gross-proposed-2025",
+              "concept": "dividend_per_share_gross_proposed",
+              "status": "non évalué",
+              "reason": "libellé 'dividend_per_share_gross_proposed' absent des états du document"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ticker": "FTSC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 5441650,
+      "records": []
+    },
+    {
+      "ticker": "LNBB",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 16710900,
+      "records": []
+    },
+    {
+      "ticker": "NEIC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 4723400,
+      "records": []
+    },
+    {
+      "ticker": "NSBC",
+      "tier": "core",
+      "name": null,
+      "medianDailyTradedValueXOF": 58926000,
+      "records": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "NSBC-FY2025-FR",
+          "provenance": {
+            "url": "https://www.brvm.org/sites/default/files/20260513_-_etats_financiers_et_communique_-_exercice_2025_-_nsia_banque_ci.pdf",
+            "sha256": "d2a84ff6e4b5707188dbb15b3af004df1072f16583c62187184aad7415ea9f04",
+            "publishedAt": "2026-05-13",
+            "acquiredAt": "2026-12-07"
+          },
+          "extraction": {
+            "found": 8,
+            "total": 8,
+            "rate": "100%",
+            "date": "2026-12-07"
+          },
+          "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)",
+          "values": [
+            {
+              "id": "NSBC-revenue-2025",
+              "concept": "revenue",
+              "value": 112928,
+              "priorYear": 97819,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "NSBC-operating-result-2025",
+              "concept": "operating_result",
+              "value": 42771,
+              "priorYear": 39937,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "NSBC-profit-before-tax-2025",
+              "concept": "profit_before_tax",
+              "value": 43146,
+              "priorYear": 40219,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "NSBC-tax-2025",
+              "concept": "income_tax",
+              "value": -2434,
+              "priorYear": -2107,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "NSBC-net-income-2025",
+              "concept": "net_income",
+              "value": 40712,
+              "priorYear": 38112,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "NSBC-equity-total-2025",
+              "concept": "equity_total",
+              "value": 233303,
+              "priorYear": 211371,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "NSBC-total-assets-2025",
+              "concept": "total_assets",
+              "value": 3073062,
+              "priorYear": 2510429,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.98,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "balance-identity:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "balance-identity",
+                  "pass": true,
+                  "detail": "actif 3073062 vs passif 3073062"
+                }
+              ]
+            },
+            {
+              "id": "NSBC-share-capital-2025",
+              "concept": "share_capital",
+              "value": 24735,
+              "priorYear": 24735,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            }
+          ],
+          "notEvaluated": []
+        }
+      ]
+    },
+    {
+      "ticker": "NTLC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 14365000,
+      "records": []
+    },
+    {
+      "ticker": "ONTBF",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 13977825,
+      "records": []
+    },
+    {
+      "ticker": "ORAC",
+      "tier": "core",
+      "name": null,
+      "medianDailyTradedValueXOF": 57371700,
+      "records": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "ORAC-FY2025-FR",
+          "provenance": {
+            "url": "https://www.brvm.org/sites/default/files/20260608_-_etats_financiers_approuves_-_exercice_2025_-_orange_ci.pdf",
+            "sha256": "29b2f803402875999a4b3d12a6cc0044976914c28aec5e184018e5844f5e703c",
+            "publishedAt": "2026-06-08",
+            "acquiredAt": "2026-12-07"
+          },
+          "extraction": {
+            "found": 11,
+            "total": 11,
+            "rate": "100%",
+            "date": "2026-12-07"
+          },
+          "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)",
+          "values": [
+            {
+              "id": "ORAC-revenue-2025",
+              "concept": "revenue",
+              "value": 1197.1,
+              "priorYear": 1084.1,
+              "unit": "Md XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "ORAC-operating-result-2025",
+              "concept": "operating_result",
+              "value": 287.2,
+              "priorYear": 263.2,
+              "unit": "Md XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "ORAC-tax-2025",
+              "concept": "income_tax",
+              "value": -90.6,
+              "priorYear": -84.5,
+              "unit": "Md XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "ORAC-net-income-consolidated-2025",
+              "concept": "net_income_consolidated",
+              "value": 167.8,
+              "priorYear": 158.2,
+              "unit": "Md XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "ORAC-net-income-parent-2025",
+              "concept": "net_income_parent",
+              "value": 129.1,
+              "priorYear": 112.8,
+              "unit": "Md XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "ORAC-equity-parent-2025",
+              "concept": "equity_parent",
+              "value": 616.7,
+              "priorYear": 616.3,
+              "unit": "Md XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 6
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "ORAC-equity-total-2025",
+              "concept": "equity_total",
+              "value": 707.8,
+              "priorYear": 713.8,
+              "unit": "Md XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 6
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "ORAC-total-assets-2025",
+              "concept": "total_assets",
+              "value": 2554.1,
+              "priorYear": 2309.1,
+              "unit": "Md XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 5
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "balance-identity:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "balance-identity",
+                  "pass": true,
+                  "detail": "actif 2554.1 vs passif 2554.1"
+                }
+              ]
+            },
+            {
+              "id": "ORAC-share-capital-2025",
+              "concept": "share_capital",
+              "value": 6,
+              "priorYear": 6,
+              "unit": "Md XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 6
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "ORAC-eps-basic-2025",
+              "concept": "earnings_per_share_basic",
+              "value": 857.2,
+              "priorYear": 721.6,
+              "unit": "XOF/share",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "ORAC-dps-gross-proposed-2025",
+              "concept": "dividend_per_share_gross_proposed",
+              "value": 800,
+              "priorYear": null,
+              "unit": "XOF/share",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 13
+              },
+              "confidence": {
+                "score": 0.9,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            }
+          ],
+          "notEvaluated": []
+        }
+      ]
+    },
+    {
+      "ticker": "ORGT",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 9891000,
+      "records": []
+    },
+    {
+      "ticker": "PALC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 23195595,
+      "records": []
+    },
+    {
+      "ticker": "PRSC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 2393765,
+      "records": []
+    },
+    {
+      "ticker": "SAFC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 23842530,
+      "records": []
+    },
+    {
+      "ticker": "SCRC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 19882005,
+      "records": []
+    },
+    {
+      "ticker": "SDCC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 19140030,
+      "records": []
+    },
+    {
+      "ticker": "SDSC",
+      "tier": "core",
+      "name": null,
+      "medianDailyTradedValueXOF": 39826990,
+      "records": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "SDSC-FY2025-FR",
+          "provenance": {
+            "url": "https://www.brvm.org/sites/default/files/20260917_-_etats_financiers_certifies_-_exercice_2025_-_africa_global_logistics_ci.pdf",
+            "sha256": "f3da31517cab9aa44cc59cd434f170cec9adba2cd9ca28d9ca3ef8071ba6c6ce",
+            "publishedAt": "2026-09-17",
+            "acquiredAt": "2026-12-07"
+          },
+          "extraction": {
+            "found": 7,
+            "total": 7,
+            "rate": "100%",
+            "date": "2026-12-07"
+          },
+          "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)",
+          "values": [
+            {
+              "id": "SDSC-revenue-2025",
+              "concept": "revenue",
+              "value": 92004268,
+              "priorYear": 85643038,
+              "unit": "k XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SDSC-operating-result-2025",
+              "concept": "operating_result",
+              "value": -2271029,
+              "priorYear": 941675,
+              "unit": "k XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SDSC-tax-2025",
+              "concept": "income_tax",
+              "value": -3942910,
+              "priorYear": -677946,
+              "unit": "k XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SDSC-net-income-2025",
+              "concept": "net_income",
+              "value": 784970,
+              "priorYear": 21068973,
+              "unit": "k XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SDSC-equity-total-2025",
+              "concept": "equity_total",
+              "value": 72872106,
+              "priorYear": 77095183,
+              "unit": "k XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SDSC-total-assets-2025",
+              "concept": "total_assets",
+              "value": 259448239,
+              "priorYear": 188126015,
+              "unit": "k XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "balance-identity:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "balance-identity",
+                  "pass": true,
+                  "detail": "actif 259448239 vs passif 259448240 (écart d'arrondi de 1 unité(s) dans le document source)"
+                }
+              ]
+            },
+            {
+              "id": "SDSC-share-capital-2025",
+              "concept": "share_capital",
+              "value": 10887060,
+              "priorYear": 10887060,
+              "unit": "k XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            }
+          ],
+          "notEvaluated": []
+        }
+      ]
+    },
+    {
+      "ticker": "SEMC",
+      "tier": "inactive",
+      "name": null,
+      "medianDailyTradedValueXOF": 6668460,
+      "records": []
+    },
+    {
+      "ticker": "SGBC",
+      "tier": "core",
+      "name": null,
+      "medianDailyTradedValueXOF": 179910500,
+      "records": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "SGBC-FY2025-FR",
+          "provenance": {
+            "url": "https://www.brvm.org/sites/default/files/20260421_-_rapport_dactivites_annuel_et_etats_financiers_-_exercice_2025_-_societe_generale_ci_annule_et_remplace_le_precedent.pdf",
+            "sha256": "b0ae476e489b6abec03724c43efb3b08287bddc12137ccf79aa01fea789b2fa1",
+            "publishedAt": "2026-04-21",
+            "acquiredAt": "2026-12-07"
+          },
+          "extraction": {
+            "found": 9,
+            "total": 9,
+            "rate": "100%",
+            "date": "2026-12-07"
+          },
+          "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)",
+          "values": [
+            {
+              "id": "SGBC-revenue-2025",
+              "concept": "revenue",
+              "value": 276048,
+              "priorYear": 263207,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SGBC-operating-result-2025",
+              "concept": "operating_result",
+              "value": 122245,
+              "priorYear": 127248,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SGBC-profit-before-tax-2025",
+              "concept": "profit_before_tax",
+              "value": 126507,
+              "priorYear": 127561,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SGBC-tax-2025",
+              "concept": "income_tax",
+              "value": -25155,
+              "priorYear": -26333,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 0.98,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SGBC-net-income-2025",
+              "concept": "net_income",
+              "value": 101352,
+              "priorYear": 101228,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SGBC-equity-total-2025",
+              "concept": "equity_total",
+              "value": 495113,
+              "priorYear": 451721,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SGBC-total-assets-2025",
+              "concept": "total_assets",
+              "value": 3769174,
+              "priorYear": 3614195,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 0.96,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "balance-identity:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "balance-identity",
+                  "pass": true,
+                  "detail": "actif 3769174 vs passif 3769174"
+                }
+              ]
+            },
+            {
+              "id": "SGBC-share-capital-2025",
+              "concept": "share_capital",
+              "value": 20004,
+              "priorYear": 20004,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SGBC-dps-gross-proposed-2025",
+              "concept": "dividend_per_share_gross_proposed",
+              "value": 2606,
+              "priorYear": null,
+              "unit": "XOF/share",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 0.92,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            }
+          ],
+          "notEvaluated": []
+        }
+      ]
+    },
+    {
+      "ticker": "SHEC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 10437080,
+      "records": []
+    },
+    {
+      "ticker": "SIBC",
+      "tier": "core",
+      "name": null,
+      "medianDailyTradedValueXOF": 82124280,
+      "records": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "SIBC-FY2025-FR",
+          "provenance": {
+            "url": "https://www.brvm.org/sites/default/files/20260421_-_rapport_dactivites_annuel_et_etats_financiers_-_exercice_2025_-_sib_ci.pdf",
+            "sha256": "877fa7697106112ec65f6740bdf413604ea8cec67666344b54371e14aabc762e",
+            "publishedAt": "2026-04-21",
+            "acquiredAt": "2026-12-07"
+          },
+          "extraction": {
+            "found": 9,
+            "total": 9,
+            "rate": "100%",
+            "date": "2026-12-07"
+          },
+          "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)",
+          "values": [
+            {
+              "id": "SIBC-revenue-2025",
+              "concept": "revenue",
+              "value": 108663,
+              "priorYear": 102763,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 6
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SIBC-operating-result-2025",
+              "concept": "operating_result",
+              "value": 63095,
+              "priorYear": 57440,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 6
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SIBC-profit-before-tax-2025",
+              "concept": "profit_before_tax",
+              "value": 62988,
+              "priorYear": 57468,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 6
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SIBC-tax-2025",
+              "concept": "income_tax",
+              "value": -7365,
+              "priorYear": -7234,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 6
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SIBC-net-income-2025",
+              "concept": "net_income",
+              "value": 55623,
+              "priorYear": 50234,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 6
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SIBC-equity-total-2025",
+              "concept": "equity_total",
+              "value": 204765,
+              "priorYear": 187136,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 5
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SIBC-total-assets-2025",
+              "concept": "total_assets",
+              "value": 1881733,
+              "priorYear": 1685249,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 5
+              },
+              "confidence": {
+                "score": 0.98,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "balance-identity:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "balance-identity",
+                  "pass": true,
+                  "detail": "actif 1881733 vs passif 1881733"
+                }
+              ]
+            },
+            {
+              "id": "SIBC-share-capital-2025",
+              "concept": "share_capital",
+              "value": 20000,
+              "priorYear": 20000,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 5
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SIBC-dps-gross-proposed-2025",
+              "concept": "dividend_per_share_gross_proposed",
+              "value": 425,
+              "priorYear": null,
+              "unit": "XOF/share",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 4
+              },
+              "confidence": {
+                "score": 0.9,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            }
+          ],
+          "notEvaluated": []
+        }
+      ]
+    },
+    {
+      "ticker": "SICC",
+      "tier": "inactive",
+      "name": null,
+      "medianDailyTradedValueXOF": 526690,
+      "records": []
+    },
+    {
+      "ticker": "SIVC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 6050300,
+      "records": []
+    },
+    {
+      "ticker": "SLBC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 17565275,
+      "records": [
+        {
+          "year": 2024,
+          "periodEnd": "2024-12-31",
+          "document": "SLBC-FY2024-FR",
+          "provenance": {
+            "url": "https://www.brvm.org/sites/default/files/20250502_-_etats_financiers_-_exercice_2024_-_solibra_ci.pdf",
+            "sha256": "3c9b07649374a35a5e9bc45173accbfb24ea7872a4dfbd5cdb8802e019bbb411",
+            "publishedAt": "2025-05-02",
+            "acquiredAt": "2026-12-07"
+          },
+          "extraction": {
+            "found": 6,
+            "total": 8,
+            "rate": "75%",
+            "date": "2026-12-07"
+          },
+          "verification": {
+            "status": "human_verified",
+            "date": "2026-12-07",
+            "verifier": "propriétaire",
+            "method": "revue des 6 valeurs contre le PDF original (brvm.org), page 1 — toutes conformes"
+          },
+          "values": [
+            {
+              "id": "SLBC-revenue-2024",
+              "concept": "revenue",
+              "value": 309722,
+              "priorYear": 311395,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SLBC-operating-result-2024",
+              "concept": "operating_result",
+              "value": 34735,
+              "priorYear": 16807,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SLBC-tax-2024",
+              "concept": "income_tax",
+              "value": 8143,
+              "priorYear": 3750,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SLBC-net-income-2024",
+              "concept": "net_income",
+              "value": 21472,
+              "priorYear": 15078,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.98,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SLBC-equity-total-2024",
+              "concept": "equity_total",
+              "value": 169443,
+              "priorYear": 152909,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SLBC-total-assets-2024",
+              "concept": "total_assets",
+              "value": 307546,
+              "priorYear": 327698,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.98,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "balance-identity:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "balance-identity",
+                  "pass": true,
+                  "detail": "actif 307546 vs passif 307546"
+                }
+              ]
+            }
+          ],
+          "notEvaluated": [
+            {
+              "id": "SLBC-eps-basic-2024",
+              "concept": "earnings_per_share_basic",
+              "status": "non évalué",
+              "reason": "libellé 'earnings_per_share_basic' absent des états du document"
+            },
+            {
+              "id": "SLBC-dps-gross-proposed-2024",
+              "concept": "dividend_per_share_gross_proposed",
+              "status": "non évalué",
+              "reason": "libellé 'dividend_per_share_gross_proposed' absent des états du document"
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "SLBC-FY2025-FR",
+          "provenance": {
+            "url": "https://www.brvm.org/sites/default/files/20260519_-_etats_financiers_-_exercice_2025_-_solibra_ci.pdf",
+            "sha256": "f264816485f8e3dcb258dfb10b815691dce8a17b12a6d168edc8e0602d35ee32",
+            "publishedAt": "2026-05-19",
+            "acquiredAt": "2026-12-06"
+          },
+          "extraction": {
+            "found": 6,
+            "total": 8,
+            "rate": "75%",
+            "date": "2026-12-07"
+          },
+          "verification": {
+            "status": "human_verified",
+            "date": "2026-12-06",
+            "verifier": "propriétaire",
+            "method": "revue des 6 valeurs contre le PDF original (brvm.org), page 1 — toutes conformes"
+          },
+          "values": [
+            {
+              "id": "SLBC-revenue-2025",
+              "concept": "revenue",
+              "value": 378123,
+              "priorYear": 309722,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SLBC-operating-result-2025",
+              "concept": "operating_result",
+              "value": 65165,
+              "priorYear": 34735,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SLBC-tax-2025",
+              "concept": "income_tax",
+              "value": 16188,
+              "priorYear": 8143,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SLBC-net-income-2025",
+              "concept": "net_income",
+              "value": 45781,
+              "priorYear": 21472,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SLBC-equity-total-2025",
+              "concept": "equity_total",
+              "value": 195142,
+              "priorYear": 169443,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SLBC-total-assets-2025",
+              "concept": "total_assets",
+              "value": 339517,
+              "priorYear": 307546,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "balance-identity:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "balance-identity",
+                  "pass": true,
+                  "detail": "actif 339517 vs passif 339517"
+                }
+              ]
+            }
+          ],
+          "notEvaluated": [
+            {
+              "id": "SLBC-eps-basic-2025",
+              "concept": "earnings_per_share_basic",
+              "status": "non évalué",
+              "reason": "libellé 'earnings_per_share_basic' absent des états du document"
+            },
+            {
+              "id": "SLBC-dps-gross-proposed-2025",
+              "concept": "dividend_per_share_gross_proposed",
+              "status": "non évalué",
+              "reason": "libellé 'dividend_per_share_gross_proposed' absent des états du document"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ticker": "SMBC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 14652000,
+      "records": []
+    },
+    {
+      "ticker": "SNTS",
+      "tier": "core",
+      "name": "Sonatel (Sénégal) — vérifié via sonatel.sn et les états financiers SNTS-FY2025-FR",
+      "medianDailyTradedValueXOF": 809174000,
+      "records": [
+        {
+          "year": 2024,
+          "periodEnd": "2024-12-31",
+          "document": "SNTS-FY2024-FR",
+          "provenance": {
+            "url": "https://www.brvm.org/sites/default/files/20250221_-_etats_financiers_-_exercice_2024_-_sonatel_sn.pdf",
+            "sha256": "105c1756580297199e82fb2dbfd8942644049e1e90dd6df51d2a37dd855e794e",
+            "publishedAt": "2025-02-21",
+            "acquiredAt": "2026-12-07"
+          },
+          "extraction": {
+            "found": 8,
+            "total": 10,
+            "rate": "80%",
+            "date": "2026-12-07"
+          },
+          "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)",
+          "values": [
+            {
+              "id": "SNTS-revenue-2024",
+              "concept": "revenue",
+              "value": 1776443,
+              "priorYear": 1620701,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 25
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SNTS-operating-result-2024",
+              "concept": "operating_result",
+              "value": 619524,
+              "priorYear": 515709,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 25
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SNTS-net-income-consolidated-2024",
+              "concept": "net_income_consolidated",
+              "value": 393662,
+              "priorYear": 331748,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 26
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SNTS-net-income-parent-2024",
+              "concept": "net_income_parent",
+              "value": 328750,
+              "priorYear": 279448,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 25
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SNTS-equity-total-2024",
+              "concept": "equity_total",
+              "value": 1274638,
+              "priorYear": 1065724,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 28
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SNTS-equity-parent-2024",
+              "concept": "equity_parent",
+              "value": 1050347,
+              "priorYear": 879511,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 28
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SNTS-total-assets-2024",
+              "concept": "total_assets",
+              "value": 3105287,
+              "priorYear": 2573858,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 28
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SNTS-share-capital-2024",
+              "concept": "share_capital",
+              "value": 50000,
+              "priorYear": 50000,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 28
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            }
+          ],
+          "notEvaluated": [
+            {
+              "id": "SNTS-eps-basic-2024",
+              "concept": "earnings_per_share_basic",
+              "status": "non évalué",
+              "reason": "libellé 'earnings_per_share_basic' absent des états du document"
+            },
+            {
+              "id": "SNTS-dps-gross-2024",
+              "concept": "dividend_per_share_gross_proposed",
+              "status": "non évalué",
+              "reason": "libellé 'dividend_per_share_gross_proposed' absent des états du document"
+            }
+          ]
+        },
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "SNTS-FY2025-FR",
+          "provenance": {
+            "url": "https://sonatel.sn/wp-content/uploads/2026/03/BRVM-FY-2025-FR-VF.pdf",
+            "sha256": "7adcc2719664c8a1c2294e991fb568b1f23b9fffe0ca7afdb98496cf863306ca",
+            "publishedAt": "2026-02-16",
+            "acquiredAt": "2026-12-06"
+          },
+          "extraction": {
+            "found": 11,
+            "total": 11,
+            "rate": "100%",
+            "date": "2026-12-06"
+          },
+          "verification": {
+            "status": "human_verified",
+            "date": "2026-12-06",
+            "verifier": "propriétaire",
+            "method": "revue des 11 valeurs contre le PDF original (sonatel.sn), pages 20/23/27 — toutes conformes"
+          },
+          "values": [
+            {
+              "id": "SNTS-revenue-2025",
+              "concept": "revenue",
+              "value": 1923122,
+              "priorYear": 1776443,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 20
+              },
+              "confidence": null,
+              "checks": null
+            },
+            {
+              "id": "SNTS-operating-result-2025",
+              "concept": "operating_result",
+              "value": 669792,
+              "priorYear": 619523,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 20
+              },
+              "confidence": null,
+              "checks": null
+            },
+            {
+              "id": "SNTS-net-income-consolidated-2025",
+              "concept": "net_income_consolidated",
+              "value": 413588,
+              "priorYear": 393662,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 20
+              },
+              "confidence": null,
+              "checks": null
+            },
+            {
+              "id": "SNTS-net-income-parent-2025",
+              "concept": "net_income_parent",
+              "value": 341963,
+              "priorYear": 328750,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 20
+              },
+              "confidence": null,
+              "checks": null
+            },
+            {
+              "id": "SNTS-eps-basic-2025",
+              "concept": "earnings_per_share_basic",
+              "value": 3420,
+              "priorYear": 3288,
+              "unit": "XOF/share",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 20
+              },
+              "confidence": null,
+              "checks": null
+            },
+            {
+              "id": "SNTS-equity-total-2025",
+              "concept": "equity_total",
+              "value": 1399263,
+              "priorYear": 1274638,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 23
+              },
+              "confidence": null,
+              "checks": null
+            },
+            {
+              "id": "SNTS-equity-parent-2025",
+              "concept": "equity_parent",
+              "value": 1160715,
+              "priorYear": 1050347,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 23
+              },
+              "confidence": null,
+              "checks": null
+            },
+            {
+              "id": "SNTS-total-assets-2025",
+              "concept": "total_assets",
+              "value": 3270175,
+              "priorYear": 3105287,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 23
+              },
+              "confidence": null,
+              "checks": null
+            },
+            {
+              "id": "SNTS-capital-2025",
+              "concept": "share_capital",
+              "value": 50000,
+              "priorYear": 50000,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 23
+              },
+              "confidence": null,
+              "checks": null
+            },
+            {
+              "id": "SNTS-dps-gross-proposed-2025",
+              "concept": "dividend_per_share_gross_proposed",
+              "value": 1933,
+              "priorYear": null,
+              "unit": "XOF/share",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 27
+              },
+              "confidence": null,
+              "checks": null
+            },
+            {
+              "id": "SNTS-dps-net-proposed-2025",
+              "concept": "dividend_per_share_net_proposed",
+              "value": 1740,
+              "priorYear": null,
+              "unit": "XOF/share",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 27
+              },
+              "confidence": null,
+              "checks": null
+            }
+          ],
+          "notEvaluated": []
+        }
+      ]
+    },
+    {
+      "ticker": "SOGC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 15096900,
+      "records": []
+    },
+    {
+      "ticker": "SPHC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 27144400,
+      "records": []
+    },
+    {
+      "ticker": "STAC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 9164390,
+      "records": []
+    },
+    {
+      "ticker": "STBC",
+      "tier": "core",
+      "name": null,
+      "medianDailyTradedValueXOF": 55909035,
+      "records": [
+        {
+          "year": 2025,
+          "periodEnd": "2025-12-31",
+          "document": "STBC-FY2025-FR",
+          "provenance": {
+            "url": "https://www.brvm.org/sites/default/files/20260625_-_etats_financiers_-_exercice_2025_-_sitab_ci_annule_et_remplace_le_precedent.pdf",
+            "sha256": "df0248b0d087995af7b6fc0cf82aa228263d84f22ebe18923916fde6752f7be8",
+            "publishedAt": "2026-06-25",
+            "acquiredAt": "2026-12-07"
+          },
+          "extraction": {
+            "found": 8,
+            "total": 8,
+            "rate": "100%",
+            "date": "2026-12-07"
+          },
+          "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)",
+          "values": [
+            {
+              "id": "STBC-revenue-2025",
+              "concept": "revenue",
+              "value": 268020013096,
+              "priorYear": 213794216965,
+              "unit": "XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "STBC-operating-result-2025",
+              "concept": "operating_result",
+              "value": 45935264330,
+              "priorYear": 57068888519,
+              "unit": "XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "STBC-tax-2025",
+              "concept": "income_tax",
+              "value": -14188156713,
+              "priorYear": -14466495513,
+              "unit": "XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "STBC-net-income-2025",
+              "concept": "net_income",
+              "value": 36463616375,
+              "priorYear": 44173762491,
+              "unit": "XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "STBC-dps-2025",
+              "concept": "dps",
+              "value": 1940,
+              "priorYear": null,
+              "unit": "XOF/share",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.9,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "STBC-total-assets-2025",
+              "concept": "total_assets",
+              "value": 75047177792,
+              "priorYear": 94925572191,
+              "unit": "XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "balance-identity:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "balance-identity",
+                  "pass": true,
+                  "detail": "actif 75047177792 vs passif 75047177792"
+                }
+              ]
+            },
+            {
+              "id": "STBC-total-liabilities-2025",
+              "concept": "total_liabilities",
+              "value": 75047177792,
+              "priorYear": 94925572191,
+              "unit": "XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "STBC-share-capital-2025",
+              "concept": "share_capital",
+              "value": 4488750000,
+              "priorYear": 4488750000,
+              "unit": "XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            }
+          ],
+          "notEvaluated": []
+        }
+      ]
+    },
+    {
+      "ticker": "SVOC",
+      "tier": "inactive",
+      "name": null,
+      "medianDailyTradedValueXOF": 29000,
+      "records": []
+    },
+    {
+      "ticker": "TTLC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 14160360,
+      "records": []
+    },
+    {
+      "ticker": "TTLS",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 8332950,
+      "records": []
+    },
+    {
+      "ticker": "UNLC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 754000,
+      "records": []
+    },
+    {
+      "ticker": "UNXC",
+      "tier": "watch",
+      "name": null,
+      "medianDailyTradedValueXOF": 20245680,
+      "records": []
+    }
+  ]
+}

@@ -143,6 +143,12 @@
   how: "GitHub Actions — .github/workflows/ci.yml"
   status: executed-passed
 
+- id: TEST-SITE-001
+  requirement: REQ-COV-001
+  what: "Données réelles dans le site (audit P1) : transform statique pipeline/build_dataset.py (ADR-001) — 49 companies du référentiel, 14 avec extractions, 17 exercices, 149 valeurs, 8 non évalués → site/src/data/dataset.json committé ; logique pure engines/src/dataset.ts : toDataRecord (unité → devise USD/XOF, source officielle avec URL et dates de provenance), qualifyStatement (D1 ADR-002 appliquée aux extractions réelles à l'affichage), coverage (taux d'extraction, confiance high, vérifiés humains, non évalués) — 7 tests vitest. Vues : KPIs de couverture, liste des émetteurs avec tier et taux, détail par exercice (valeurs, N-1, confiance, contrôles en échec, qualification D1, page source, lien document officiel, badge vérifié humain/réserve agent), non évalués listés avec raison — jamais devinés."
+  how: "python3 pipeline/build_dataset.py ; npm run typecheck, npm test (54/54), npm run build ; vitest engines/tests/dataset.test.ts. La qualification D1 s'exécute dans le navigateur sur chaque valeur affichée — aucune donnée non qualifiée n'est présentée comme analysable."
+  status: executed-passed
+
 - id: TEST-UX-001
   requirement: REQ-UX-001
   what: "Command Center : états vides explicites, aucune métrique inventée."
