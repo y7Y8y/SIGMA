@@ -180,7 +180,7 @@ function CompanyDetail({ company }: { company: DatasetCompany }) {
             </thead>
             <tbody>
               {record.values.map((v) => {
-                const failed = v.checks.filter((c) => !c.pass);
+                const failed = v.checks?.filter((c) => !c.pass) ?? [];
                 return (
                   <tr key={v.id}>
                     <td>{v.concept}</td>
@@ -188,7 +188,7 @@ function CompanyDetail({ company }: { company: DatasetCompany }) {
                     <td className="num">{v.priorYear !== undefined ? fmt(v.priorYear) : "—"}</td>
                     <td>{v.unit}</td>
                     <td>
-                      {v.confidence.level} ({v.confidence.score})
+                      {v.confidence ? `${v.confidence.level} (${v.confidence.score})` : "—"}
                       {failed.length > 0 ? (
                         <span className="checks-failed" title={failed.map((c) => `${c.id} : ${c.detail}`).join(" ; ")}>
                           {" "}

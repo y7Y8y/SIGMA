@@ -107,6 +107,20 @@ describe("dataset (P1 — données réelles dans le site)", () => {
     expect(c.extractionRate).toBeCloseTo(19 / 21);
   });
 
+  it("tolère une valeur d'ancien format sans confiance ni checks : pas de crash, pas de confiance haute", () => {
+    const legacy: Partial<StatementValue> = {
+      id: "SNTS-revenue-2025",
+      concept: "revenue",
+      value: 306786,
+      unit: "M XOF",
+    };
+    const rec = record({ values: [legacy as StatementValue, value()] });
+    const c = coverage({ generatedAt: "2026-12-07", companies: [company({ records: [rec] })] });
+    expect(c.values).toBe(2);
+    expect(c.highConfidence).toBe(1);
+    expect(c.nonEvaluated).toBe(0);
+  });
+
   it("distingue vérification humaine et réserve agent_extracted", () => {
     expect(isHumanVerified({ status: "human_verified" })).toBe(true);
     expect(isHumanVerified("agent_extracted — réserve")).toBe(false);
