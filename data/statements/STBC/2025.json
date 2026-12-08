@@ -1,0 +1,224 @@
+{
+  "company": "STBC",
+  "year": 2025,
+  "period": {
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "type": "FY"
+  },
+  "document": "STBC-FY2025-FR",
+  "extraction": {
+    "tool": "pipeline/geometry.py",
+    "engine": "geometry (pymupdf/pdfplumber) + exercices par tokens d'années + décimales à virgule per-share + checks R1 + confiance",
+    "date": "2026-12-07",
+    "rate": "100%",
+    "found": 8,
+    "total": 8,
+    "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)"
+  },
+  "values": [
+    {
+      "id": "STBC-revenue-2025",
+      "concept": "revenue",
+      "value": 268020013096,
+      "unit": "XOF",
+      "priorYear": 213794216965,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "STBC-operating-result-2025",
+      "concept": "operating_result",
+      "value": 45935264330,
+      "unit": "XOF",
+      "priorYear": 57068888519,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "STBC-tax-2025",
+      "concept": "income_tax",
+      "value": -14188156713,
+      "unit": "XOF",
+      "priorYear": -14466495513,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "STBC-net-income-2025",
+      "concept": "net_income",
+      "value": 36463616375,
+      "unit": "XOF",
+      "priorYear": 44173762491,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "STBC-dps-2025",
+      "concept": "dps",
+      "value": 1940,
+      "unit": "XOF/share",
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 0.9,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "STBC-total-assets-2025",
+      "concept": "total_assets",
+      "value": 75047177792,
+      "unit": "XOF",
+      "priorYear": 94925572191,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "balance-identity:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "balance-identity",
+          "pass": true,
+          "detail": "actif 75047177792 vs passif 75047177792"
+        }
+      ]
+    },
+    {
+      "id": "STBC-total-liabilities-2025",
+      "concept": "total_liabilities",
+      "value": 75047177792,
+      "unit": "XOF",
+      "priorYear": 94925572191,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "STBC-share-capital-2025",
+      "concept": "share_capital",
+      "value": 4488750000,
+      "unit": "XOF",
+      "priorYear": 4488750000,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    }
+  ],
+  "notEvaluated": [],
+  "notes": [
+    "Convention de page : sourceRef.page = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document peut différer.",
+    "Valeur principale en millions FCFA (= M XOF) ; valueUsd en milliers $EU quand le document fournit les deux monnaies.",
+    "Exercices attribués aux colonnes par les tokens d'années de la page (ordre 2024|2025 ou 2025|2024 géré) ; repli sur la position des colonnes si aucune année détectée."
+  ]
+}

@@ -21,12 +21,12 @@ import pdfplumber
 
 ROOT = Path(__file__).resolve().parent.parent
 
-NUM_TOKEN = re.compile(r"^\(?\d[\d.,\s]*\)?$")
+NUM_TOKEN = re.compile(r"^[-(]?\d[\d.,\s]*\)?$")
 DECIMAL_COMMA = re.compile(r"^\(?\d{1,3},\d{1,2}\)?$")
 PURE_DIGITS = re.compile(r"^\d+$")
-INT_THOUSANDS = re.compile(r"^\(?(\d{1,3}(,\d{3})+|\d{4,})\)?$")
-DECIMAL = re.compile(r"^\(?(\d+)\.(\d{1,2})\)?$")
-PARTIAL_THOUSANDS = re.compile(r"^\(?\d{1,3}( \d{3})*$")
+INT_THOUSANDS = re.compile(r"^[-(]?(\d{1,3}(,\d{3})+|\d{4,})\)?$")
+DECIMAL = re.compile(r"^[-(]?(\d+)\.(\d{1,2})\)?$")
+PARTIAL_THOUSANDS = re.compile(r"^[-(]?\d{1,3}( \d{3})*$")
 DIGIT_GROUP = re.compile(r"^\d{3}\)?$")
 UNIT_WORDS = {"milliers", "millions"}
 CURRENCY_WORDS = {"$EU", "FCFA", "FCFA)"}
@@ -39,15 +39,19 @@ class ParseError(ValueError):
 
 def parse_number(token: str, comma_decimal: bool = False) -> float:
     s = token.strip()
-    negative = s.startswith("(") or s.endswith(")")
-    body = s.strip("()")
+    negative = s.startswith(("-", "(")) or s.endswith(")")
+    body = s.strip("()-")
     digits = re.sub(r"[^\d.]", "", body)
     if comma_decimal and re.fullmatch(r"\d{1,3},\d{3}", body):
+        value = float(body.replace(",", "."))
+    elif comma_decimal and re.fullmatch(r"\d+,\d{1,2}", body):
         value = float(body.replace(",", "."))
     elif DECIMAL_COMMA.match(body):
         value = float(body.replace(",", "."))
     elif INT_THOUSANDS.match(body) or (digits.isdigit() and "." not in digits and "," not in body):
         value = float(int(digits.replace(".", "")))
+    elif re.fullmatch(r"\d{1,3}(\.\d{3})+", body):
+        value = float(body.replace(".", ""))
     elif DECIMAL.match(body):
         value = float(body.replace(",", ""))
     else:
@@ -62,6 +66,52 @@ def usable_number(token: str) -> bool:
         return False
     digits = re.sub(r"\D", "", token)
     return len(digits) >= 3
+
+
+HEADER_YEAR = re.compile(r"^(?:dec|d[ée]c|31[./]12)[.\-/]*(\d{4}|\d{2})$", re.IGNORECASE)
+NOTE_REF = re.compile(r"^\d{1,2}(\.\d{1,2}){2,}$")  # références de notes (10.1.1) — jamais des montants
+MONTH_TOKEN = re.compile(r"^(?:janv?|f[eé]v|fv|mar?s|avr|mai|juin|juil|ao[uû]t|sep?t?|oct|nov|d[eé]c)$", re.IGNORECASE)
+AMOUNT_PER_ACTION = re.compile(r"(\d[\d\s.]*)\s*(?:FCFA|XOF)\s+par\s+action", re.IGNORECASE)
+
+
+def year_words_of(words: list[dict]) -> list[dict]:
+    """Tokens d'années : années seules (2025), en-têtes de colonnes du type
+    « déc-24 », « Dec.-25 » (millésimes sur deux chiffres), « 31.12.2025 »,
+    et paires de millésimes coupées (« Déc | 202 | 4 » → 2024)."""
+    out = [w for w in words if YEAR_TOKEN.match(w["text"])]
+    for w in words:
+        m = HEADER_YEAR.match(w["text"])
+        if m:
+            yy = m.group(1)
+            out.append({"text": yy if len(yy) == 4 else f"20{yy}", "x0": w["x0"], "x1": w["x1"]})
+    rows: list[list[dict]] = []
+    for w in sorted(words, key=lambda w: (w["top"], w["x0"])):
+        if rows and abs(rows[-1][0]["top"] - w["top"]) <= 2:
+            rows[-1].append(w)
+        else:
+            rows.append([w])
+    for row in rows:
+        run: list[dict] = []
+        anchor = False  # millésime coupé : accepté seulement ancré à un mois (« Déc | 202 | 4 »)
+        row_prev: dict | None = None
+        for w in row:
+            if PURE_DIGITS.match(w["text"]) and (not run or w["x0"] - run[-1]["x1"] <= 8):
+                if not run and row_prev is not None and MONTH_TOKEN.match(row_prev["text"]) and w["x0"] - row_prev["x1"] <= 30:
+                    anchor = True
+                run.append(w)
+            else:
+                if len(run) >= 2 and anchor:
+                    concat = "".join(x["text"] for x in run)
+                    if YEAR_TOKEN.match(concat):
+                        out.append({"text": concat, "x0": run[0]["x0"], "x1": run[-1]["x1"]})
+                run = [w] if PURE_DIGITS.match(w["text"]) else []
+                anchor = False
+            row_prev = w
+        if len(run) >= 2 and anchor:
+            concat = "".join(x["text"] for x in run)
+            if YEAR_TOKEN.match(concat):
+                out.append({"text": concat, "x0": run[0]["x0"], "x1": run[-1]["x1"]})
+    return out
 
 
 @dataclass
@@ -81,6 +131,9 @@ class ConceptSpec:
     unit_usd: str | None = None
     kind: str = "statement"  # statement | eps
     check_only: bool = False
+    min_cx: float | None = None  # région horizontale (tables jumelles côte à côte)
+    use_minors: bool = False  # inclure les décimales < 3 chiffres (montants en milliards : 6,0)
+    sign: int = 1  # -1 : charge imprimée positive dans le document, concept signé négatif (impôts)
 
 
 @dataclass
@@ -111,16 +164,27 @@ def _extend_partial(prev_text: str, next_text: str) -> bool:
 
 
 def merge_number_tokens(words: list[dict]) -> list[dict]:
-    """Repare les nombres coupes par l'extracteur : premier chiffre isole, ou milliers separees par une espace."""
+    """Repare les nombres coupes par l'extracteur : premier chiffre isole, milliers separees
+    par une espace, ou signe moins detache a gauche du montant (convention SYSCOHADA)."""
     merged = []
     for w in sorted(words, key=lambda w: w["x0"]):
         if merged:
             prev = merged[-1]
             gap = w["x0"] - prev["x1"]
-            if gap < 6 and _extend_partial(prev["text"], w["text"]):
+            if gap < 40 and prev["text"] == "-" and NUM_TOKEN.match(w["text"]):
+                prev["text"] = "-" + w["text"]
+                prev["x0"], prev["x1"] = w["x0"], w["x1"]
+                continue
+            fragment = (
+                prev.get("frag", False)
+                and PURE_DIGITS.match(prev["text"])
+                and PURE_DIGITS.match(w["text"])
+            )  # suite d'un montant déjà réparé (« 2 05 4 491 ») — jamais un début de fusion (n° de téléphone)
+            if gap < 6 and (_extend_partial(prev["text"], w["text"]) or fragment):
                 sep = " " if PARTIAL_THOUSANDS.match(prev["text"]) and DIGIT_GROUP.match(w["text"]) else ""
                 prev["text"] = prev["text"] + sep + w["text"]
                 prev["x1"] = w["x1"]
+                prev["frag"] = True
                 continue
         merged.append(dict(w))
     return merged
@@ -139,7 +203,7 @@ def build_lines(words: list[dict], tol: float = 2.5) -> list[Line]:
         ws = merge_number_tokens(sorted(rows[top], key=lambda w: w["x0"]))
         nums, minors, label_words = [], [], []
         for w in ws:
-            if NUM_TOKEN.match(w["text"]) and usable_number(w["text"]):
+            if NUM_TOKEN.match(w["text"]) and usable_number(w["text"]) and not NOTE_REF.match(w["text"]):
                 nums.append({"token": w["text"], "x0": w["x0"], "x1": w["x1"], "cx": (w["x0"] + w["x1"]) / 2})
             elif NUM_TOKEN.match(w["text"]) and DECIMAL_COMMA.match(w["text"]):
                 minors.append({"token": w["text"], "x0": w["x0"], "x1": w["x1"], "cx": (w["x0"] + w["x1"]) / 2})
@@ -156,18 +220,16 @@ def detect_columns(page: PageGeometry) -> None:
         return
     currency_words = [w for w in page.header_words if w["text"] in CURRENCY_WORDS]
     unit_words = [w for w in page.header_words if w["text"] in UNIT_WORDS]
-    expected = len(currency_words)
-    if expected >= 2 and len(xs) >= expected:
-        gaps = [(xs[i + 1] - xs[i], i) for i in range(len(xs) - 1)]
-        splits = sorted(i for g, i in sorted(gaps, reverse=True)[: expected - 1])
-        bounds = [float("-inf")] + [(xs[i] + xs[i + 1]) / 2 for i in splits] + [float("inf")]
-    else:
-        median_gap = statistics.median((b - a for a, b in zip(xs, xs[1:]))) or 1.0
-        bounds = [float("-inf")]
-        for a, b in zip(xs, xs[1:]):
-            if b - a > max(median_gap * 6, 40):
-                bounds.append((a + b) / 2)
-        bounds.append(float("inf"))
+    # Découpage par écarts entre centres de nombres : les captions de devise
+    # d'en-tête (ex. « ...de FCFA » répétées dans des titres CIEC p.3 ou
+    # empilées SIBC) ne fiabilisent pas un compte de colonnes — la branche qui
+    # s'en servait produisait des fusions de colonnes 2025/2024.
+    median_gap = statistics.median((b - a for a, b in zip(xs, xs[1:]))) or 1.0
+    bounds = [float("-inf")]
+    for a, b in zip(xs, xs[1:]):
+        if b - a > max(median_gap * 6, 20):
+            bounds.append((a + b) / 2)
+    bounds.append(float("inf"))
     for lo, hi in zip(bounds, bounds[1:]):
         members = [x for x in xs if lo <= x < hi]
         if not members:
@@ -226,22 +288,45 @@ def find_concept(page: PageGeometry, spec: ConceptSpec) -> dict | None:
     for line in page.lines:
         if not rx.search(line.label):
             continue
-        nums = sorted(line.numbers + line.minor_numbers, key=lambda n: n["cx"]) if per_share else line.numbers
+        nums = (
+            sorted(line.numbers + line.minor_numbers, key=lambda n: n["cx"])
+            if per_share or spec.use_minors
+            else line.numbers
+        )
+        if spec.min_cx is not None:
+            nums = [n for n in nums if n["cx"] >= spec.min_cx]
         if per_share and not re.search(r"par action|per share", line.label, re.IGNORECASE):
             continue
-        if len(nums) < 2:
+        if len(nums) < (1 if per_share else 2):
+            if per_share and not nums:
+                m = AMOUNT_PER_ACTION.search(line.label)
+                if m:
+                    token = re.sub(r"\D", "", m.group(1))
+                    try:
+                        parse_number(token)
+                    except ParseError:
+                        token = None
+                    if token:
+                        candidate = {"line": line, "cols": {0: [{"token": token, "cx": 0.0}]}, "margin": 999.0}
+                        if best is None or candidate["margin"] < best["margin"]:
+                            best = candidate
             continue
-        cols: dict[int, list[dict]] = {}
-        for n in nums:
-            cols.setdefault(column_index(page, n), []).append(n)
-        if len(cols) < 2:
-            continue
-        margin = max(
-            (abs(page.columns[i]["cx"] - n["cx"]) for i, ns in cols.items() for n in ns),
-            default=999.0,
-        )
-        candidate = {"line": line, "cols": cols, "margin": margin}
-        if best is None or margin < best["margin"]:
+        if per_share and not page.columns:
+            if len(nums) != 1:
+                continue
+            candidate = {"line": line, "cols": {0: nums}, "margin": 999.0}
+        else:
+            cols: dict[int, list[dict]] = {}
+            for n in nums:
+                cols.setdefault(column_index(page, n), []).append(n)
+            if len(cols) < (1 if per_share else 2):
+                continue
+            margin = max(
+                (abs(page.columns[i]["cx"] - n["cx"]) for i, ns in cols.items() for n in ns),
+                default=999.0,
+            )
+            candidate = {"line": line, "cols": cols, "margin": margin}
+        if best is None or candidate["margin"] < best["margin"]:
             best = candidate
     return best
 
@@ -253,10 +338,13 @@ def value_from(candidate: dict, page: PageGeometry, spec: ConceptSpec) -> dict:
     xof_cols = [i for i, c in enumerate(page.columns) if c["currency"] == "XOF"]
     usd_cols = [i for i, c in enumerate(page.columns) if c["currency"] == "USD"]
     cur_year, prior_year = year_pair(page)
-    comma_decimal = spec.kind == "eps" and page.comma_is_decimal
+    comma_decimal = page.comma_is_decimal
 
     def pick(col_ids, year, side):
         if year is not None:
+            for i in sorted(col_ids):
+                if page.years.get(i) == year and i in cols:
+                    return i
             for i in sorted(col_ids):
                 if page.years.get(i) == year:
                     return i
@@ -294,6 +382,10 @@ def value_from(candidate: dict, page: PageGeometry, spec: ConceptSpec) -> dict:
         if usd_prior is not None and usd_prior in cols:
             usd_p = parse_number(sorted(cols[usd_prior], key=lambda n: n["cx"])[0]["token"], comma_decimal=comma_decimal)
             out["priorYearUsd"] = int(usd_p) if float(usd_p).is_integer() else usd_p
+    if spec.sign == -1:
+        for k in ("value", "priorYear", "valueUsd", "priorYearUsd"):
+            if out.get(k) is not None:
+                out[k] = -out[k]
     return out
 
 
@@ -307,14 +399,26 @@ def rate_check(spec: ConceptSpec, vals: dict) -> dict | None:
 
 def label_unique_check(page: PageGeometry, spec: ConceptSpec) -> dict:
     per_share = "/share" in spec.unit
+    min_nums = 1 if per_share else 2
 
     def line_numbers(l: Line) -> list[dict]:
-        return sorted(l.numbers + l.minor_numbers, key=lambda n: n["cx"]) if per_share else l.numbers
+        return (
+            sorted(l.numbers + l.minor_numbers, key=lambda n: n["cx"])
+            if per_share or spec.use_minors
+            else l.numbers
+        )
 
-    hits = sum(
-        1 for l in page.lines
-        if len(line_numbers(l)) >= 2 and re.search(spec.label_pattern, l.label, re.IGNORECASE)
-    )
+    candidates = [
+        l for l in page.lines
+        if len(line_numbers(l)) >= min_nums and re.search(spec.label_pattern, l.label, re.IGNORECASE)
+        or (per_share and AMOUNT_PER_ACTION.search(l.label) and re.search(spec.label_pattern, l.label, re.IGNORECASE))
+    ]
+    hits = len(candidates)
+    if hits > 1:
+        signatures = {tuple(n["token"] for n in line_numbers(l)) for l in candidates}
+        if len(signatures) == 1:
+            return {"id": "label-unique", "pass": True,
+                    "detail": f"{hits} lignes candidates, valeurs identiques (ex. actif/passif)"}
     return {"id": "label-unique", "pass": hits == 1, "detail": f"{hits} ligne(s) candidate(s) sur la page"}
 
 
@@ -340,6 +444,9 @@ def identity_checks(results_by_concept: dict[str, dict]) -> dict[str, list[dict]
             ok, detail = True, f"actif {ta} vs passif {tl}"
         elif eq is not None and ta == tl + eq:
             ok, detail = True, f"actif {ta} = passif {tl} + capitaux propres {eq}"
+        elif abs(ta - tl) <= 2:
+            ok = True
+            detail = f"actif {ta} vs passif {tl} (écart d'arrondi de {abs(ta - tl)} unité(s) dans le document source)"
         else:
             ok, detail = False, f"actif {ta} vs passif {tl} + capitaux propres {eq}"
         extra.setdefault("total_assets", []).append(
@@ -409,10 +516,188 @@ SNTS_SPECS = [
     ConceptSpec("SNTS-dps-gross", "dividend_per_share_gross_proposed", r"dividende", "XOF/share", kind="eps"),
 ]
 
-SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS}
+SGBC_SPECS = [
+    ConceptSpec("SGBC-revenue", "revenue", r"produit net bancaire", "M XOF"),
+    ConceptSpec("SGBC-operating-result", "operating_result", r"r[ée]sultat d['’]exploitation", "M XOF"),
+    ConceptSpec("SGBC-profit-before-tax", "profit_before_tax", r"r[ée]sultat avant imp[ôo]t", "M XOF"),
+    ConceptSpec("SGBC-tax", "income_tax", r"imp[ôo]ts? sur les b[ée]n[ée]fices", "M XOF"),
+    ConceptSpec("SGBC-net-income", "net_income", r"r[ée]sultat net$", "M XOF"),
+    ConceptSpec("SGBC-equity-total", "equity_total", r"capitaux propres et ressources assimil[ée]es", "M XOF"),
+    ConceptSpec("SGBC-total-assets", "total_assets", r"^total\b", "M XOF"),
+    ConceptSpec("SGBC-total-liabilities", "total_liabilities", r"^total\b", "M XOF", check_only=True),
+    ConceptSpec("SGBC-share-capital", "share_capital", r"capital souscrit", "M XOF", min_cx=450),
+    ConceptSpec("SGBC-dps-gross-proposed", "dividend_per_share_gross_proposed", r"dividende brut par action", "XOF/share", kind="eps"),
+]
+
+BOAC_SPECS = [
+    ConceptSpec("BOAC-revenue", "revenue", r"produit net bancaire", "M XOF"),
+    ConceptSpec("BOAC-operating-result", "operating_result", r"r[ée]sultat d['’]exploitation", "M XOF"),
+    ConceptSpec("BOAC-profit-before-tax", "profit_before_tax", r"r[ée]sultat avant imp[ôo]t", "M XOF"),
+    ConceptSpec("BOAC-tax", "income_tax", r"imp[ôo]ts? sur les b[ée]n[ée]fices", "M XOF"),
+    ConceptSpec("BOAC-net-income", "net_income", r"r[ée]sultat net\b", "M XOF"),
+    ConceptSpec("BOAC-equity-total", "equity_total", r"capitaux propres et ressources assimil[ée]es", "M XOF"),
+    ConceptSpec("BOAC-total-assets", "total_assets", r"^total\b", "M XOF"),
+    ConceptSpec("BOAC-total-liabilities", "total_liabilities", r"^total\b", "M XOF", check_only=True),
+    ConceptSpec("BOAC-share-capital", "share_capital", r"capital souscrit", "M XOF"),
+]
+
+SIBC_SPECS = [
+    ConceptSpec("SIBC-revenue", "revenue", r"produit net bancaire", "M XOF"),
+    ConceptSpec("SIBC-operating-result", "operating_result", r"^(?!.*total).*r[ée]sultat d['’]exploitation", "M XOF"),
+    ConceptSpec("SIBC-profit-before-tax", "profit_before_tax", r"r[ée]sultat avant imp[ôo]t", "M XOF"),
+    ConceptSpec("SIBC-tax", "income_tax", r"imp[ôo]ts? sur les b[ée]n[ée]fices", "M XOF"),
+    ConceptSpec("SIBC-net-income", "net_income", r"r[ée]sultat net\b", "M XOF"),
+    ConceptSpec("SIBC-equity-total", "equity_total", r"capitaux propres et ressources assimil[ée]es", "M XOF"),
+    ConceptSpec("SIBC-total-assets", "total_assets", r"^total actif", "M XOF"),
+    ConceptSpec("SIBC-total-liabilities", "total_liabilities", r"^total passif", "M XOF", check_only=True),
+    ConceptSpec("SIBC-share-capital", "share_capital", r"capital souscrit", "M XOF"),
+    ConceptSpec("SIBC-dps-gross-proposed", "dividend_per_share_gross_proposed", r"dividende", "XOF/share", kind="eps"),
+]
+
+ORAC_SPECS = [
+    ConceptSpec("ORAC-revenue", "revenue", r"chiffre d['’]affaires", "Md XOF"),
+    ConceptSpec("ORAC-operating-result", "operating_result", r"r[ée]sultat d['’]exploitation", "Md XOF"),
+    ConceptSpec("ORAC-tax", "income_tax", r"imp[ôo]t sur les soci[ée]t[ée]s\s+\d+\.\d+", "Md XOF"),
+    ConceptSpec("ORAC-net-income-consolidated", "net_income_consolidated", r"r[ée]sultat net de l['’]ensemble consolid[ée]", "Md XOF"),
+    ConceptSpec("ORAC-net-income-parent", "net_income_parent", r"r[ée]sultat net attribuable aux propri[ée]taires de la maison m[èe]re", "Md XOF"),
+    ConceptSpec("ORAC-equity-parent", "equity_parent", r"capitaux propres attribuables aux propri[ée]taires de la soci[ée]t[ée] m[èe]re", "Md XOF"),
+    ConceptSpec("ORAC-equity-total", "equity_total", r"^total capitaux propres", "Md XOF"),
+    ConceptSpec("ORAC-total-assets", "total_assets", r"^total de l['’]actif(?!\s+(?:non\s+)?courant)", "Md XOF"),
+    ConceptSpec("ORAC-total-liabilities", "total_liabilities", r"^total du passif", "Md XOF", check_only=True),
+    ConceptSpec("ORAC-share-capital", "share_capital", r"^capital social", "Md XOF", use_minors=True),
+    ConceptSpec("ORAC-eps-basic", "earnings_per_share_basic", r"r[ée]sultat net par actions?", "XOF/share", kind="eps", min_cx=540),
+    ConceptSpec("ORAC-dps-gross-proposed", "dividend_per_share_gross_proposed", r"dividende brut par action", "XOF/share", kind="eps"),
+]
+
+BOAS_SPECS = [
+    ConceptSpec("BOAS-revenue", "revenue", r"produit\s*net\s*bancaire", "M XOF"),
+    ConceptSpec("BOAS-operating-result", "operating_result", r"r[ée]sultat\s*d['’]\s*exploitation", "M XOF"),
+    ConceptSpec("BOAS-profit-before-tax", "profit_before_tax", r"r[ée]sultat\s*avant\s*imp[ôo]t", "M XOF"),
+    ConceptSpec("BOAS-tax", "income_tax", r"imp[ôo]ts?\s*sur\s*les\s*b[ée]n[ée]fices", "M XOF", sign=-1),
+    ConceptSpec("BOAS-net-income", "net_income", r"r[ée]sultat\s*net\b", "M XOF"),
+    ConceptSpec("BOAS-equity-total", "equity_total", r"capitaux\s*propres\s+et\s*ressources\s+assimil[ée]es", "M XOF"),
+    ConceptSpec("BOAS-total-assets", "total_assets", r"total\s*de\s*l['’]\s*actif", "M XOF"),
+    ConceptSpec("BOAS-total-liabilities", "total_liabilities", r"total\s*du\s*passif", "M XOF", check_only=True),
+    ConceptSpec("BOAS-share-capital", "share_capital", r"capital\s*souscrit", "M XOF"),
+]
+
+NSBC_SPECS = [
+    ConceptSpec("NSBC-revenue", "revenue", r"produit\s*net\s*bancaire", "M XOF"),
+    ConceptSpec("NSBC-operating-result", "operating_result", r"r[ée]sultat\s*d['’]exploitation", "M XOF"),
+    ConceptSpec("NSBC-profit-before-tax", "profit_before_tax", r"r[ée]sultat\s*avant\s*imp[ôo]t", "M XOF"),
+    ConceptSpec("NSBC-tax", "income_tax", r"imp[ôo]ts?\s*sur\s*les\s*b[ée]n[ée]fices", "M XOF"),
+    ConceptSpec("NSBC-net-income", "net_income", r"r[ée]sultat\s*net\b", "M XOF"),
+    ConceptSpec("NSBC-equity-total", "equity_total", r"capitaux\s*propres\s+et\s*ressources\s+assimil[ée]es", "M XOF", min_cx=600),
+    ConceptSpec("NSBC-total-assets", "total_assets", r"total\s*de\s*l['’]\s*actif", "M XOF"),
+    ConceptSpec("NSBC-total-liabilities", "total_liabilities", r"total\s*passif", "M XOF", check_only=True),
+    ConceptSpec("NSBC-share-capital", "share_capital", r"capital\s*souscrit", "M XOF", min_cx=600),
+]
+
+SDSC_SPECS = [
+    ConceptSpec("SDSC-revenue", "revenue", r"chiffre\s*d['’]\s*affaires", "k XOF"),
+    ConceptSpec("SDSC-operating-result", "operating_result", r"r[ée]sultat\s*d['’]\s*exploitation", "k XOF"),
+    ConceptSpec("SDSC-tax", "income_tax", r"imp[ôo]ts?\s*sur\s*le\s*r[ée]sultat", "k XOF", sign=-1),
+    ConceptSpec("SDSC-net-income", "net_income", r"r[ée]sultat\s*net\b", "k XOF"),
+    ConceptSpec("SDSC-equity-total", "equity_total", r"situation\s*nette", "k XOF", min_cx=600),
+    ConceptSpec("SDSC-total-assets", "total_assets", r"^total\s+total$", "k XOF"),
+    ConceptSpec("SDSC-total-liabilities", "total_liabilities", r"^total\s+total$", "k XOF", check_only=True, min_cx=600),
+    ConceptSpec("SDSC-share-capital", "share_capital", r"incorporelles\s+capital\b", "k XOF", min_cx=600),
+]
+
+BICB_SPECS = [
+    ConceptSpec("BICB-revenue", "revenue", r"produit\s+net\s+bancaire", "M XOF"),
+    ConceptSpec("BICB-operating-result", "operating_result", r"r[ée]sultat\s+d['’]exploitation", "M XOF"),
+    ConceptSpec("BICB-profit-before-tax", "profit_before_tax", r"r[ée]sultat\s+avant\s+imp[oô]t", "M XOF"),
+    ConceptSpec("BICB-tax", "income_tax", r"imp[oô]ts?\s+sur\s+les\s+b[ée]n[ée]fices", "M XOF"),
+    ConceptSpec("BICB-net-income", "net_income", r"^r[ée]sultat\s+net$", "M XOF"),
+    ConceptSpec("BICB-eps", "eps", r"r[ée]sultat\s+net\s+par\s+action", "XOF/share", kind="eps"),
+    ConceptSpec("BICB-total-assets", "total_assets", r"^total\s+actif\b", "M XOF", min_cx=450),
+    ConceptSpec("BICB-total-liabilities", "total_liabilities", r"^total\s+passif$", "M XOF", min_cx=450),
+    ConceptSpec("BICB-equity-total", "equity_total", r"total\s+des\s+capitaux\s+propres", "M XOF", min_cx=450),
+    ConceptSpec("BICB-share-capital", "share_capital", r"^capital\s+social\b", "M XOF", min_cx=450),
+]
+
+ECOC_SPECS = [
+    ConceptSpec("ECOC-revenue", "revenue", r"produit\s+net\s+bancaire", "M XOF"),
+    ConceptSpec("ECOC-profit-before-tax", "profit_before_tax", r"r[ée]sultat\s+avant\s+imp[oô]t", "M XOF"),
+    ConceptSpec("ECOC-tax", "income_tax", r"imp[oô]ts?\s+(?:sur|dur)\s+les\s+b[ée]n[ée]fices", "M XOF"),
+    ConceptSpec("ECOC-net-income", "net_income", r"^r[ée]sultat\s+net$", "M XOF"),
+    ConceptSpec("ECOC-dps", "dps", r"dividende", "XOF/share", kind="eps"),
+    ConceptSpec("ECOC-total-assets", "total_assets", r"^total\s+de\s+l['’]actif\b", "M XOF"),
+    ConceptSpec("ECOC-total-liabilities", "total_liabilities", r"^total\s+du\s+passif\b", "M XOF"),
+    ConceptSpec("ECOC-equity-total", "equity_total", r"capitaux\s+propres\s+et\s+ressources\s+assimil[ée]es", "M XOF"),
+    ConceptSpec("ECOC-share-capital", "share_capital", r"^capital\s+souscrit\b", "M XOF"),
+]
+
+STBC_SPECS = [
+    ConceptSpec("STBC-revenue", "revenue", r"ventes\s+de\s+marchandises", "XOF"),
+    ConceptSpec("STBC-operating-result", "operating_result", r"r[ée]sultat\s+d['’]exploitation", "XOF"),
+    ConceptSpec("STBC-tax", "income_tax", r"imp[oô]ts\s+sur\s+le\s+r[ée]sultat", "XOF", sign=-1),
+    ConceptSpec("STBC-net-income", "net_income", r"^b[ée]n[ée]fice\s+net$", "XOF"),
+    ConceptSpec("STBC-dps", "dps", r"dividende\s+brut", "XOF/share", kind="eps"),
+    ConceptSpec("STBC-total-assets", "total_assets", r"total\s+actif", "XOF"),
+    ConceptSpec("STBC-total-liabilities", "total_liabilities", r"total\s+passif", "XOF"),
+    ConceptSpec("STBC-share-capital", "share_capital", r"\bcapital$", "XOF", min_cx=400),
+]
+
+CIEC_SPECS = [
+    ConceptSpec("CIEC-revenue", "revenue", r"^produits\s+des\s+activit[ée]s\s+ordinaires\b", "M XOF"),
+    ConceptSpec("CIEC-operating-result", "operating_result", r"^r[ée]sultat\s+op[ée]rationnel\s+\.", "M XOF"),
+    ConceptSpec("CIEC-profit-before-tax", "profit_before_tax", r"^r[ée]sultat\s+avant\s+imp[oô]t\b", "M XOF"),
+    ConceptSpec("CIEC-tax", "income_tax", r"^imp[oô]t\s+sur\s+les\s+b[ée]n[ée]fices\b", "M XOF"),
+    ConceptSpec("CIEC-net-income-consolidated", "net_income_consolidated", r"^r[ée]sultat\s+net\s+de\s+l['’]exercice\s+en\b", "M XOF"),
+    ConceptSpec("CIEC-net-income-parent", "net_income_parent", r"^r[ée]sultat\s+net\s+-\s+part\s+du\s+groupe\b", "M XOF"),
+    ConceptSpec("CIEC-eps-basic", "earnings_per_share_basic", r"^r[ée]sultat\s+par\s+action\s+en\s+fcfa\b", "XOF/share", kind="eps"),
+    ConceptSpec("CIEC-total-assets", "total_assets", r"^total\s+actif\b", "M XOF"),
+    ConceptSpec("CIEC-total-liabilities", "total_liabilities", r"\btotal\s+passif\b", "M XOF"),
+    ConceptSpec("CIEC-equity-total", "equity_total", r"total\s+des\s+capitaux\s+propres\b", "M XOF", min_cx=400),
+    ConceptSpec("CIEC-share-capital", "share_capital", r"^capital$", "M XOF"),
+]
+
+SPECS = {"ETIT": ETIT_SPECS, "SLBC": SLBC_SPECS, "SNTS": SNTS_SPECS, "SGBC": SGBC_SPECS, "BOAC": BOAC_SPECS, "SIBC": SIBC_SPECS, "ORAC": ORAC_SPECS, "BOAS": BOAS_SPECS, "NSBC": NSBC_SPECS, "SDSC": SDSC_SPECS, "BICB": BICB_SPECS, "ECOC": ECOC_SPECS, "STBC": STBC_SPECS, "CIEC": CIEC_SPECS}
+
+
+OCR_DPI = 200
+_OCR_ENGINE = None
+
+
+def _ocr_engine():
+    global _OCR_ENGINE
+    if _OCR_ENGINE is None:
+        from rapidocr_onnxruntime import RapidOCR
+
+        _OCR_ENGINE = RapidOCR()
+    return _OCR_ENGINE
+
+
+def _ocr_words(pdf_path: Path, page_number: int) -> list[dict]:
+    """Pages scannées : rastérisation + OCR (RapidOCR), coordonnées converties en points PDF."""
+    try:
+        import numpy
+        import pymupdf
+
+        engine = _ocr_engine()
+    except Exception:
+        return []
+    with pymupdf.open(pdf_path) as doc:
+        pix = doc[page_number - 1].get_pixmap(dpi=OCR_DPI)
+    img = numpy.frombuffer(pix.samples, dtype=numpy.uint8).reshape(pix.height, pix.width, pix.n)
+    if pix.n == 4:
+        import cv2
+
+        img = cv2.cvtColor(img, cv2.COLOR_BGRA2BGR)
+    result, _ = engine(img)
+    scale = 72.0 / OCR_DPI
+    words = []
+    for box, text, _conf in result or []:
+        xs = [p[0] for p in box]
+        ys = [p[1] for p in box]
+        words.append({"text": text, "x0": min(xs) * scale, "x1": max(xs) * scale, "top": min(ys) * scale})
+    return words
 
 
 def iter_pages(pdf_path: Path, backend: str = "pymupdf"):
+    """Yield (page_number, words, ocr_used) ; page sans texte (ou hybride : en-tête vectoriel + tableaux en image) => repli OCR."""
     if backend == "pymupdf":
         try:
             import pymupdf
@@ -425,25 +710,41 @@ def iter_pages(pdf_path: Path, backend: str = "pymupdf"):
                         {"text": w[4], "x0": w[0], "x1": w[2], "top": w[1]}
                         for w in page.get_text("words")
                     ]
-                    yield i + 1, words
-                return
+                    ocr_used = False
+                    if len(words) < 25:
+                        ocr_words = _ocr_words(pdf_path, i + 1)
+                        if ocr_words:
+                            words, ocr_used = ocr_words, True
+                    yield i + 1, words, ocr_used
+            return
     import pdfplumber
     with pdfplumber.open(pdf_path) as pdf:
         for i, page in enumerate(pdf.pages):
-            yield i + 1, page.extract_words()
+            words = page.extract_words()
+            ocr_used = False
+            if len(words) < 25:
+                ocr_words = _ocr_words(pdf_path, i + 1)
+                if ocr_words:
+                    words, ocr_used = ocr_words, True
+            yield i + 1, words, ocr_used
 
 
-def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") -> tuple[list[dict], list[dict]]:
-    pages = []
-    for page_number, words in iter_pages(pdf_path, backend):
-        geo_lines = build_lines(words)
+def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") -> tuple[list[dict], list[dict], list[int]]:
+    pages: list[PageGeometry] = []
+    prose_pages: list[PageGeometry] = []  # sans colonnes : dividendes annoncés en texte (p. affectation du résultat)
+    ocr_pages: list[int] = []
+    for page_number, words, ocr_used in iter_pages(pdf_path, backend):
+        if ocr_used:
+            ocr_pages.append(page_number)
+        geo_lines = build_lines(words, tol=4.0 if ocr_used else 2.5)
         geo = PageGeometry(
             page_number=page_number,
-            lines=build_lines(words),
+            lines=geo_lines,
             header_words=[w for w in words if w["text"] in UNIT_WORDS | CURRENCY_WORDS],
-            year_words=[w for w in words if YEAR_TOKEN.match(w["text"])],
+            year_words=year_words_of(words),
             comma_is_decimal=any(
                 re.fullmatch(r"\(?\d{1,3}( \d{3})+\)?", n["token"])
+                or re.fullmatch(r"\(?\d{4,},\d{1,2}\)?", n["token"])
                 for line in geo_lines for n in line.numbers
             ),
         )
@@ -451,6 +752,24 @@ def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") 
         detect_years(geo)
         if geo.columns:
             pages.append(geo)
+        else:
+            prose_pages.append(geo)
+
+    def attempt(spec: ConceptSpec, page: PageGeometry):
+        candidate = find_concept(page, spec)
+        if not candidate:
+            return None, False
+        try:
+            vals = value_from(candidate, page, spec)
+        except ParseError:
+            return None, True
+        checks = [label_unique_check(page, spec)]
+        rc = rate_check(spec, vals)
+        if rc:
+            checks.append(rc)
+        return {"id": spec.id, "concept": spec.concept, **vals,
+                "sourceRef": {"page": page.page_number},
+                "checks": checks, "margin": candidate["margin"]}, False
 
     results_by_concept: dict[str, dict] = {}
     ordered: list[tuple[ConceptSpec, dict | None]] = []
@@ -458,23 +777,24 @@ def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") 
         found = None
         unreadable = False
         for page in pages:
-            candidate = find_concept(page, spec)
-            if candidate:
-                try:
-                    vals = value_from(candidate, page, spec)
-                except ParseError:
+            res, bad = attempt(spec, page)
+            if res:
+                found = res
+            elif bad:
+                unreadable = True
+        if found is None and "/share" in spec.unit:
+            for page in prose_pages:
+                res, bad = attempt(spec, page)
+                if res:
+                    found = res
+                elif bad:
                     unreadable = True
-                    continue
-                checks = [label_unique_check(page, spec)]
-                rc = rate_check(spec, vals)
-                if rc:
-                    checks.append(rc)
-                found = {"id": spec.id, "concept": spec.concept, **vals,
-                         "sourceRef": {"page": page.page_number},
-                         "checks": checks, "margin": candidate["margin"]}
         ordered.append((spec, found, unreadable))
         if found:
             results_by_concept[spec.concept] = found
+
+    if ocr_pages:
+        print(f"OCR (RapidOCR) sur pages scannées : {', '.join(map(str, ocr_pages))}")
 
     extras = identity_checks(results_by_concept)
     values, missing = [], []
@@ -495,7 +815,7 @@ def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") 
         found["confidence"] = score_confidence(checks, found.pop("margin"))
         found["checks"] = checks
         values.append(found)
-    return values, missing
+    return values, missing, ocr_pages
 
 
 def main() -> None:
@@ -509,7 +829,7 @@ def main() -> None:
 
     if args.company not in SPECS:
         ap.error(f"société inconnue : {args.company} (connues : {', '.join(sorted(SPECS))})")
-    values, missing = extract(Path(args.pdf), SPECS[args.company], backend=args.backend)
+    values, missing, ocr_pages = extract(Path(args.pdf), SPECS[args.company], backend=args.backend)
     for r in values + missing:
         r["id"] = f"{r['id']}-{args.year}"
 
@@ -545,6 +865,12 @@ def main() -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
     out_path = out_dir / f"{args.year}.json"
 
+    if ocr_pages:
+        record["extraction"]["engine"] += " + OCR RapidOCR (pages scannées)"
+        record["notes"].append(
+            "Pages scannées : texte reconstitué par OCR (RapidOCR) ; libellés parfois privés d'espaces — vérification humaine renforcée requise."
+        )
+
     existing = None
     if out_path.exists():
         try:
@@ -554,8 +880,12 @@ def main() -> None:
 
     if existing:
         prev = existing.get("extraction", {}).get("verification")
-        if isinstance(prev, dict) and prev.get("status") == "human_verified" and existing.get("values") == values:
-            record["extraction"]["verification"] = prev
+        if isinstance(prev, dict) and prev.get("status") == "human_verified":
+            def core(v):
+                return {k: v.get(k) for k in ("concept", "value", "priorYear", "valueUsd", "priorYearUsd", "unit")}
+            prev_cores = [core(v) for v in existing.get("values", [])]
+            if prev_cores == [core(v) for v in values]:
+                record["extraction"]["verification"] = prev
         prev_notes = existing.get("notes", [])
         record["notes"] = prev_notes + [n for n in record["notes"] if n not in prev_notes]
 

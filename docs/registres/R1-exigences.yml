@@ -106,9 +106,10 @@
   description: "Un taux de couverture mesuré (données analysables D2 sur l'univers priorisé) pilote le travail ; l'objectif de sortie de phase est ≥ 70 % de couverture D2."
   domain: governance
   priority: P1
-  status: planned
+  status: developed
   source: "Dérivation CDC (explicité face au risque « app pleine de non évalués »)"
   acceptance: "Dashboard de couverture (Phase 8) lisant data/ ; en attendant, taux reporté dans les PR."
+  implementation: "Couverture D1 réelle affichée dans le site (section « Couverture des données ») : émetteurs, exercices, concepts évalués, taux, confiance haute, vérifiés humains, non évalués (engines/src/dataset.ts, TEST-SITE-001)."
 
 - id: REQ-FIN-002
   title: "Calibration des seuils avant conclusion"

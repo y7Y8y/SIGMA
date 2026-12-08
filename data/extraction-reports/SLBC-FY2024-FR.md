@@ -5,9 +5,9 @@ Date : 2026-12-07 — outil : `pipeline/geometry.py` — **taux : 75% (6/8)**
 | Concept | Valeur | Unité | USD | Page | Confiance | Checks |
 |---|---|---|---|---|---|---|
 | revenue | `309722` | M XOF | — | p.1 | high (0.99) | label-unique:✓ |
-| operating_result | `34735` | M XOF | — | p.1 | high (0.99) | label-unique:✓ |
+| operating_result | `34735` | M XOF | — | p.1 | high (1.0) | label-unique:✓ |
 | income_tax | `8143` | M XOF | — | p.1 | high (0.99) | label-unique:✓ |
-| net_income | `21472` | M XOF | — | p.1 | high (0.99) | label-unique:✓ |
+| net_income | `21472` | M XOF | — | p.1 | high (0.98) | label-unique:✓ |
 | equity_total | `169443` | M XOF | — | p.1 | high (0.99) | label-unique:✓ |
 | total_assets | `307546` | M XOF | — | p.1 | high (0.98) | label-unique:✓, balance-identity:✓ |
 

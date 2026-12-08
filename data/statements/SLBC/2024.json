@@ -56,7 +56,7 @@
         "page": 1
       },
       "confidence": {
-        "score": 0.99,
+        "score": 1.0,
         "level": "high",
         "reasons": [
           "label-unique:pass"
@@ -104,7 +104,7 @@
         "page": 1
       },
       "confidence": {
-        "score": 0.99,
+        "score": 0.98,
         "level": "high",
         "reasons": [
           "label-unique:pass"
