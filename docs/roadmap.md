@@ -15,6 +15,10 @@ Reprise de la feuille de route du CDC (§10.1), ajustée à l'architecture ADR-0
 | 8 — UX | Design system, états vides/partiels, accessibilité | Interface comprise et testée | À venir |
 | 9 — Validation et lancement | Sécurité, régression, exploitation | Acceptation contrôlée | À venir |
 
+## Audit bout en bout (2026-12-07)
+
+[Audit objectif par objectif](audit/phase4-audit.md) : la distance au but est mesurée (matrice d'écarts, niveaux de preuve E1–E4) et l'ordre des travaux est réordonné par impact — P1 brancher les données réelles dans le site, P2 cours quotidiens + nombres d'actions, P3 backfills historique, P4 orchestration, P5 vérification humaine échantillonnée, P6 étude de capacité de placement. La matrice est rechargée à chaque fin de phase ; le rang de liquidité cesse d'être le critère principal de choix du travail suivant.
+
 ## Règles de passage de phase
 
 1. CI verte (typecheck, tests, build).
