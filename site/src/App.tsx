@@ -9,6 +9,7 @@ import {
   type StatementValue,
 } from "@sigma/engines";
 import { timeWeightedReturn } from "@sigma/engines";
+import datasetJson from "./data/dataset.json";
 
 function fmtDec(n: number | null | undefined, digits = 2): string {
   if (n === null || n === undefined) return "—";
@@ -32,11 +33,11 @@ function sharesBadge(company: DatasetCompany) {
   if (!shares) return null;
   const label =
     {
-      consistent: "actions : recoupées",
-      reserve: "actions : réserve",
-      mismatch: "actions : écart référentiel",
-      not_derivable: "actions : non recoupées",
-    }[shares.status] ?? "actions : non recoupées";
+      consistent: "Nombre d'actions vérifié",
+      reserve: "Nombre d'actions : à confirmer",
+      mismatch: "Nombre d'actions douteux — à confirmer",
+      not_derivable: "Nombre d'actions non vérifié",
+    }[shares.status] ?? "Nombre d'actions non vérifié";
   const cls =
     {
       consistent: "badge-verified",
@@ -44,16 +45,15 @@ function sharesBadge(company: DatasetCompany) {
       mismatch: "badge-mismatch",
       not_derivable: "badge-reserve",
     }[shares.status] ?? "badge-reserve";
+  const derivation =
+    "Nombre d'actions recoupé par dérivation tracée depuis les états financiers officiels (résultat net part du groupe ÷ BPA publié) ; " +
+    (shares.reasons.join(" ; ") || "cohérent avec le référentiel");
   return (
-    <span
-      className={`badge ${cls}`}
-      title={shares.reasons.join(" ; ") || "dérivation BPA ÷ résultat, recoupée au référentiel"}
-    >
+    <span className={`badge ${cls}`} title={derivation}>
       {label}
     </span>
   );
 }
-import datasetJson from "./data/dataset.json";
 
 const dataset = datasetJson as unknown as Dataset;
 
@@ -70,18 +70,31 @@ function fmt(n: number | null | undefined): string {
 
 function verificationBadge(record: StatementRecord) {
   if (isHumanVerified(record.verification)) {
-    return <span className="badge badge-verified">vérifié humain</span>;
+    return <span className="badge badge-verified" title="Statut technique : human_verified">Vérifié par le propriétaire</span>;
   }
-  return <span className="badge badge-reserve">réserve agent</span>;
+  return (
+    <span
+      className="badge badge-reserve"
+      title="Statut technique : agent_extracted — valeur lue automatiquement dans le PDF officiel, à recouper avant décision"
+    >
+      Extrait automatiquement — à recouper
+    </span>
+  );
 }
 
 function d1Badge(company: DatasetCompany, record: StatementRecord, value: StatementValue) {
   const q = qualifyStatement(company, record, value);
-  const label = { usable: "D1 : utilisable", usable_with_reserves: "D1 : réserve", not_usable: "D1 : non utilisable" }[
-    q.status
-  ];
+  const label =
+    {
+      usable: "Donnée fiable",
+      usable_with_reserves: "À vérifier avant de s'en servir",
+      not_usable: "Ne pas utiliser",
+    }[q.status];
+  const technical =
+    { usable: "D1 : utilisable", usable_with_reserves: "D1 : réserve", not_usable: "D1 : non utilisable" }[q.status];
+  const reasons = q.reasons.join(" ; ") || "aucune réserve";
   return (
-    <span className={`badge d1-${q.status}`} title={q.reasons.join(" ; ") || "aucune réserve"}>
+    <span className={`badge d1-${q.status}`} title={`Statut technique : ${technical} — ${reasons}`}>
       {label}
     </span>
   );
@@ -231,14 +244,19 @@ function CompanyDetail({ company }: { company: DatasetCompany }) {
             <p className="record-doc">
               {company.valuation.indicativePER !== null && company.valuation.indicativePER !== undefined ? (
                 <>
-                  P/E indicatif : <strong>{fmtDec(company.valuation.indicativePER, 1)}×</strong> — dernier cours officiel
-                  ÷ BPA publié FY{company.valuation.epsYear}
+                  P/E indicatif :{" "}
+                  <strong
+                    title="Prix ÷ bénéfice par action. Plus il est bas, plus l'action est bon marché relativement à ses bénéfices — ce seul chiffre ne suffit jamais à décider."
+                  >
+                    {fmtDec(company.valuation.indicativePER, 1)}×
+                  </strong>{" "}
+                  — dernier cours officiel ÷ bénéfice par action publié FY{company.valuation.epsYear}
                   {company.valuation.epsAdjusted !== null &&
                   company.valuation.epsPublished !== null &&
                   company.valuation.epsAdjusted !== company.valuation.epsPublished
                     ? ` (ajusté du fractionnement : ${fmtDec(company.valuation.epsPublished, 0)} → ${fmtDec(company.valuation.epsAdjusted, 0)} XOF/action)`
                     : ""}
-                  . Dérivation arithmétique traçable, pas une recommandation.
+                  . Calcul traçable, pas une recommandation.
                 </>
               ) : (
                 <>P/E indicatif : non évalué — {company.valuation.reason}</>
@@ -268,7 +286,15 @@ function CompanyDetail({ company }: { company: DatasetCompany }) {
                     <td className="num">{v.priorYear !== undefined ? fmt(v.priorYear) : "—"}</td>
                     <td>{v.unit}</td>
                     <td>
-                      {v.confidence ? `${v.confidence.level} (${v.confidence.score})` : "—"}
+                      {v.confidence ? (
+                        <span
+                          title={`Confiance d'extraction : ${v.confidence.level} (score ${v.confidence.score}) — mesure interne du moteur, à recouper avec le PDF pour toute décision`}
+                        >
+                          {v.confidence.level === "high" ? "Fiable" : v.confidence.level === "medium" ? "Correcte" : "À recouper"}
+                        </span>
+                      ) : (
+                        <span title="Extraction d'une version antérieure du moteur, sans mesure de confiance — recouper avec le PDF">—</span>
+                      )}
                       {failed.length > 0 ? (
                         <span className="checks-failed" title={failed.map((c) => `${c.id} : ${c.detail}`).join(" ; ")}>
                           {" "}
@@ -350,7 +376,51 @@ function Market() {
   );
 }
 
+const TABS = [
+  { id: "overview", label: "Vue d'ensemble" },
+  { id: "issuers", label: "Émetteurs" },
+  { id: "market", label: "Marché" },
+  { id: "decisions", label: "Décisions" },
+  { id: "portfolio", label: "Portefeuille" },
+] as const;
+
+type TabId = (typeof TABS)[number]["id"];
+
+function HowToRead() {
+  return (
+    <details className="how-to-read">
+      <summary>Comment lire ce site (30 secondes)</summary>
+      <ul>
+        <li>
+          <strong className="badge badge-verified">Donnée fiable</strong> — valeur extraite d'un document officiel
+          BRVM, contrôles passés, publication récente.
+        </li>
+        <li>
+          <strong className="badge badge-reserve">À vérifier avant de s'en servir</strong> — extraite d'un document
+          officiel, mais avec une réserve (ancienneté ou doute). Recoupez le PDF avant de décider.
+        </li>
+        <li>
+          <strong className="badge badge-mismatch">Ne pas utiliser</strong> — un contrôle a échoué : ne fondez pas de
+          décision dessus.
+        </li>
+        <li>
+          <strong>—</strong> — le concept est absent du document source : non évalué, jamais inventé.
+        </li>
+        <li>
+          <strong>P/E</strong> — prix ÷ bénéfice par action. Plus il est bas, plus l'action est bon marché
+          relativement à ses bénéfices ; ce seul chiffre ne suffit jamais à décider.
+        </li>
+        <li>
+          <strong>Cours</strong> — portail officiel B-FIN, ajustés des fractionnements pour rester comparables dans le
+          temps (ex. Sonatel ÷10 depuis le 26/10/2026).
+        </li>
+      </ul>
+    </details>
+  );
+}
+
 export function App() {
+  const [tab, setTab] = useState<TabId>("overview");
   return (
     <main className="container">
       <header>
@@ -361,23 +431,46 @@ export function App() {
         </p>
       </header>
 
-      <EngineStatus />
-      <Overview />
-      <Companies />
-      <Market />
+      <nav className="tabs" role="tablist" aria-label="Sections du site">
+        {TABS.map((t) => (
+          <button
+            key={t.id}
+            type="button"
+            role="tab"
+            aria-selected={tab === t.id}
+            className={`tab${tab === t.id ? " active" : ""}`}
+            onClick={() => setTab(t.id)}
+          >
+            {t.label}
+          </button>
+        ))}
+      </nav>
 
-      <Space
-        title="Décisions"
-        mission="Examiner ce qui mérite une action ou une surveillance."
-        emptyMessage="Aucune décision à examiner : les moteurs D2–D5 et la synthèse explicable arrivent en Phases 5 et 6."
-        phase="Phase 6"
-      />
-      <Space
-        title="Portefeuille"
-        mission="Suivre le patrimoine et les investissements."
-        emptyMessage="Aucune position enregistrée. Vos données patrimoniales resteront locales à votre navigateur, jamais publiées."
-        phase="Phase 7"
-      />
+      {tab === "overview" ? (
+        <>
+          <HowToRead />
+          <EngineStatus />
+          <Overview />
+        </>
+      ) : null}
+      {tab === "issuers" ? <Companies /> : null}
+      {tab === "market" ? <Market /> : null}
+      {tab === "decisions" ? (
+        <Space
+          title="Décisions"
+          mission="Examiner ce qui mérite une action ou une surveillance."
+          emptyMessage="Aucune décision à examiner : les moteurs D2–D5 et la synthèse explicable arrivent en Phases 5 et 6."
+          phase="Phase 6"
+        />
+      ) : null}
+      {tab === "portfolio" ? (
+        <Space
+          title="Portefeuille"
+          mission="Suivre le patrimoine et les investissements."
+          emptyMessage="Aucune position enregistrée. Vos données patrimoniales resteront locales à votre navigateur, jamais publiées."
+          phase="Phase 7"
+        />
+      ) : null}
 
       <footer>
         <p>
