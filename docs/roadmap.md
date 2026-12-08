@@ -17,7 +17,9 @@ Reprise de la feuille de route du CDC (§10.1), ajustée à l'architecture ADR-0
 
 ## Audit bout en bout (2026-12-07)
 
-**P1 livré** : les données réelles sont dans le site — KPIs de couverture, émetteurs du cœur avec exercices, valeurs, confiance, qualification D1 appliquée à l'affichage, non évalués avec raisons (`pipeline/build_dataset.py` → `site/src/data/dataset.json`, moteur `engines/src/dataset.ts`, TEST-SITE-001). Suivant : P2 (cours quotidiens automatisés + nombres d'actions).
+**P1 livré** : les données réelles sont dans le site — KPIs de couverture, émetteurs du cœur avec exercices, valeurs, confiance, qualification D1 appliquée à l'affichage, non évalués avec raisons (`pipeline/build_dataset.py` → `site/src/data/dataset.json`, moteur `engines/src/dataset.ts`, TEST-SITE-001).
+
+**P2 livré (2026-12-08)** : cours quotidiens officiels et nombres d'actions — 71 séances B-FIN (2026-08-31 → 2026-12-07, 48/49 tickers, indices inclus, recoupement brvm-data 1940/1980, 40 écarts tous expliqués par le fractionnement SNTS) ; référentiel d'événements sur titres (RISQ-007) avec ajustement explicite inter-époques ; vérification des nombres d'actions par dérivation BPA ÷ résultat (RISQ-008) : CIEC/ORAC recoupés à 0,03 %, SNTS recoupé après fractionnement, **ETIT en écart 30,9 % — référentiel probablement obsolète, signalé non écrasé** ; P/E indicatif dérivé pour 5 émetteurs, non évalué avec raison ailleurs ; site : indices BRVM, cours et variation par émetteur, fenêtre 71 séances, badges actions. Prochain : P3 (backfills FY2023–2025 des 10 émetteurs cœur restants).
 
 [Audit objectif par objectif](audit/phase4-audit.md) : la distance au but est mesurée (matrice d'écarts, niveaux de preuve E1–E4) et l'ordre des travaux est réordonné par impact — P1 brancher les données réelles dans le site, P2 cours quotidiens + nombres d'actions, P3 backfills historique, P4 orchestration, P5 vérification humaine échantillonnée, P6 étude de capacité de placement. La matrice est rechargée à chaque fin de phase ; le rang de liquidité cesse d'être le critère principal de choix du travail suivant.
 

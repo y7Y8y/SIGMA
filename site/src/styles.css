@@ -370,3 +370,29 @@ footer p {
   margin: 0;
   padding-left: 18px;
 }
+
+.company-price {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+  color: #cbd5e1;
+}
+.company-price small {
+  color: #64748b;
+}
+.chg {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+.chg-up {
+  color: #4ade80;
+}
+.chg-down {
+  color: #f87171;
+}
+.chg-flat {
+  color: #94a3b8;
+}
+.badge-mismatch {
+  background: #7f1d1d;
+  color: #fecaca;
+}

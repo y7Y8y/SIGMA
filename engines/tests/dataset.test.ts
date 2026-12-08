@@ -5,6 +5,7 @@ import {
   type StatementRecord,
   type StatementValue,
   coverage,
+  indicativePer,
   isHumanVerified,
   qualifyStatement,
   toDataRecord,
@@ -119,6 +120,22 @@ describe("dataset (P1 — données réelles dans le site)", () => {
     expect(c.values).toBe(2);
     expect(c.highConfidence).toBe(1);
     expect(c.nonEvaluated).toBe(0);
+  });
+
+  it("calcule un P/E indicatif uniquement sur des entrées finies et positives", () => {
+    expect(indicativePer(4000, 342)).toBeCloseTo(4000 / 342);
+    expect(indicativePer(null, 342)).toBeNull();
+    expect(indicativePer(4000, null)).toBeNull();
+    expect(indicativePer(4000, 0)).toBeNull();
+    expect(indicativePer(4000, -342)).toBeNull();
+    expect(indicativePer(Number.NaN, 342)).toBeNull();
+  });
+
+  it("tolère une entreprise sans bloc marché, actions ou valorisation (dataset partiel)", () => {
+    const partial = company({ market: null, shares: null, valuation: null });
+    expect(partial.valuation?.indicativePER ?? null).toBeNull();
+    expect(partial.market?.lastClose ?? null).toBeNull();
+    expect(partial.shares?.status ?? "not_derivable").toBe("not_derivable");
   });
 
   it("distingue vérification humaine et réserve agent_extracted", () => {
