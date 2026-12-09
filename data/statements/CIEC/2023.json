@@ -1,0 +1,297 @@
+{
+  "company": "CIEC",
+  "year": 2023,
+  "period": {
+    "start": "2023-01-01",
+    "end": "2023-12-31",
+    "type": "FY"
+  },
+  "document": "CIEC-FY2023-FR-A",
+  "extraction": {
+    "tool": "pipeline/geometry.py",
+    "engine": "geometry (pymupdf/pdfplumber) + exercices par tokens d'années + décimales à virgule per-share + checks R1 + confiance",
+    "date": "2026-12-08",
+    "rate": "100%",
+    "found": 11,
+    "total": 11,
+    "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)"
+  },
+  "values": [
+    {
+      "id": "CIEC-revenue-2023",
+      "concept": "revenue",
+      "value": 255395,
+      "unit": "M XOF",
+      "priorYear": 238461,
+      "sourceRef": {
+        "page": 3
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "CIEC-operating-result-2023",
+      "concept": "operating_result",
+      "value": 16833,
+      "unit": "M XOF",
+      "priorYear": 17172,
+      "sourceRef": {
+        "page": 3
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "CIEC-profit-before-tax-2023",
+      "concept": "profit_before_tax",
+      "value": 14053,
+      "unit": "M XOF",
+      "priorYear": 12574,
+      "sourceRef": {
+        "page": 3
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "CIEC-tax-2023",
+      "concept": "income_tax",
+      "value": -2742,
+      "unit": "M XOF",
+      "priorYear": -2896,
+      "sourceRef": {
+        "page": 3
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "CIEC-net-income-consolidated-2023",
+      "concept": "net_income_consolidated",
+      "value": 11508,
+      "unit": "M XOF",
+      "priorYear": 10271,
+      "sourceRef": {
+        "page": 3
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "CIEC-net-income-parent-2023",
+      "concept": "net_income_parent",
+      "value": 11485,
+      "unit": "M XOF",
+      "priorYear": 10261,
+      "sourceRef": {
+        "page": 3
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "CIEC-eps-basic-2023",
+      "concept": "earnings_per_share_basic",
+      "value": 205,
+      "unit": "XOF/share",
+      "priorYear": 183,
+      "sourceRef": {
+        "page": 3
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "CIEC-total-assets-2023",
+      "concept": "total_assets",
+      "value": 573935,
+      "unit": "M XOF",
+      "priorYear": 524294,
+      "sourceRef": {
+        "page": 3
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "balance-identity:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "balance-identity",
+          "pass": true,
+          "detail": "actif 573935 vs passif 573935"
+        }
+      ]
+    },
+    {
+      "id": "CIEC-total-liabilities-2023",
+      "concept": "total_liabilities",
+      "value": 573935,
+      "unit": "M XOF",
+      "priorYear": 524294,
+      "sourceRef": {
+        "page": 3
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "CIEC-equity-total-2023",
+      "concept": "equity_total",
+      "value": 40227,
+      "unit": "M XOF",
+      "priorYear": 38422,
+      "sourceRef": {
+        "page": 3
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "CIEC-share-capital-2023",
+      "concept": "share_capital",
+      "value": 14000,
+      "unit": "M XOF",
+      "priorYear": 14000,
+      "sourceRef": {
+        "page": 3
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    }
+  ],
+  "notEvaluated": [],
+  "notes": [
+    "Convention de page : sourceRef.page = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document peut différer.",
+    "Valeur principale en millions FCFA (= M XOF) ; valueUsd en milliers $EU quand le document fournit les deux monnaies.",
+    "Exercices attribués aux colonnes par les tokens d'années de la page (ordre 2024|2025 ou 2025|2024 géré) ; repli sur la position des colonnes si aucune année détectée."
+  ]
+}

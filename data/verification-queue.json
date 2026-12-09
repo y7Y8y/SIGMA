@@ -1,0 +1,600 @@
+{
+  "counts": {
+    "crosscheck": 29,
+    "shares": 2,
+    "cross-source": 1,
+    "human-review": 14
+  },
+  "items": [
+    {
+      "id": "xdoc-BICB-2024-revenue",
+      "type": "crosscheck",
+      "company": "BICB",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Chiffre d'affaires, exercice 2024 : le rapport publié le 2026-06-19 indique 45 330 en comparatif, mais le rapport publié le 2025-06-26 imprime 45 207. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-BICB.md",
+        "documents": [
+          "BICB-FY2024-FR",
+          "BICB-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-BICB-2024-operating_result",
+      "type": "crosscheck",
+      "company": "BICB",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Résultat d'exploitation, exercice 2024 : le rapport publié le 2026-06-19 indique 30 662 en comparatif, mais le rapport publié le 2025-06-26 imprime 32 660. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-BICB.md",
+        "documents": [
+          "BICB-FY2024-FR",
+          "BICB-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-BICB-2024-profit_before_tax",
+      "type": "crosscheck",
+      "company": "BICB",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Résultat avant impôt, exercice 2024 : le rapport publié le 2026-06-19 indique 30 733 en comparatif, mais le rapport publié le 2025-06-26 imprime 32 739. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-BICB.md",
+        "documents": [
+          "BICB-FY2024-FR",
+          "BICB-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-BICB-2024-income_tax",
+      "type": "crosscheck",
+      "company": "BICB",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Impôt sur le résultat, exercice 2024 : le rapport publié le 2026-06-19 indique -1 675 en comparatif, mais le rapport publié le 2025-06-26 imprime -2 398. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-BICB.md",
+        "documents": [
+          "BICB-FY2024-FR",
+          "BICB-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-BICB-2024-net_income",
+      "type": "crosscheck",
+      "company": "BICB",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Résultat net, exercice 2024 : le rapport publié le 2026-06-19 indique 29 058 en comparatif, mais le rapport publié le 2025-06-26 imprime 30 341. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-BICB.md",
+        "documents": [
+          "BICB-FY2024-FR",
+          "BICB-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-BICB-2024-total_assets",
+      "type": "crosscheck",
+      "company": "BICB",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Total actif, exercice 2024 : le rapport publié le 2026-06-19 indique 1 516 850 en comparatif, mais le rapport publié le 2025-06-26 imprime 1 520 447. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-BICB.md",
+        "documents": [
+          "BICB-FY2024-FR",
+          "BICB-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-BICB-2024-total_liabilities",
+      "type": "crosscheck",
+      "company": "BICB",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Total passif, exercice 2024 : le rapport publié le 2026-06-19 indique 1 402 230 en comparatif, mais le rapport publié le 2025-06-26 imprime 1 520 447. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-BICB.md",
+        "documents": [
+          "BICB-FY2024-FR",
+          "BICB-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-BICB-2024-equity_total",
+      "type": "crosscheck",
+      "company": "BICB",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Capitaux propres (total), exercice 2024 : le rapport publié le 2026-06-19 indique 114 620 en comparatif, mais le rapport publié le 2025-06-26 imprime 125 910. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-BICB.md",
+        "documents": [
+          "BICB-FY2024-FR",
+          "BICB-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-BOAC-2023-equity_total",
+      "type": "crosscheck",
+      "company": "BOAC",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Capitaux propres (total), exercice 2023 : le rapport publié le 2025-04-02 indique 95 800 en comparatif, mais le rapport publié le 2024-03-14 imprime 95 801. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-BOAC.md",
+        "documents": [
+          "BOAC-FY2023-FR",
+          "BOAC-FY2024-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-BOAC-2023-total_assets",
+      "type": "crosscheck",
+      "company": "BOAC",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Total actif, exercice 2023 : le rapport publié le 2025-04-02 indique 938 738 en comparatif, mais le rapport publié le 2024-03-14 imprime 938 739. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-BOAC.md",
+        "documents": [
+          "BOAC-FY2023-FR",
+          "BOAC-FY2024-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-ETIT-2024-revenue",
+      "type": "crosscheck",
+      "company": "ETIT",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Chiffre d'affaires, exercice 2024 : le rapport publié le 2026-04-13 indique 1 266 559 en comparatif, mais le rapport publié le 2025-03-28 imprime 1 268 402. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-ETIT.md",
+        "documents": [
+          "ETIT-FY2024-FR",
+          "ETIT-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-ETIT-2024-operating_result",
+      "type": "crosscheck",
+      "company": "ETIT",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Résultat d'exploitation, exercice 2024 : le rapport publié le 2026-04-13 indique 401 805 en comparatif, mais le rapport publié le 2025-03-28 imprime 399 354. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-ETIT.md",
+        "documents": [
+          "ETIT-FY2024-FR",
+          "ETIT-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-ETIT-2024-profit_before_tax",
+      "type": "crosscheck",
+      "company": "ETIT",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Résultat avant impôt, exercice 2024 : le rapport publié le 2026-04-13 indique 401 850 en comparatif, mais le rapport publié le 2025-03-28 imprime 399 399. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-ETIT.md",
+        "documents": [
+          "ETIT-FY2024-FR",
+          "ETIT-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-ETIT-2024-income_tax",
+      "type": "crosscheck",
+      "company": "ETIT",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Impôt sur le résultat, exercice 2024 : le rapport publié le 2026-04-13 indique -99 644 en comparatif, mais le rapport publié le 2025-03-28 imprime -99 693. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-ETIT.md",
+        "documents": [
+          "ETIT-FY2024-FR",
+          "ETIT-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-ETIT-2024-net_income_consolidated",
+      "type": "crosscheck",
+      "company": "ETIT",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Résultat net consolidé, exercice 2024 : le rapport publié le 2026-04-13 indique 299 708 en comparatif, mais le rapport publié le 2025-03-28 imprime 299 706. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-ETIT.md",
+        "documents": [
+          "ETIT-FY2024-FR",
+          "ETIT-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-ETIT-2024-net_income_parent",
+      "type": "crosscheck",
+      "company": "ETIT",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Résultat net (part du groupe), exercice 2024 : le rapport publié le 2026-04-13 indique 202 287 en comparatif, mais le rapport publié le 2025-03-28 imprime 202 286. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-ETIT.md",
+        "documents": [
+          "ETIT-FY2024-FR",
+          "ETIT-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-ETIT-2024-equity_parent",
+      "type": "crosscheck",
+      "company": "ETIT",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Capitaux propres (part du groupe), exercice 2024 : le rapport publié le 2026-04-13 indique 681 298 en comparatif, mais le rapport publié le 2025-03-28 imprime 681 301. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-ETIT.md",
+        "documents": [
+          "ETIT-FY2024-FR",
+          "ETIT-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-NSBC-2024-equity_total",
+      "type": "crosscheck",
+      "company": "NSBC",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Capitaux propres (total), exercice 2024 : le rapport publié le 2026-05-13 indique 211 371 en comparatif, mais le rapport publié le 2025-03-25 imprime 215 330. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-NSBC.md",
+        "documents": [
+          "NSBC-FY2024-FR",
+          "NSBC-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-NSBC-2024-total_assets",
+      "type": "crosscheck",
+      "company": "NSBC",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Total actif, exercice 2024 : le rapport publié le 2026-05-13 indique 2 510 429 en comparatif, mais le rapport publié le 2025-03-25 imprime 2 514 388. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-NSBC.md",
+        "documents": [
+          "NSBC-FY2024-FR",
+          "NSBC-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-SDSC-2023-total_assets",
+      "type": "crosscheck",
+      "company": "SDSC",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Total actif, exercice 2023 : le rapport publié le 2025-08-29 indique 157 733 319 en comparatif, mais le rapport publié le 2024-06-13 imprime 157 732 884. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-SDSC.md",
+        "documents": [
+          "SDSC-FY2023-FR",
+          "SDSC-FY2024-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-SDSC-2024-operating_result",
+      "type": "crosscheck",
+      "company": "SDSC",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Résultat d'exploitation, exercice 2024 : le rapport publié le 2026-09-17 indique 941 675 en comparatif, mais le rapport publié le 2025-08-29 imprime 941 676. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-SDSC.md",
+        "documents": [
+          "SDSC-FY2024-FR",
+          "SDSC-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-SDSC-2024-net_income",
+      "type": "crosscheck",
+      "company": "SDSC",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Résultat net, exercice 2024 : le rapport publié le 2026-09-17 indique 21 068 973 en comparatif, mais le rapport publié le 2025-08-29 imprime 21 068 974. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-SDSC.md",
+        "documents": [
+          "SDSC-FY2024-FR",
+          "SDSC-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-SDSC-2024-total_assets",
+      "type": "crosscheck",
+      "company": "SDSC",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Total actif, exercice 2024 : le rapport publié le 2026-09-17 indique 188 126 015 en comparatif, mais le rapport publié le 2025-08-29 imprime 188 126 016. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-SDSC.md",
+        "documents": [
+          "SDSC-FY2024-FR",
+          "SDSC-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-SNTS-2024-operating_result",
+      "type": "crosscheck",
+      "company": "SNTS",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Résultat d'exploitation, exercice 2024 : le rapport publié le 2026-02-16 indique 619 523 en comparatif, mais le rapport publié le 2025-02-21 imprime 619 524. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-SNTS.md",
+        "documents": [
+          "SNTS-FY2024-FR",
+          "SNTS-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-STBC-2024-operating_result",
+      "type": "crosscheck",
+      "company": "STBC",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Résultat d'exploitation, exercice 2024 : le rapport publié le 2026-06-25 indique 57 068 888 519 en comparatif, mais le rapport publié le 2025-05-07 imprime 55 005 589 361. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-STBC.md",
+        "documents": [
+          "STBC-FY2024-FR",
+          "STBC-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-STBC-2024-income_tax",
+      "type": "crosscheck",
+      "company": "STBC",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Impôt sur le résultat, exercice 2024 : le rapport publié le 2026-06-25 indique -14 466 495 513 en comparatif, mais le rapport publié le 2025-05-07 imprime -11 807 409 820. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-STBC.md",
+        "documents": [
+          "STBC-FY2024-FR",
+          "STBC-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-STBC-2024-net_income",
+      "type": "crosscheck",
+      "company": "STBC",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Résultat net, exercice 2024 : le rapport publié le 2026-06-25 indique 44 173 762 491 en comparatif, mais le rapport publié le 2025-05-07 imprime 44 730 358 142. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-STBC.md",
+        "documents": [
+          "STBC-FY2024-FR",
+          "STBC-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-STBC-2024-total_assets",
+      "type": "crosscheck",
+      "company": "STBC",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Total actif, exercice 2024 : le rapport publié le 2026-06-25 indique 94 925 572 191 en comparatif, mais le rapport publié le 2025-05-07 imprime 94 359 747 890. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-STBC.md",
+        "documents": [
+          "STBC-FY2024-FR",
+          "STBC-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "xdoc-STBC-2024-total_liabilities",
+      "type": "crosscheck",
+      "company": "STBC",
+      "title": "Deux documents officiels ne donnent pas le même chiffre",
+      "detail": "Total passif, exercice 2024 : le rapport publié le 2026-06-25 indique 94 925 572 191 en comparatif, mais le rapport publié le 2025-05-07 imprime 94 359 747 890. Reformulation, arrondi ou coquille : à trancher en comparant les deux PDF officiels.",
+      "evidence": {
+        "report": "data/extraction-reports/crosscheck-STBC.md",
+        "documents": [
+          "STBC-FY2024-FR",
+          "STBC-FY2025-FR"
+        ]
+      }
+    },
+    {
+      "id": "shares-ETIT",
+      "type": "shares",
+      "company": "ETIT",
+      "title": "Nombre d'actions en écart avec le référentiel",
+      "detail": "Le nombre d'actions dérivé des états officiels de ETIT ne correspond pas au référentiel (écart 30.9% avec le référentiel — référentiel probablement obsolète ou faux, non écrasé). Aucune valeur n'a été écrasée : à vérifier avant tout calcul par action (valeur, dividende, P/E).",
+      "evidence": {
+        "report": "data/referential/share-verification.json"
+      }
+    },
+    {
+      "id": "shares-SNTS",
+      "type": "shares",
+      "company": "SNTS",
+      "title": "Nombre d'actions à recouper",
+      "detail": "Le nombre d'actions de SNTS repose sur une hypothèse à confirmer (fractionnement appliqué depuis un référentiel d'événements en attente de recoupement humain ; entrées sans confiance haute (extraction ancienne ou réserve)). À recouper avec une source officielle avant tout calcul par action.",
+      "evidence": {
+        "report": "data/referential/share-verification.json"
+      }
+    },
+    {
+      "id": "xsrc-coverage",
+      "type": "cross-source",
+      "company": null,
+      "title": "Vérification sur le site de l'émetteur à faire à la main",
+      "detail": "La 2e source (communiqué publié par l'émetteur lui-même) n'est pas automatisée pour tous : sites tracés mais non automatisables en l'état : ECOC, ETIT, SGBC, SLBC, SNTS ; sites officiels pas encore identifiés : BICB, BOAC, BOAS, CIEC, SDSC, SIBC, STBC. Un passage manuel ponctuel (comparer 2-3 chiffres sur le site de la société) suffit à couvrir ces émetteurs.",
+      "evidence": {
+        "report": "data/referential/second-sources.json"
+      }
+    },
+    {
+      "id": "human-review-BICB",
+      "type": "human-review",
+      "company": "BICB",
+      "title": "Vérification humaine à échantillonner",
+      "detail": "BICB — exercices 2024, 2025 : 19 valeurs extraites (1 non évaluées, jamais devinées) ; aucun exercice vérifié humainement — réserve « à vérifier avant de s'en servir ». Une comparaison au hasard de quelques valeurs avec les PDF suffit à lever le doute sur l'ensemble.",
+      "evidence": {
+        "statements": "data/statements/BICB/",
+        "reports": "data/extraction-reports/"
+      }
+    },
+    {
+      "id": "human-review-BOAC",
+      "type": "human-review",
+      "company": "BOAC",
+      "title": "Vérification humaine à échantillonner",
+      "detail": "BOAC — exercices 2023, 2024 : 16 valeurs extraites (0 non évaluées, jamais devinées) ; aucun exercice vérifié humainement — réserve « à vérifier avant de s'en servir ». Une comparaison au hasard de quelques valeurs avec les PDF suffit à lever le doute sur l'ensemble.",
+      "evidence": {
+        "statements": "data/statements/BOAC/",
+        "reports": "data/extraction-reports/"
+      }
+    },
+    {
+      "id": "human-review-BOAS",
+      "type": "human-review",
+      "company": "BOAS",
+      "title": "Vérification humaine à échantillonner",
+      "detail": "BOAS — exercices 2023, 2024, 2025 : 24 valeurs extraites (0 non évaluées, jamais devinées) ; aucun exercice vérifié humainement — réserve « à vérifier avant de s'en servir ». Une comparaison au hasard de quelques valeurs avec les PDF suffit à lever le doute sur l'ensemble.",
+      "evidence": {
+        "statements": "data/statements/BOAS/",
+        "reports": "data/extraction-reports/"
+      }
+    },
+    {
+      "id": "human-review-CIEC",
+      "type": "human-review",
+      "company": "CIEC",
+      "title": "Vérification humaine à échantillonner",
+      "detail": "CIEC — exercices 2023, 2024, 2025 : 33 valeurs extraites (0 non évaluées, jamais devinées) ; aucun exercice vérifié humainement — réserve « à vérifier avant de s'en servir ». Une comparaison au hasard de quelques valeurs avec les PDF suffit à lever le doute sur l'ensemble.",
+      "evidence": {
+        "statements": "data/statements/CIEC/",
+        "reports": "data/extraction-reports/"
+      }
+    },
+    {
+      "id": "human-review-ECOC",
+      "type": "human-review",
+      "company": "ECOC",
+      "title": "Vérification humaine à échantillonner",
+      "detail": "ECOC — exercices 2025 : 9 valeurs extraites (0 non évaluées, jamais devinées) ; aucun exercice vérifié humainement — réserve « à vérifier avant de s'en servir ». Une comparaison au hasard de quelques valeurs avec les PDF suffit à lever le doute sur l'ensemble.",
+      "evidence": {
+        "statements": "data/statements/ECOC/",
+        "reports": "data/extraction-reports/"
+      }
+    },
+    {
+      "id": "human-review-ETIT",
+      "type": "human-review",
+      "company": "ETIT",
+      "title": "Vérification humaine à échantillonner",
+      "detail": "ETIT — exercices 2023, 2024, 2025 : 29 valeurs extraites (4 non évaluées, jamais devinées) ; 2/3 exercices vérifiés humainement. Une comparaison au hasard de quelques valeurs avec les PDF suffit à lever le doute sur l'ensemble.",
+      "evidence": {
+        "statements": "data/statements/ETIT/",
+        "reports": "data/extraction-reports/"
+      }
+    },
+    {
+      "id": "human-review-NSBC",
+      "type": "human-review",
+      "company": "NSBC",
+      "title": "Vérification humaine à échantillonner",
+      "detail": "NSBC — exercices 2023, 2024, 2025 : 24 valeurs extraites (0 non évaluées, jamais devinées) ; aucun exercice vérifié humainement — réserve « à vérifier avant de s'en servir ». Une comparaison au hasard de quelques valeurs avec les PDF suffit à lever le doute sur l'ensemble.",
+      "evidence": {
+        "statements": "data/statements/NSBC/",
+        "reports": "data/extraction-reports/"
+      }
+    },
+    {
+      "id": "human-review-ORAC",
+      "type": "human-review",
+      "company": "ORAC",
+      "title": "Vérification humaine à échantillonner",
+      "detail": "ORAC — exercices 2023, 2024, 2025 : 28 valeurs extraites (5 non évaluées, jamais devinées) ; aucun exercice vérifié humainement — réserve « à vérifier avant de s'en servir ». Une comparaison au hasard de quelques valeurs avec les PDF suffit à lever le doute sur l'ensemble.",
+      "evidence": {
+        "statements": "data/statements/ORAC/",
+        "reports": "data/extraction-reports/"
+      }
+    },
+    {
+      "id": "human-review-SDSC",
+      "type": "human-review",
+      "company": "SDSC",
+      "title": "Vérification humaine à échantillonner",
+      "detail": "SDSC — exercices 2023, 2024, 2025 : 19 valeurs extraites (2 non évaluées, jamais devinées) ; aucun exercice vérifié humainement — réserve « à vérifier avant de s'en servir ». Une comparaison au hasard de quelques valeurs avec les PDF suffit à lever le doute sur l'ensemble.",
+      "evidence": {
+        "statements": "data/statements/SDSC/",
+        "reports": "data/extraction-reports/"
+      }
+    },
+    {
+      "id": "human-review-SGBC",
+      "type": "human-review",
+      "company": "SGBC",
+      "title": "Vérification humaine à échantillonner",
+      "detail": "SGBC — exercices 2025 : 9 valeurs extraites (0 non évaluées, jamais devinées) ; aucun exercice vérifié humainement — réserve « à vérifier avant de s'en servir ». Une comparaison au hasard de quelques valeurs avec les PDF suffit à lever le doute sur l'ensemble.",
+      "evidence": {
+        "statements": "data/statements/SGBC/",
+        "reports": "data/extraction-reports/"
+      }
+    },
+    {
+      "id": "human-review-SIBC",
+      "type": "human-review",
+      "company": "SIBC",
+      "title": "Vérification humaine à échantillonner",
+      "detail": "SIBC — exercices 2025 : 9 valeurs extraites (0 non évaluées, jamais devinées) ; aucun exercice vérifié humainement — réserve « à vérifier avant de s'en servir ». Une comparaison au hasard de quelques valeurs avec les PDF suffit à lever le doute sur l'ensemble.",
+      "evidence": {
+        "statements": "data/statements/SIBC/",
+        "reports": "data/extraction-reports/"
+      }
+    },
+    {
+      "id": "human-review-SLBC",
+      "type": "human-review",
+      "company": "SLBC",
+      "title": "Vérification humaine à échantillonner",
+      "detail": "SLBC — exercices 2023, 2024, 2025 : 18 valeurs extraites (6 non évaluées, jamais devinées) ; 2/3 exercices vérifiés humainement. Une comparaison au hasard de quelques valeurs avec les PDF suffit à lever le doute sur l'ensemble.",
+      "evidence": {
+        "statements": "data/statements/SLBC/",
+        "reports": "data/extraction-reports/"
+      }
+    },
+    {
+      "id": "human-review-SNTS",
+      "type": "human-review",
+      "company": "SNTS",
+      "title": "Vérification humaine à échantillonner",
+      "detail": "SNTS — exercices 2023, 2024, 2025 : 27 valeurs extraites (4 non évaluées, jamais devinées) ; 1/3 exercices vérifiés humainement. Une comparaison au hasard de quelques valeurs avec les PDF suffit à lever le doute sur l'ensemble.",
+      "evidence": {
+        "statements": "data/statements/SNTS/",
+        "reports": "data/extraction-reports/"
+      }
+    },
+    {
+      "id": "human-review-STBC",
+      "type": "human-review",
+      "company": "STBC",
+      "title": "Vérification humaine à échantillonner",
+      "detail": "STBC — exercices 2023, 2024, 2025 : 23 valeurs extraites (1 non évaluées, jamais devinées) ; aucun exercice vérifié humainement — réserve « à vérifier avant de s'en servir ». Une comparaison au hasard de quelques valeurs avec les PDF suffit à lever le doute sur l'ensemble.",
+      "evidence": {
+        "statements": "data/statements/STBC/",
+        "reports": "data/extraction-reports/"
+      }
+    }
+  ]
+}

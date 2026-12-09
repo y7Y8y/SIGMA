@@ -186,6 +186,21 @@ def main() -> int:
     n_missing = sum(len(r["notEvaluated"]) for c in companies for r in c["records"])
     with_statements = sum(1 for c in companies if c["records"])
     OUT.parent.mkdir(parents=True, exist_ok=True)
+
+    # Pas de réécriture (ni de commit) si le contenu est inchangé :
+    # la date de génération seule ne justifie pas un commit.
+    new_payload = json.loads(json.dumps(dataset, ensure_ascii=False))
+    new_date = new_payload.pop("generatedAt", None)
+    if OUT.exists():
+        try:
+            old = json.loads(OUT.read_text())
+            old.pop("generatedAt", None)
+            if old == new_payload:
+                print("dataset : inchangé — pas de réécriture")
+                return 0
+        except json.JSONDecodeError:
+            pass
+    dataset["generatedAt"] = new_date
     OUT.write_text(json.dumps(dataset, ensure_ascii=False, indent=2) + "\n")
 
     if with_statements == 0 or n_values == 0:

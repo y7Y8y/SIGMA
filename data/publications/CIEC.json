@@ -6,7 +6,7 @@
     "authority": "official",
     "url": "https://www.brvm.org/fr/rapports-societe-cotes/cie-ci"
   },
-  "fetchedAt": "2026-12-07",
+  "fetchedAt": "2026-12-09",
   "rights": "usage privé d'analyse — référencer l'URL publique ; ne pas redistribuer le contenu des fichiers",
   "typeFacets": {
     "58": "Rapports annuels",
@@ -16,135 +16,22 @@
     "56": "Commentaires sur l'activité"
   },
   "issuerAliases": [],
-  "count": 93,
+  "count": 94,
   "anomalies": [],
   "publications": [
     {
-      "title": "CIE CI : Rapport d'activités - 1er semestre 2026",
-      "url": "https://www.brvm.org/sites/default/files/20261029_-_rapport_dactivites_-_1er_semestre_2026_-_cie_ci.pdf",
-      "publishedAt": "2026-10-29",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2026
-      }
-    },
-    {
-      "title": "CIE CI : Attestation des Commissaires Aux Comptes sur le rapport d'activités - 1er semestre 2026",
-      "url": "https://www.brvm.org/sites/default/files/20261029_-_attestation_des_commissaires_aux_comptes_sur_le_rapport_dactivites_-_1er_semestre_2026_-_cie_ci.pdf",
-      "publishedAt": "2026-10-29",
-      "type": "rapport_audit",
-      "period": {
-        "type": "H1",
-        "year": 2026
-      }
-    },
-    {
-      "title": "Etats financiers SYSCOHADA et IFRS - Exercice 2025 - CIE CI",
-      "url": "https://www.brvm.org/sites/default/files/20260520_-_etats_financiers_syscohada_et_ifrs_-_exercice_2025_-_cie_ci.pdf",
-      "publishedAt": "2026-05-20",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2025
-      }
-    },
-    {
-      "title": "CIE CÔTE D'IVOIRE : Rapport d'activités - 1er semestre 2025",
-      "url": "https://www.brvm.org/sites/default/files/20251030_-_rapport_dactivites_-_1er_semestre_2025_-_cie_ci.pdf",
-      "publishedAt": "2025-10-30",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2025
-      }
-    },
-    {
-      "title": "CIE CÔTE D'IVOIRE : Attestation des Commissaires Aux Comptes et Rapport d'activités - 1er semestre 2025",
-      "url": "https://www.brvm.org/sites/default/files/20251030_-_attestation_des_commissaires_aux_comptes_et_rapport_dactivites_-_1er_semestre_2025_-_cie_ci.pdf",
-      "publishedAt": "2025-10-30",
-      "type": "rapport_audit",
-      "period": {
-        "type": "H1",
-        "year": 2025
-      }
-    },
-    {
-      "title": "CIE SODE CÔTE D'IVOIRE : Etats financiers - Norme SYSCOHADA",
-      "url": "https://www.brvm.org/sites/default/files/20250430_-_etats_financiers_-_norme_syscohada_-_exercice_2024_-_cie_ci.pdf",
-      "publishedAt": "2025-04-30",
+      "title": "Etats financiers Exercice2016-CIE",
+      "url": "https://www.brvm.org/sites/default/files/20170427-etats_financiers_exercice2016-cie.pdf",
+      "publishedAt": null,
       "type": "etats_financiers_annuels",
       "period": null
     },
     {
-      "title": "CIE CI : Rapport d'activités certifié par les Commissaires Aux Comptes - 1er semestre 2024",
-      "url": "https://www.brvm.org/sites/default/files/20241030_-_rapport_dactivites_certifie_par_les_cacs_-_1er_semestre_2024_-_cie_ci.pdf",
-      "publishedAt": "2024-10-30",
-      "type": "rapport_audit",
-      "period": {
-        "type": "H1",
-        "year": 2024
-      }
-    },
-    {
-      "title": "CIE CI : Etats financiers - Exercice 2023",
-      "url": "https://www.brvm.org/sites/default/files/20240606_-_etats_financiers_-_exercice_2023_-_cie_ci.pdf",
-      "publishedAt": "2024-06-06",
+      "title": "Etats financiers Exercice2016 - CIE",
+      "url": "https://www.brvm.org/sites/default/files/20170427-etats_financiers_exercice2016-cie_1.pdf",
+      "publishedAt": null,
       "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2023
-      }
-    },
-    {
-      "title": "CIE CI : Etats financiers SYSCOHADA - Exercice 2023",
-      "url": "https://www.brvm.org/sites/default/files/20240502_-_etats_financiers_syscohada_-_exercice_2023_-_cie_ci.pdf",
-      "publishedAt": "2024-05-02",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2023
-      }
-    },
-    {
-      "title": "CIE CI : Rapport d'activités - 1er trimestre 2024",
-      "url": "https://www.brvm.org/sites/default/files/20240430_-_rapport_dactivites_-_1er_trimestre_2024_-_cie_ci.pdf",
-      "publishedAt": "2024-04-30",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2024
-      }
-    },
-    {
-      "title": "CIE CI : Rapport d'activités du 3ème trimestre 2023",
-      "url": "https://www.brvm.org/sites/default/files/20240131_-_rapport_dactivites_-_3eme_trimestre_2023_-_cie_ci.pdf",
-      "publishedAt": "2024-01-31",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2023
-      }
-    },
-    {
-      "title": "CIE CÔTE D'IVOIRE : Rapport d'activités - 1er Semestre 2023",
-      "url": "https://www.brvm.org/sites/default/files/20231031_-_rapport_dactivites_-_1er_semestre_2023_-_cie_ci.pdf",
-      "publishedAt": "2023-10-31",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2023
-      }
-    },
-    {
-      "title": "CIE CÔTE D'IVOIRE : Rapport d'activités consolidé - 1er Semestre 2023",
-      "url": "https://www.brvm.org/sites/default/files/20231031_-_rapport_dactivites_consolide_-_1er_semestre_2023_-_cie_ci.pdf",
-      "publishedAt": "2023-10-31",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2023
-      }
+      "period": null
     },
     {
       "title": "CIE CI : Etats financiers de synthèse exercice 2022",
@@ -157,186 +44,6 @@
       }
     },
     {
-      "title": "CIE CÔTE D'IVOIRE : Etats financiers IFRS Exercice 2022",
-      "url": "https://www.brvm.org/sites/default/files/20230427_-_etats_financiers_ifrs_exercice_2022_-_cie_ci.pdf",
-      "publishedAt": "2023-04-27",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2022
-      }
-    },
-    {
-      "title": "CIE CÔTE D'IVOIRE : Etats financiers Syscohada Exercice 2022",
-      "url": "https://www.brvm.org/sites/default/files/20230427_-_etats_financiers_syscohada_exercice_2022_-_cie_ci.pdf",
-      "publishedAt": "2023-04-27",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2022
-      }
-    },
-    {
-      "title": "CIE CÔTE D'IVOIRE : Etats financiers par secteur Syscohada Exercice 2022",
-      "url": "https://www.brvm.org/sites/default/files/20230427_-_etats_financiers_par_secteur_syscohada_exercice_2022_-_cie_ci.pdf",
-      "publishedAt": "2023-04-27",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2022
-      }
-    },
-    {
-      "title": "CIE CÔTE D'IVOIRE : Rapport d'activité du 1er semestre 2022",
-      "url": "https://www.brvm.org/sites/default/files/20221031_-_rapport_dactivite_-_1er_semestre_2022_-_cie_ci.pdf",
-      "publishedAt": "2022-10-31",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2022
-      }
-    },
-    {
-      "title": "CIE CÔTE D'IVOIRE : Attestation des Commissaires Aux Comptes du 1er semestre 2022",
-      "url": "https://www.brvm.org/sites/default/files/20221031_-_attestation_des_commissaires_aux_comptes_-_1er_semestre_2022_-_cie_ci.pdf",
-      "publishedAt": "2022-10-31",
-      "type": "rapport_audit",
-      "period": {
-        "type": "H1",
-        "year": 2022
-      }
-    },
-    {
-      "title": "CIE CI : Etats financiers Exercice 2021",
-      "url": "https://www.brvm.org/sites/default/files/20220603_-_etat_financier_exercice_2021_-_cie.pdf",
-      "publishedAt": "2022-06-03",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2021
-      }
-    },
-    {
-      "title": "CIE : Etats financiers IFRS exercice 2021",
-      "url": "https://www.brvm.org/sites/default/files/20220429_-_etats_financiers_ifrs_exercice_2021_-_cie.pdf",
-      "publishedAt": "2022-04-29",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2021
-      }
-    },
-    {
-      "title": "CIE : Etats financiers SYSCOHADA exercice 2021",
-      "url": "https://www.brvm.org/sites/default/files/20220429_-_etats_financiers_syscohada_exercice_2021_-_cie.pdf",
-      "publishedAt": "2022-04-29",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2021
-      }
-    },
-    {
-      "title": "CIE CI : Rapport d'activité du 1er semestre 2021",
-      "url": "https://www.brvm.org/sites/default/files/20211029_-_rapport_dactivite_du_1er_semestre_2021_-_cie_ci.pdf",
-      "publishedAt": "2021-10-29",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2021
-      }
-    },
-    {
-      "title": "CIE CI : Attestation des commissaires aux comptes du 1er semestre 2021",
-      "url": "https://www.brvm.org/sites/default/files/20211029_-_attestation_des_commissaires_aux_comptes_-_1er_semestre_2021_-_cie_ci.pdf",
-      "publishedAt": "2021-10-29",
-      "type": "rapport_audit",
-      "period": {
-        "type": "H1",
-        "year": 2021
-      }
-    },
-    {
-      "title": "CIE CI : Etats financiers exercice 2020",
-      "url": "https://www.brvm.org/sites/default/files/20210604_-_etats_financiers_exercice_2020_-_cie_ci.pdf",
-      "publishedAt": "2021-06-04",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2020
-      }
-    },
-    {
-      "title": "CIE CI : Etats financiers consolidés IFRS exercice 2020",
-      "url": "https://www.brvm.org/sites/default/files/20210604_-_etats_financiers_consolides_ifrs_exercice_2020_-_cie_ci_0.pdf",
-      "publishedAt": "2021-06-04",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2020
-      }
-    },
-    {
-      "title": "CIE CI : Attestation des Commissaires Aux Comptes du 1er semestre 2020",
-      "url": "https://www.brvm.org/sites/default/files/20201030_-_attestation_des_commissaires_aux_comptes_-_1er_semestre_2020_-_cie_ci.pdf",
-      "publishedAt": "2020-10-30",
-      "type": "rapport_audit",
-      "period": {
-        "type": "H1",
-        "year": 2020
-      }
-    },
-    {
-      "title": "CIE CI : Rapport d'activités au 1er semestre 2020",
-      "url": "https://www.brvm.org/sites/default/files/20201030_-_rapport_dactivites_du_1er_semestre_2020_-_cie_ci.pdf",
-      "publishedAt": "2020-10-30",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2020
-      }
-    },
-    {
-      "title": "CIE CI : Etats financiers certifiés - exercice 2019",
-      "url": "https://www.brvm.org/sites/default/files/20200612_-_etats_financiers_certifies_-_exercice_2019_-_cie_ci.pdf",
-      "publishedAt": "2020-06-12",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2019
-      }
-    },
-    {
-      "title": "CIE CI : Etats financiers – exercice 2019",
-      "url": "https://www.brvm.org/sites/default/files/20200519_-_etats_financiers_exercice_2019_-_cie_ci.pdf",
-      "publishedAt": "2020-05-19",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2019
-      }
-    },
-    {
-      "title": "CIE CI : Rapport d'activité du 1er trimestre 2020",
-      "url": "https://www.brvm.org/sites/default/files/20200519_-_rapport_dactivite_du_1er_trimestre_2020_-_cie_ci.pdf",
-      "publishedAt": "2020-05-19",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2020
-      }
-    },
-    {
-      "title": "CIE CI : Attestation des Commissaires Aux Comptes et Rapport d'activités au 1er semestre 2019",
-      "url": "https://www.brvm.org/sites/default/files/20191031_-_attestation_des_cac_et_rapport_dactivite_semestriel_du_1er_semestre_-_cie_ci.pdf",
-      "publishedAt": "2019-10-31",
-      "type": "rapport_audit",
-      "period": {
-        "type": "H1",
-        "year": 2019
-      }
-    },
-    {
       "title": "CIE CI : Rapport Annuel 2018",
       "url": "https://www.brvm.org/sites/default/files/rapport_annuel_2018_cie.pdf",
       "publishedAt": null,
@@ -344,377 +51,183 @@
       "period": null
     },
     {
-      "title": "CIE CI : Etats financiers Exercice 2018",
-      "url": "https://www.brvm.org/sites/default/files/20190524_-_etats_financiers_exercice_2018_-_cie_ci_v2.pdf",
-      "publishedAt": "2019-05-24",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2018
-      }
-    },
-    {
-      "title": "CIE CI : Etats financiers Exercice 2018",
-      "url": "https://www.brvm.org/sites/default/files/20190429_-_etats_financiers_exercice_2018_-_cie_ci.pdf",
-      "publishedAt": "2019-04-29",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2018
-      }
-    },
-    {
-      "title": "CIE CI : Rapport d’activités du 3ème trimestre 2018",
-      "url": "https://www.brvm.org/sites/default/files/20181102_-_rapport_dactivites_du_3eme_trimestre_2018_-cie_ci.pdf",
-      "publishedAt": "2018-11-02",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2018
-      }
-    },
-    {
-      "title": "CIE CI : Rapport d’activités du 1er semestre 2018",
-      "url": "https://www.brvm.org/sites/default/files/20181031_-_rapport_dactivites_du_1er_semestre_2018_-_cie_ci.pdf",
-      "publishedAt": "2018-10-31",
+      "title": "Rapport semestriel - CIE CI - Exercice 2000",
+      "url": "https://www.brvm.org/sites/default/files/20010209_-_rs_-_cie_ci_-_exercice_2000.pdf",
+      "publishedAt": "2001-02-09",
       "type": "rapport_activites_semestriel",
       "period": {
-        "type": "H1",
-        "year": 2018
-      }
-    },
-    {
-      "title": "CIE CI : Attestation des Commissaires aux comptes du rapport d'activités du 1er semestre 2018",
-      "url": "https://www.brvm.org/sites/default/files/20181031_-_attestation_des_commissaires_aux_comptes_du_rapport_dactivites_du_1er_semestre_2018_-_cie_ci.pdf",
-      "publishedAt": "2018-10-31",
-      "type": "rapport_audit",
-      "period": {
-        "type": "H1",
-        "year": 2018
-      }
-    },
-    {
-      "title": "CIE CÔTE D'IVOIRE : Etats financiers exercice 2017",
-      "url": "https://www.brvm.org/sites/default/files/20180430_-_etats_financiers_2017_cie_corriges.pdf",
-      "publishedAt": "2018-04-30",
-      "type": "etats_financiers_annuels",
-      "period": {
         "type": "FY",
-        "year": 2017
+        "year": 2000
       }
     },
     {
-      "title": "CIE CI : Etats financiers exercice 2017",
-      "url": "https://www.brvm.org/sites/default/files/20180427_-_etats_financiers_2017_cie.pdf",
-      "publishedAt": "2018-04-27",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2017
-      }
-    },
-    {
-      "title": "Rapport d'Activité 1er Semestre 2017 - CIE CI",
-      "url": "https://www.brvm.org/sites/default/files/20171030_-_publication_resultats_semestriels_juin_2017_cie_ci.pdf",
-      "publishedAt": "2017-10-30",
+      "title": "Rapport semestriel - CIE CI - Exercice 2004",
+      "url": "https://www.brvm.org/sites/default/files/20040630_-_rs_-_cie_ci_-_exercice_2004.pdf",
+      "publishedAt": "2004-06-30",
       "type": "rapport_activites_semestriel",
       "period": {
-        "type": "H1",
-        "year": 2017
+        "type": "FY",
+        "year": 2004
       }
     },
     {
-      "title": "Etats financiers Exercice2016 - CIE",
-      "url": "https://www.brvm.org/sites/default/files/20170427-etats_financiers_exercice2016-cie_1.pdf",
-      "publishedAt": null,
-      "type": "etats_financiers_annuels",
-      "period": null
+      "title": "Rapport semestriel - CIE CI - Exercice 2005",
+      "url": "https://www.brvm.org/sites/default/files/20051102_-_rs_-_cie_ci_-_exercice_2005.pdf",
+      "publishedAt": "2005-11-02",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2005
+      }
     },
     {
-      "title": "Etats financiers Exercice2016-CIE",
-      "url": "https://www.brvm.org/sites/default/files/20170427-etats_financiers_exercice2016-cie.pdf",
-      "publishedAt": null,
-      "type": "etats_financiers_annuels",
-      "period": null
+      "title": "Rapport semestriel - CIE CI - Exercice 2006",
+      "url": "https://www.brvm.org/sites/default/files/20061106_-_rs_-_cie_ci_-_exercice_2006.pdf",
+      "publishedAt": "2006-11-06",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2006
+      }
     },
     {
-      "title": "Rapport annuel Exercice 2015 CIE CI",
-      "url": "https://www.brvm.org/sites/default/files/20160728_-_ra_-_cie_ci_-_exercice_2015.pdf",
-      "publishedAt": "2016-07-28",
+      "title": "Rapport semestriel - CIE CI - Exercice 2007",
+      "url": "https://www.brvm.org/sites/default/files/20071102_-_rs_-_cie_ci_-_exercice_2007.pdf",
+      "publishedAt": "2007-11-02",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2007
+      }
+    },
+    {
+      "title": "Rapport semestriel - CIE CI - Exercice 2008",
+      "url": "https://www.brvm.org/sites/default/files/20081031_-_rs_-_cie_ci_-_exercice_2008.pdf",
+      "publishedAt": "2008-10-31",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2008
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - CIE CI - Exercice 2008",
+      "url": "https://www.brvm.org/sites/default/files/20090430_-_efp_-_cie_ci_-_exercice_2008.pdf",
+      "publishedAt": "2009-04-30",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2008
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 1998 CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_cie_ci_-_exercice_1998.pdf",
+      "publishedAt": "2009-05-30",
       "type": "rapport_activites_annuel",
       "period": {
         "type": "FY",
-        "year": 2015
+        "year": 1998
       }
     },
     {
-      "title": "Commentaires sur activités annuelles - CIE CI - Exercice 2014",
-      "url": "https://www.brvm.org/sites/default/files/20160714_-_caa_-_cie_ci_-_exercice_2014.pdf",
-      "publishedAt": "2016-07-14",
+      "title": "Rapport annuel Exercice 1999 CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_cie_ci_-_exercice_1999.pdf",
+      "publishedAt": "2009-05-30",
       "type": "rapport_activites_annuel",
       "period": {
         "type": "FY",
-        "year": 2014
+        "year": 1999
       }
     },
     {
-      "title": "Commentaires sur activités annuelles - CIE CI - Exercice 2015",
-      "url": "https://www.brvm.org/sites/default/files/20160714_-_caa_-_cie_ci_-_exercice_2015.pdf",
-      "publishedAt": "2016-07-14",
+      "title": "Rapport annuel Exercice 2000 CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_cie_ci_-_exercice_2000.pdf",
+      "publishedAt": "2009-05-30",
       "type": "rapport_activites_annuel",
       "period": {
         "type": "FY",
-        "year": 2015
+        "year": 2000
       }
     },
     {
-      "title": "Commentaires sur activités semestrielles - CIE CI - Exercice 2015",
-      "url": "https://www.brvm.org/sites/default/files/20160714_-_cas_-_cie_ci_-_exercice_2015.pdf",
-      "publishedAt": "2016-07-14",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2015
-      }
-    },
-    {
-      "title": "Etats financiers provisoires - CIE CI - Exercice 2015",
-      "url": "https://www.brvm.org/sites/default/files/20160610_-_efp_-_cie_ci_-_exercice_2015.pdf",
-      "publishedAt": "2016-06-10",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2015
-      }
-    },
-    {
-      "title": "Rapport troisième trimestre - CIE CI - Exercice 2015",
-      "url": "https://www.brvm.org/sites/default/files/20160105_-_rt3_-_cie_ci_-_exercice_2015.pdf",
-      "publishedAt": "2016-01-05",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2015
-      }
-    },
-    {
-      "title": "Rapport semestriel - CIE CI - Exercice 2015",
-      "url": "https://www.brvm.org/sites/default/files/20151030_-_rs_-_cie_ci_-_exercice_2015.pdf",
-      "publishedAt": "2015-10-30",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2015
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2013 CIE CI",
-      "url": "https://www.brvm.org/sites/default/files/20150729_-_ra_-_cie_ci_-_exercice_2013.pdf",
-      "publishedAt": "2015-07-29",
+      "title": "Rapport annuel Exercice 2001 CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_cie_ci_-_exercice_2001.pdf",
+      "publishedAt": "2009-05-30",
       "type": "rapport_activites_annuel",
       "period": {
         "type": "FY",
-        "year": 2013
+        "year": 2001
       }
     },
     {
-      "title": "Rapport annuel Exercice 2014 CIE CI",
-      "url": "https://www.brvm.org/sites/default/files/20150707_-_ra_-_cie_ci_-_exercice_2014.pdf",
-      "publishedAt": "2015-07-07",
+      "title": "Rapport annuel Exercice 2002 CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_cie_ci_-_exercice_2002.pdf",
+      "publishedAt": "2009-05-30",
       "type": "rapport_activites_annuel",
       "period": {
         "type": "FY",
-        "year": 2014
+        "year": 2002
       }
     },
     {
-      "title": "Etats financiers provisoires - CIE CI - Exercice 2014",
-      "url": "https://www.brvm.org/sites/default/files/20150310_-_efp_-_cie_ci_-_exercice_2014.pdf",
-      "publishedAt": "2015-03-10",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2014
-      }
-    },
-    {
-      "title": "Rapport semestriel - CIE CI - Exercice 2014",
-      "url": "https://www.brvm.org/sites/default/files/20141024_-_rs_-_cie_ci_-_exercice_2014.pdf",
-      "publishedAt": "2014-10-24",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2014
-      }
-    },
-    {
-      "title": "Etats financiers provisoires - CIE CI - Exercice 2013",
-      "url": "https://www.brvm.org/sites/default/files/20140430_-_efp_-_cie_ci_-_exercice_2013.pdf",
-      "publishedAt": "2014-04-30",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2013
-      }
-    },
-    {
-      "title": "Rapport semestriel - CIE CI - Exercice 2013",
-      "url": "https://www.brvm.org/sites/default/files/20131018_-_rs_-_cie_ci_-_exercice_2013.pdf",
-      "publishedAt": "2013-10-18",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2013
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2012 CIE CI",
-      "url": "https://www.brvm.org/sites/default/files/20130820_-_ra_-_cie_ci_-_exercice_2012.pdf",
-      "publishedAt": "2013-08-20",
+      "title": "Rapport annuel Exercice 2003 CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_cie_ci_-_exercice_2003.pdf",
+      "publishedAt": "2009-05-30",
       "type": "rapport_activites_annuel",
       "period": {
         "type": "FY",
-        "year": 2012
+        "year": 2003
       }
     },
     {
-      "title": "Etats financiers approuvés - CIE CI - Exercice 2012",
-      "url": "https://www.brvm.org/sites/default/files/20130717_-_efa_-_cie_ci_-_exercice_2012.pdf",
-      "publishedAt": "2013-07-17",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2012
-      }
-    },
-    {
-      "title": "Etats financiers provisoires - CIE CI - Exercice 2012",
-      "url": "https://www.brvm.org/sites/default/files/20130405_-_efp_-_cie_ci_-_exercice_2012.pdf",
-      "publishedAt": "2013-04-05",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2012
-      }
-    },
-    {
-      "title": "Rapport semestriel - CIE CI - Exercice 2012",
-      "url": "https://www.brvm.org/sites/default/files/20121025_-_rs_-_cie_ci_-_exercice_2012.pdf",
-      "publishedAt": "2012-10-25",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2012
-      }
-    },
-    {
-      "title": "Etats financiers approuvés - CIE CI - Exercice 2011",
-      "url": "https://www.brvm.org/sites/default/files/20120731_-_efa_-_cie_ci_-_exercice_2011.pdf",
-      "publishedAt": "2012-07-31",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2011
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2011 CIE CI",
-      "url": "https://www.brvm.org/sites/default/files/20120720_-_ra_-_cie_ci_-_exercice_2011.pdf",
-      "publishedAt": "2012-07-20",
+      "title": "Rapport annuel Exercice 2004 CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_cie_ci_-_exercice_2004.pdf",
+      "publishedAt": "2009-05-30",
       "type": "rapport_activites_annuel",
       "period": {
         "type": "FY",
-        "year": 2011
+        "year": 2004
       }
     },
     {
-      "title": "Etats financiers provisoires - CIE CI - Exercice 2011",
-      "url": "https://www.brvm.org/sites/default/files/20120330_-_efp_-_cie_ci_-_exercice_2011.pdf",
-      "publishedAt": "2012-03-30",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2011
-      }
-    },
-    {
-      "title": "Rapport semestriel - CIE CI - Exercice 2011",
-      "url": "https://www.brvm.org/sites/default/files/20111026_-_rs_-_cie_ci_-_exercice_2011.pdf",
-      "publishedAt": "2011-10-26",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2011
-      }
-    },
-    {
-      "title": "Etats financiers approuvés - CIE CI - Exercice 2010",
-      "url": "https://www.brvm.org/sites/default/files/20110725_-_efa_-_cie_ci_-_exercice_2010.pdf",
-      "publishedAt": "2011-07-25",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2010
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2010 CIE CI",
-      "url": "https://www.brvm.org/sites/default/files/20110617_-_ra_-_cie_ci_-_exercice_2010.pdf",
-      "publishedAt": "2011-06-17",
+      "title": "Rapport annuel Exercice 2005 CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_cie_ci_-_exercice_2005.pdf",
+      "publishedAt": "2009-05-30",
       "type": "rapport_activites_annuel",
       "period": {
         "type": "FY",
-        "year": 2010
+        "year": 2005
       }
     },
     {
-      "title": "Etats financiers provisoires - CIE CI - Exercice 2010",
-      "url": "https://www.brvm.org/sites/default/files/20110526_-_efp_-_cie_ci_-_exercice_2010.pdf",
-      "publishedAt": "2011-05-26",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2010
-      }
-    },
-    {
-      "title": "Rapport semestriel - CIE CI - Exercice 2010",
-      "url": "https://www.brvm.org/sites/default/files/20101015_-_rs_-_cie_ci_-_exercice_2010.pdf",
-      "publishedAt": "2010-10-15",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2010
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2009 CIE CI",
-      "url": "https://www.brvm.org/sites/default/files/20100720_-_ra_-_cie_ci_-_exercice_2009.pdf",
-      "publishedAt": "2010-07-20",
+      "title": "Rapport annuel Exercice 2006 CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20090611_-_ra_-_cie_ci_-_exercice_2006.pdf",
+      "publishedAt": "2009-06-11",
       "type": "rapport_activites_annuel",
       "period": {
         "type": "FY",
-        "year": 2009
+        "year": 2006
       }
     },
     {
-      "title": "Etats financiers provisoires - CIE CI - Exercice 2009",
-      "url": "https://www.brvm.org/sites/default/files/20100429_-_efp_-_cie_ci_-_exercice_2009.pdf",
-      "publishedAt": "2010-04-29",
-      "type": "etats_financiers_annuels",
+      "title": "Rapport annuel Exercice 2007 CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20090611_-_ra_-_cie_ci_-_exercice_2007.pdf",
+      "publishedAt": "2009-06-11",
+      "type": "rapport_activites_annuel",
       "period": {
         "type": "FY",
-        "year": 2009
+        "year": 2007
       }
     },
     {
-      "title": "Rapport semestriel - CIE CI - Exercice 2009",
-      "url": "https://www.brvm.org/sites/default/files/20091030_-_rs_-_cie_ci_-_exercice_2009.pdf",
-      "publishedAt": "2009-10-30",
-      "type": "rapport_activites_semestriel",
+      "title": "Rapport annuel Exercice 2008 CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20090723_-_ra_-_cie_ci_-_exercice_2008.pdf",
+      "publishedAt": "2009-07-23",
+      "type": "rapport_activites_annuel",
       "period": {
         "type": "FY",
-        "year": 2009
+        "year": 2008
       }
     },
     {
@@ -768,173 +281,670 @@
       }
     },
     {
-      "title": "Rapport annuel Exercice 2008 CIE CI",
-      "url": "https://www.brvm.org/sites/default/files/20090723_-_ra_-_cie_ci_-_exercice_2008.pdf",
-      "publishedAt": "2009-07-23",
-      "type": "rapport_activites_annuel",
+      "title": "Rapport semestriel - CIE CI - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20091030_-_rs_-_cie_ci_-_exercice_2009.pdf",
+      "publishedAt": "2009-10-30",
+      "type": "rapport_activites_semestriel",
       "period": {
         "type": "FY",
-        "year": 2008
+        "year": 2009
       }
     },
     {
-      "title": "Rapport annuel Exercice 2006 CIE CI",
-      "url": "https://www.brvm.org/sites/default/files/20090611_-_ra_-_cie_ci_-_exercice_2006.pdf",
-      "publishedAt": "2009-06-11",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2006
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2007 CIE CI",
-      "url": "https://www.brvm.org/sites/default/files/20090611_-_ra_-_cie_ci_-_exercice_2007.pdf",
-      "publishedAt": "2009-06-11",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2007
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2002 CIE CI",
-      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_cie_ci_-_exercice_2002.pdf",
-      "publishedAt": "2009-05-30",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2002
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2001 CIE CI",
-      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_cie_ci_-_exercice_2001.pdf",
-      "publishedAt": "2009-05-30",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2001
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2003 CIE CI",
-      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_cie_ci_-_exercice_2003.pdf",
-      "publishedAt": "2009-05-30",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2003
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2004 CIE CI",
-      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_cie_ci_-_exercice_2004.pdf",
-      "publishedAt": "2009-05-30",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2004
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2005 CIE CI",
-      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_cie_ci_-_exercice_2005.pdf",
-      "publishedAt": "2009-05-30",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2005
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 1998 CIE CI",
-      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_cie_ci_-_exercice_1998.pdf",
-      "publishedAt": "2009-05-30",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 1998
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 1999 CIE CI",
-      "url": "https://www.brvm.org/sites/default/files/20090530_-_ra_-_cie_ci_-_exercice_1999.pdf",
-      "publishedAt": "2009-05-30",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 1999
-      }
-    },
-    {
-      "title": "Etats financiers provisoires - CIE CI - Exercice 2008",
-      "url": "https://www.brvm.org/sites/default/files/20090430_-_efp_-_cie_ci_-_exercice_2008.pdf",
-      "publishedAt": "2009-04-30",
+      "title": "Etats financiers provisoires - CIE CI - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20100429_-_efp_-_cie_ci_-_exercice_2009.pdf",
+      "publishedAt": "2010-04-29",
       "type": "etats_financiers_annuels",
       "period": {
         "type": "FY",
-        "year": 2008
+        "year": 2009
       }
     },
     {
-      "title": "Rapport semestriel - CIE CI - Exercice 2008",
-      "url": "https://www.brvm.org/sites/default/files/20081031_-_rs_-_cie_ci_-_exercice_2008.pdf",
-      "publishedAt": "2008-10-31",
-      "type": "rapport_activites_semestriel",
+      "title": "Rapport annuel Exercice 2009 CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20100720_-_ra_-_cie_ci_-_exercice_2009.pdf",
+      "publishedAt": "2010-07-20",
+      "type": "rapport_activites_annuel",
       "period": {
         "type": "FY",
-        "year": 2008
+        "year": 2009
       }
     },
     {
-      "title": "Rapport semestriel - CIE CI - Exercice 2007",
-      "url": "https://www.brvm.org/sites/default/files/20071102_-_rs_-_cie_ci_-_exercice_2007.pdf",
-      "publishedAt": "2007-11-02",
+      "title": "Rapport semestriel - CIE CI - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20101015_-_rs_-_cie_ci_-_exercice_2010.pdf",
+      "publishedAt": "2010-10-15",
       "type": "rapport_activites_semestriel",
       "period": {
         "type": "FY",
-        "year": 2007
+        "year": 2010
       }
     },
     {
-      "title": "Rapport semestriel - CIE CI - Exercice 2006",
-      "url": "https://www.brvm.org/sites/default/files/20061106_-_rs_-_cie_ci_-_exercice_2006.pdf",
-      "publishedAt": "2006-11-06",
-      "type": "rapport_activites_semestriel",
+      "title": "Etats financiers provisoires - CIE CI - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20110526_-_efp_-_cie_ci_-_exercice_2010.pdf",
+      "publishedAt": "2011-05-26",
+      "type": "etats_financiers_annuels",
       "period": {
         "type": "FY",
-        "year": 2006
+        "year": 2010
       }
     },
     {
-      "title": "Rapport semestriel - CIE CI - Exercice 2005",
-      "url": "https://www.brvm.org/sites/default/files/20051102_-_rs_-_cie_ci_-_exercice_2005.pdf",
-      "publishedAt": "2005-11-02",
-      "type": "rapport_activites_semestriel",
+      "title": "Rapport annuel Exercice 2010 CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20110617_-_ra_-_cie_ci_-_exercice_2010.pdf",
+      "publishedAt": "2011-06-17",
+      "type": "rapport_activites_annuel",
       "period": {
         "type": "FY",
-        "year": 2005
+        "year": 2010
       }
     },
     {
-      "title": "Rapport semestriel - CIE CI - Exercice 2004",
-      "url": "https://www.brvm.org/sites/default/files/20040630_-_rs_-_cie_ci_-_exercice_2004.pdf",
-      "publishedAt": "2004-06-30",
-      "type": "rapport_activites_semestriel",
+      "title": "Etats financiers approuvés - CIE CI - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20110725_-_efa_-_cie_ci_-_exercice_2010.pdf",
+      "publishedAt": "2011-07-25",
+      "type": "etats_financiers_annuels",
       "period": {
         "type": "FY",
-        "year": 2004
+        "year": 2010
       }
     },
     {
-      "title": "Rapport semestriel - CIE CI - Exercice 2000",
-      "url": "https://www.brvm.org/sites/default/files/20010209_-_rs_-_cie_ci_-_exercice_2000.pdf",
-      "publishedAt": "2001-02-09",
+      "title": "Rapport semestriel - CIE CI - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20111026_-_rs_-_cie_ci_-_exercice_2011.pdf",
+      "publishedAt": "2011-10-26",
       "type": "rapport_activites_semestriel",
       "period": {
         "type": "FY",
-        "year": 2000
+        "year": 2011
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - CIE CI - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20120330_-_efp_-_cie_ci_-_exercice_2011.pdf",
+      "publishedAt": "2012-03-30",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2011 CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20120720_-_ra_-_cie_ci_-_exercice_2011.pdf",
+      "publishedAt": "2012-07-20",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - CIE CI - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20120731_-_efa_-_cie_ci_-_exercice_2011.pdf",
+      "publishedAt": "2012-07-31",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Rapport semestriel - CIE CI - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20121025_-_rs_-_cie_ci_-_exercice_2012.pdf",
+      "publishedAt": "2012-10-25",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - CIE CI - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20130405_-_efp_-_cie_ci_-_exercice_2012.pdf",
+      "publishedAt": "2013-04-05",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - CIE CI - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20130717_-_efa_-_cie_ci_-_exercice_2012.pdf",
+      "publishedAt": "2013-07-17",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2012 CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20130820_-_ra_-_cie_ci_-_exercice_2012.pdf",
+      "publishedAt": "2013-08-20",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Rapport semestriel - CIE CI - Exercice 2013",
+      "url": "https://www.brvm.org/sites/default/files/20131018_-_rs_-_cie_ci_-_exercice_2013.pdf",
+      "publishedAt": "2013-10-18",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - CIE CI - Exercice 2013",
+      "url": "https://www.brvm.org/sites/default/files/20140430_-_efp_-_cie_ci_-_exercice_2013.pdf",
+      "publishedAt": "2014-04-30",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Rapport semestriel - CIE CI - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20141024_-_rs_-_cie_ci_-_exercice_2014.pdf",
+      "publishedAt": "2014-10-24",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - CIE CI - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20150310_-_efp_-_cie_ci_-_exercice_2014.pdf",
+      "publishedAt": "2015-03-10",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2014 CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20150707_-_ra_-_cie_ci_-_exercice_2014.pdf",
+      "publishedAt": "2015-07-07",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2013 CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20150729_-_ra_-_cie_ci_-_exercice_2013.pdf",
+      "publishedAt": "2015-07-29",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Rapport semestriel - CIE CI - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20151030_-_rs_-_cie_ci_-_exercice_2015.pdf",
+      "publishedAt": "2015-10-30",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Rapport troisième trimestre - CIE CI - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20160105_-_rt3_-_cie_ci_-_exercice_2015.pdf",
+      "publishedAt": "2016-01-05",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - CIE CI - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20160610_-_efp_-_cie_ci_-_exercice_2015.pdf",
+      "publishedAt": "2016-06-10",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Commentaires sur activités annuelles - CIE CI - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20160714_-_caa_-_cie_ci_-_exercice_2014.pdf",
+      "publishedAt": "2016-07-14",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Commentaires sur activités annuelles - CIE CI - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20160714_-_caa_-_cie_ci_-_exercice_2015.pdf",
+      "publishedAt": "2016-07-14",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Commentaires sur activités semestrielles - CIE CI - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20160714_-_cas_-_cie_ci_-_exercice_2015.pdf",
+      "publishedAt": "2016-07-14",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2015 CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20160728_-_ra_-_cie_ci_-_exercice_2015.pdf",
+      "publishedAt": "2016-07-28",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Rapport d'Activité 1er Semestre 2017 - CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20171030_-_publication_resultats_semestriels_juin_2017_cie_ci.pdf",
+      "publishedAt": "2017-10-30",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2017
+      }
+    },
+    {
+      "title": "CIE CI : Etats financiers exercice 2017",
+      "url": "https://www.brvm.org/sites/default/files/20180427_-_etats_financiers_2017_cie.pdf",
+      "publishedAt": "2018-04-27",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2017
+      }
+    },
+    {
+      "title": "CIE CÔTE D'IVOIRE : Etats financiers exercice 2017",
+      "url": "https://www.brvm.org/sites/default/files/20180430_-_etats_financiers_2017_cie_corriges.pdf",
+      "publishedAt": "2018-04-30",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2017
+      }
+    },
+    {
+      "title": "CIE CI : Attestation des Commissaires aux comptes du rapport d'activités du 1er semestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20181031_-_attestation_des_commissaires_aux_comptes_du_rapport_dactivites_du_1er_semestre_2018_-_cie_ci.pdf",
+      "publishedAt": "2018-10-31",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "CIE CI : Rapport d’activités du 1er semestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20181031_-_rapport_dactivites_du_1er_semestre_2018_-_cie_ci.pdf",
+      "publishedAt": "2018-10-31",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "CIE CI : Rapport d’activités du 3ème trimestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20181102_-_rapport_dactivites_du_3eme_trimestre_2018_-cie_ci.pdf",
+      "publishedAt": "2018-11-02",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2018
+      }
+    },
+    {
+      "title": "CIE CI : Etats financiers Exercice 2018",
+      "url": "https://www.brvm.org/sites/default/files/20190429_-_etats_financiers_exercice_2018_-_cie_ci.pdf",
+      "publishedAt": "2019-04-29",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2018
+      }
+    },
+    {
+      "title": "CIE CI : Etats financiers Exercice 2018",
+      "url": "https://www.brvm.org/sites/default/files/20190524_-_etats_financiers_exercice_2018_-_cie_ci_v2.pdf",
+      "publishedAt": "2019-05-24",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2018
+      }
+    },
+    {
+      "title": "CIE CI : Attestation des Commissaires Aux Comptes et Rapport d'activités au 1er semestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20191031_-_attestation_des_cac_et_rapport_dactivite_semestriel_du_1er_semestre_-_cie_ci.pdf",
+      "publishedAt": "2019-10-31",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "CIE CI : Etats financiers – exercice 2019",
+      "url": "https://www.brvm.org/sites/default/files/20200519_-_etats_financiers_exercice_2019_-_cie_ci.pdf",
+      "publishedAt": "2020-05-19",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "CIE CI : Rapport d'activité du 1er trimestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20200519_-_rapport_dactivite_du_1er_trimestre_2020_-_cie_ci.pdf",
+      "publishedAt": "2020-05-19",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "CIE CI : Etats financiers certifiés - exercice 2019",
+      "url": "https://www.brvm.org/sites/default/files/20200612_-_etats_financiers_certifies_-_exercice_2019_-_cie_ci.pdf",
+      "publishedAt": "2020-06-12",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "CIE CI : Attestation des Commissaires Aux Comptes du 1er semestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20201030_-_attestation_des_commissaires_aux_comptes_-_1er_semestre_2020_-_cie_ci.pdf",
+      "publishedAt": "2020-10-30",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "CIE CI : Rapport d'activités au 1er semestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20201030_-_rapport_dactivites_du_1er_semestre_2020_-_cie_ci.pdf",
+      "publishedAt": "2020-10-30",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "CIE CI : Etats financiers consolidés IFRS exercice 2020",
+      "url": "https://www.brvm.org/sites/default/files/20210604_-_etats_financiers_consolides_ifrs_exercice_2020_-_cie_ci_0.pdf",
+      "publishedAt": "2021-06-04",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2020
+      }
+    },
+    {
+      "title": "CIE CI : Etats financiers exercice 2020",
+      "url": "https://www.brvm.org/sites/default/files/20210604_-_etats_financiers_exercice_2020_-_cie_ci.pdf",
+      "publishedAt": "2021-06-04",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2020
+      }
+    },
+    {
+      "title": "CIE CI : Attestation des commissaires aux comptes du 1er semestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20211029_-_attestation_des_commissaires_aux_comptes_-_1er_semestre_2021_-_cie_ci.pdf",
+      "publishedAt": "2021-10-29",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "CIE CI : Rapport d'activité du 1er semestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20211029_-_rapport_dactivite_du_1er_semestre_2021_-_cie_ci.pdf",
+      "publishedAt": "2021-10-29",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "CIE : Etats financiers IFRS exercice 2021",
+      "url": "https://www.brvm.org/sites/default/files/20220429_-_etats_financiers_ifrs_exercice_2021_-_cie.pdf",
+      "publishedAt": "2022-04-29",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2021
+      }
+    },
+    {
+      "title": "CIE : Etats financiers SYSCOHADA exercice 2021",
+      "url": "https://www.brvm.org/sites/default/files/20220429_-_etats_financiers_syscohada_exercice_2021_-_cie.pdf",
+      "publishedAt": "2022-04-29",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2021
+      }
+    },
+    {
+      "title": "CIE CI : Etats financiers Exercice 2021",
+      "url": "https://www.brvm.org/sites/default/files/20220603_-_etat_financier_exercice_2021_-_cie.pdf",
+      "publishedAt": "2022-06-03",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2021
+      }
+    },
+    {
+      "title": "CIE CÔTE D'IVOIRE : Attestation des Commissaires Aux Comptes du 1er semestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221031_-_attestation_des_commissaires_aux_comptes_-_1er_semestre_2022_-_cie_ci.pdf",
+      "publishedAt": "2022-10-31",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "CIE CÔTE D'IVOIRE : Rapport d'activité du 1er semestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221031_-_rapport_dactivite_-_1er_semestre_2022_-_cie_ci.pdf",
+      "publishedAt": "2022-10-31",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "CIE CÔTE D'IVOIRE : Etats financiers IFRS Exercice 2022",
+      "url": "https://www.brvm.org/sites/default/files/20230427_-_etats_financiers_ifrs_exercice_2022_-_cie_ci.pdf",
+      "publishedAt": "2023-04-27",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2022
+      }
+    },
+    {
+      "title": "CIE CÔTE D'IVOIRE : Etats financiers par secteur Syscohada Exercice 2022",
+      "url": "https://www.brvm.org/sites/default/files/20230427_-_etats_financiers_par_secteur_syscohada_exercice_2022_-_cie_ci.pdf",
+      "publishedAt": "2023-04-27",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2022
+      }
+    },
+    {
+      "title": "CIE CÔTE D'IVOIRE : Etats financiers Syscohada Exercice 2022",
+      "url": "https://www.brvm.org/sites/default/files/20230427_-_etats_financiers_syscohada_exercice_2022_-_cie_ci.pdf",
+      "publishedAt": "2023-04-27",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2022
+      }
+    },
+    {
+      "title": "CIE CÔTE D'IVOIRE : Rapport d'activités - 1er Semestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20231031_-_rapport_dactivites_-_1er_semestre_2023_-_cie_ci.pdf",
+      "publishedAt": "2023-10-31",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2023
+      }
+    },
+    {
+      "title": "CIE CÔTE D'IVOIRE : Rapport d'activités consolidé - 1er Semestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20231031_-_rapport_dactivites_consolide_-_1er_semestre_2023_-_cie_ci.pdf",
+      "publishedAt": "2023-10-31",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2023
+      }
+    },
+    {
+      "title": "CIE CI : Rapport d'activités du 3ème trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20240131_-_rapport_dactivites_-_3eme_trimestre_2023_-_cie_ci.pdf",
+      "publishedAt": "2024-01-31",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2023
+      }
+    },
+    {
+      "title": "CIE CI : Rapport d'activités - 1er trimestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20240430_-_rapport_dactivites_-_1er_trimestre_2024_-_cie_ci.pdf",
+      "publishedAt": "2024-04-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "CIE CI : Etats financiers SYSCOHADA - Exercice 2023",
+      "url": "https://www.brvm.org/sites/default/files/20240502_-_etats_financiers_syscohada_-_exercice_2023_-_cie_ci.pdf",
+      "publishedAt": "2024-05-02",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2023
+      }
+    },
+    {
+      "title": "CIE CI : Etats financiers - Exercice 2023",
+      "url": "https://www.brvm.org/sites/default/files/20240606_-_etats_financiers_-_exercice_2023_-_cie_ci.pdf",
+      "publishedAt": "2024-06-06",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2023
+      }
+    },
+    {
+      "title": "CIE CI : Rapport d'activités certifié par les Commissaires Aux Comptes - 1er semestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20241030_-_rapport_dactivites_certifie_par_les_cacs_-_1er_semestre_2024_-_cie_ci.pdf",
+      "publishedAt": "2024-10-30",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "CIE SODE CÔTE D'IVOIRE : Etats financiers - Norme SYSCOHADA",
+      "url": "https://www.brvm.org/sites/default/files/20250430_-_etats_financiers_-_norme_syscohada_-_exercice_2024_-_cie_ci.pdf",
+      "publishedAt": "2025-04-30",
+      "type": "etats_financiers_annuels",
+      "period": null
+    },
+    {
+      "title": "CIE CÔTE D'IVOIRE : Attestation des Commissaires Aux Comptes et Rapport d'activités - 1er semestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20251030_-_attestation_des_commissaires_aux_comptes_et_rapport_dactivites_-_1er_semestre_2025_-_cie_ci.pdf",
+      "publishedAt": "2025-10-30",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "CIE CÔTE D'IVOIRE : Rapport d'activités - 1er semestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20251030_-_rapport_dactivites_-_1er_semestre_2025_-_cie_ci.pdf",
+      "publishedAt": "2025-10-30",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "Etats financiers SYSCOHADA et IFRS - Exercice 2025 - CIE CI",
+      "url": "https://www.brvm.org/sites/default/files/20260520_-_etats_financiers_syscohada_et_ifrs_-_exercice_2025_-_cie_ci.pdf",
+      "publishedAt": "2026-05-20",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2025
+      }
+    },
+    {
+      "title": "CIE CI : Attestation des Commissaires Aux Comptes sur le rapport d'activités - 1er semestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20261029_-_attestation_des_commissaires_aux_comptes_sur_le_rapport_dactivites_-_1er_semestre_2026_-_cie_ci.pdf",
+      "publishedAt": "2026-10-29",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "CIE CI : Rapport d'activités - 1er semestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20261029_-_rapport_dactivites_-_1er_semestre_2026_-_cie_ci.pdf",
+      "publishedAt": "2026-10-29",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2026
       }
     }
   ]

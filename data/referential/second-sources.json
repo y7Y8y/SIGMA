@@ -1,0 +1,120 @@
+{
+  "meta": {
+    "date": "2026-12-09",
+    "purpose": "Deuxième source de vérification : le site officiel de chaque émetteur (communiqués et états financiers publiés par la société elle-même), en complément du catalogue officiel BRVM.",
+    "method": "Recherche web + tests réseau par émetteur (liste des publications, téléchargement, lecture du PDF). Les agrégateurs publics (richourse, etc.) sont écartés : copies de la BRVM, pas de provenance propre. Noms d'émetteurs repris des registres de tests R3 (pilotes vérifiés), jamais inventés.",
+    "rule": "La 2e source sert à CONFIRMER, jamais à corriger en silence : un écart entre nos valeurs et le document de l'émetteur atterrit dans la file « à vérifier » (ADR-003, règle « jamais deviné »).",
+    "statuses": {
+      "automated": "Site officiel consulté et vérifié automatiquement à chaque mise à jour (pipeline/crosssource.py).",
+      "manual": "Site officiel tracé et documenté, mais non automatisable en l'état (protection serveur, navigation JavaScript, documents indirects) — vérification humaine ponctuelle.",
+      "untracked": "Site officiel de l'émetteur pas encore identifié ni testé."
+    }
+  },
+  "issuers": {
+    "ORAC": {
+      "status": "automated",
+      "name": "Orange Côte d'Ivoire",
+      "site": "https://groupe.orange.ci",
+      "listing": "https://groupe.orange.ci/fr/investisseurs.html",
+      "notes": "Page investisseurs : communiqués de presse « Résultats financiers » annuels (2022/2023/2024). Chiffre d'affaires consolidé et résultat net consolidé en milliards FCFA — concordance exacte avec nos extractions (2023 : 1 016,5 ; 2024 : 1 084,1 / 158,2).",
+      "tracedAt": "2026-12-09"
+    },
+    "NSBC": {
+      "status": "automated",
+      "name": "NSIA Banque Côte d'Ivoire",
+      "site": "https://www.nsiabanque.ci",
+      "listing": "https://www.nsiabanque.ci/investisseurs/nos-publications/resultats/",
+      "notes": "Page « Résultats » : ~33 communiqués financiers (annuels, S1, T1, T3) en accès direct. Communiqué annuel : PNB, résultat net et total bilan en milliards FCFA — concordance avec nos extractions (2024 : 97,8 / 38,1 / 2 514).",
+      "tracedAt": "2026-12-09"
+    },
+    "SNTS": {
+      "status": "manual",
+      "name": "Sonatel",
+      "site": "https://www.sonatel.sn",
+      "listing": "https://www.sonatel.sn/category/publications-annuelles/",
+      "notes": "Publications annuelles présentes mais à deux niveaux d'articles (pas de liens PDF directs), API WordPress non JSON — automatisation bloquée en l'état.",
+      "tracedAt": "2026-12-09"
+    },
+    "SGBC": {
+      "status": "manual",
+      "name": "Société Générale Côte d'Ivoire",
+      "site": "https://institutionnel.societegenerale.ci",
+      "listing": "https://institutionnel.societegenerale.ci/fr/votre-banque/nos-performances/",
+      "notes": "HTTP 403 Forbidden même avec un en-tête navigateur — site protégé, automatisation bloquée.",
+      "tracedAt": "2026-12-09"
+    },
+    "SLBC": {
+      "status": "manual",
+      "name": "Solibra",
+      "site": "https://solibra.ci",
+      "listing": "https://solibra.ci/actionnaires",
+      "notes": "5 PDF accessibles mais il s'agit de rapports d'activité d'assemblée générale, pas des états financiers complets — usage partiel possible, pas automatisé.",
+      "tracedAt": "2026-12-09"
+    },
+    "ECOC": {
+      "status": "manual",
+      "name": "Ecobank Côte d'Ivoire",
+      "site": "https://ecobank.com",
+      "listing": "https://ecobank.com/group/investor-relations/annual-reports/subsidiary-annual-reports",
+      "notes": "La page existe mais renvoie une redirection 302 en boucle vers elle-même via un client HTTP simple — à retenter avec un autre client, sinon vérification manuelle.",
+      "tracedAt": "2026-12-09"
+    },
+    "ETIT": {
+      "status": "manual",
+      "name": "Ecobank Transnational Incorporated",
+      "site": "https://ecobank.com",
+      "listing": "https://ecobank.com/group/investor-relations/annual-reports/subsidiary-annual-reports",
+      "notes": "Même page groupe qu'ECOC : redirection 302 en boucle via un client HTTP simple — à retenter, sinon vérification manuelle.",
+      "tracedAt": "2026-12-09"
+    },
+    "BOAC": {
+      "status": "untracked",
+      "name": "Bank of Africa Côte d'Ivoire",
+      "site": null,
+      "listing": null,
+      "notes": "Site officiel à identifier et tester."
+    },
+    "BOAS": {
+      "status": "untracked",
+      "name": "Bank of Africa Sénégal",
+      "site": null,
+      "listing": null,
+      "notes": "Site officiel à identifier et tester."
+    },
+    "SIBC": {
+      "status": "untracked",
+      "name": "Société Ivoirienne de Banque",
+      "site": null,
+      "listing": null,
+      "notes": "Site officiel à identifier et tester."
+    },
+    "SDSC": {
+      "status": "untracked",
+      "name": "Africa Global Logistics (ex-Bolloré Côte d'Ivoire)",
+      "site": null,
+      "listing": null,
+      "notes": "Site officiel à identifier et tester."
+    },
+    "BICB": {
+      "status": "untracked",
+      "name": "Banque Internationale pour le Commerce et l'Industrie (Bénin)",
+      "site": null,
+      "listing": null,
+      "notes": "Site officiel à identifier et tester."
+    },
+    "STBC": {
+      "status": "untracked",
+      "name": "SITAB — Société Ivoirienne des Tabacs",
+      "site": null,
+      "listing": null,
+      "notes": "Site officiel à identifier et tester."
+    },
+    "CIEC": {
+      "status": "untracked",
+      "name": "Compagnie Ivoirienne d'Électricité (C.I.E.)",
+      "site": null,
+      "listing": null,
+      "notes": "Site officiel à identifier et tester."
+    }
+  }
+}

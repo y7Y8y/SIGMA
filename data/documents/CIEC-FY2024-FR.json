@@ -1,0 +1,22 @@
+{
+  "id": "CIEC-FY2024-FR",
+  "type": "etats_financiers_annuels",
+  "company": "CIEC",
+  "period": {
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "type": "FY"
+  },
+  "language": "fr",
+  "format": "pdf",
+  "url": "https://www.brvm.org/sites/default/files/20250430_-_etats_financiers_-_norme_syscohada_-_exercice_2024_-_cie_ci.pdf",
+  "sha256": "3f65befea7c97079be468425b5898ebb5cca215b53c312a38363243cc5f5f652",
+  "sizeBytes": 282319,
+  "publishedAt": "2025-04-30",
+  "acquiredAt": "2026-12-08",
+  "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
+  "source": {
+    "name": "www.brvm.org",
+    "authority": "official"
+  }
+}

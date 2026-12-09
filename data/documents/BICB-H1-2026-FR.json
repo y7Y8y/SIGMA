@@ -1,11 +1,11 @@
 {
-  "id": "BICB-FY2026-FR",
+  "id": "BICB-H1-2026-FR",
   "type": "etats_financiers_annuels",
   "company": "BICB",
   "period": {
-    "type": "FY",
+    "type": "H1",
     "start": "2026-01-01",
-    "end": "2026-12-31"
+    "end": "2026-06-30"
   },
   "language": "fr",
   "format": "pdf",

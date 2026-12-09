@@ -1,0 +1,81 @@
+{
+  "issuer": "NSBC",
+  "source": {
+    "name": "NSIA Banque Côte d'Ivoire",
+    "listing": "https://www.nsiabanque.ci/investisseurs/nos-publications/resultats/",
+    "method": "confirmation dans les communiqués officiels de l'émetteur"
+  },
+  "years": [
+    {
+      "year": 2024,
+      "document": {
+        "url": "https://www.nsiabanque.ci/wp-content/uploads/2025/03/Resultats-financiers-2024-NSIA-Banque-CI.pdf",
+        "name": "Resultats-financiers-2024-NSIA-Banque-CI.pdf",
+        "sha256": "f795ae6e5c77a33cac9de01e91c8f2ab69e600453942a0d52e92ac40e3359f41"
+      },
+      "concepts": [
+        {
+          "concept": "revenue",
+          "label": "Produit net bancaire",
+          "ours": 97.819,
+          "theirs": 97.8,
+          "unit": "Md XOF",
+          "status": "confirm"
+        },
+        {
+          "concept": "net_income",
+          "label": "Résultat net",
+          "ours": 38.112,
+          "theirs": 38.1,
+          "unit": "Md XOF",
+          "status": "confirm"
+        },
+        {
+          "concept": "total_assets",
+          "label": "Total bilan",
+          "ours": 2514.388,
+          "theirs": 2514.0,
+          "unit": "Md XOF",
+          "status": "confirm"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "document": {
+        "url": "https://www.nsiabanque.ci/wp-content/uploads/2026/05/COMMUNIQUE-ETATS-FINANCIERS-2025-.pdf",
+        "name": "COMMUNIQUE-ETATS-FINANCIERS-2025-.pdf",
+        "sha256": "d2a84ff6e4b5707188dbb15b3af004df1072f16583c62187184aad7415ea9f04"
+      },
+      "concepts": [
+        {
+          "concept": "revenue",
+          "label": "Produit net bancaire",
+          "ours": 112.928,
+          "theirs": 112.9,
+          "unit": "Md XOF",
+          "status": "confirm"
+        },
+        {
+          "concept": "net_income",
+          "label": "Résultat net",
+          "ours": 40.712,
+          "theirs": 40.7,
+          "unit": "Md XOF",
+          "status": "confirm"
+        },
+        {
+          "concept": "total_assets",
+          "label": "Total bilan",
+          "ours": 3073.062,
+          "theirs": 3073.0,
+          "unit": "Md XOF",
+          "status": "confirm"
+        }
+      ]
+    }
+  ],
+  "uncoveredYears": [
+    2023
+  ]
+}
