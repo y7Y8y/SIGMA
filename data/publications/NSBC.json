@@ -6,7 +6,7 @@
     "authority": "official",
     "url": "https://www.brvm.org/fr/rapports-societe-cotes/nsbc"
   },
-  "fetchedAt": "2026-12-07",
+  "fetchedAt": "2026-12-09",
   "rights": "usage privé d'analyse — référencer l'URL publique ; ne pas redistribuer le contenu des fichiers",
   "typeFacets": {
     "58": "Rapports annuels",
@@ -22,333 +22,23 @@
   "anomalies": [],
   "publications": [
     {
-      "title": "NSIA BANQUE CI : Rapport d'activités - 3e trimestre 2026",
-      "url": "https://www.brvm.org/sites/default/files/20261030_-_rapport_dactivites_-_3e_trimestre_2026_-_nsia_banque_ci.pdf",
-      "publishedAt": "2026-10-30",
+      "title": "NSIA BANQUE CI : Rapport d'activité du 3ème trimestre 2017",
+      "url": "https://www.brvm.org/sites/default/files/20171213-_rapport_dactivites_3_trimestre_2017_-_nsia_banque_ci_0.pdf",
+      "publishedAt": null,
       "type": "rapport_activites_trimestriel",
       "period": {
         "type": "Q3",
-        "year": 2026
+        "year": 2017
       }
     },
     {
-      "title": "NSIA BANQUE CI : Rapport d'activités - 1er semestre 2026",
-      "url": "https://www.brvm.org/sites/default/files/20261023_-_rapport_dactivites_-_1er_semestre_2026_-_nsia_banque_ci.pdf",
-      "publishedAt": "2026-10-23",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2026
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Etats financiers et Communiqué - Exercice 2025",
-      "url": "https://www.brvm.org/sites/default/files/20260513_-_etats_financiers_et_communique_-_exercice_2025_-_nsia_banque_ci.pdf",
-      "publishedAt": "2026-05-13",
+      "title": "NSIA BANQUE CI : Etats Financiers certifiés et approuvés - exercice 2017",
+      "url": "https://www.brvm.org/sites/default/files/etats_financiers_certifies_et_approuves_-_nsia_banque_ci.pdf",
+      "publishedAt": null,
       "type": "etats_financiers_annuels",
       "period": {
         "type": "FY",
-        "year": 2025
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Rapport d'activités - 1er trimestre 2026",
-      "url": "https://www.brvm.org/sites/default/files/20260430_-_rapport_dactivites_-_1er_trimestre_2026_-_nsia_banque_ci.pdf",
-      "publishedAt": "2026-04-30",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2026
-      }
-    },
-    {
-      "title": "NSIA BANQUE CÔTE D'IVOIRE : Rapport d'activités - 3ème trimestre 2025",
-      "url": "https://www.brvm.org/sites/default/files/20251029_-_rapport_dactivites_-_3eme_trimestre_2025_-_nsia_banque_ci.pdf",
-      "publishedAt": "2025-10-29",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2025
-      }
-    },
-    {
-      "title": "NSIA BANQUE CÔTE D'IVOIRE : Rapport d'activités - 1er semestre 2025",
-      "url": "https://www.brvm.org/sites/default/files/20250825_-_rapport_dactivites_-_1er_semestre_2025_-_nsia_banque_ci.pdf",
-      "publishedAt": "2025-08-25",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2025
-      }
-    },
-    {
-      "title": "NSIA BANQUE CÔTE D'IVOIRE : Rapport d'activités du 1er trimestre 2025",
-      "url": "https://www.brvm.org/sites/default/files/20250429_-_rapport_dactivites_-_1er_trimestre_2025_-_nsia_banque_ci.pdf",
-      "publishedAt": "2025-04-29",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2025
-      }
-    },
-    {
-      "title": "NSIA BANQUE CÔTE D'IVOIRE : Etats financiers certifiés par les Commissaires Aux Comptes - Exercice 2024",
-      "url": "https://www.brvm.org/sites/default/files/20250325_-_etats_financiers_certifies_par_les_commissaires_aux_comptes_-_exercice_2024_-_nsia_banque_ci.pdf",
-      "publishedAt": "2025-03-25",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2024
-      }
-    },
-    {
-      "title": "NSIA BANQUE CÔTE D'IVOIRE : Rapport d'activités du 3ème trimestre 2024",
-      "url": "https://www.brvm.org/sites/default/files/20241023_-_rapport_dactivites_-_3eme_trimestre_2024_-_nsia_banque_ci.pdf",
-      "publishedAt": "2024-10-23",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2024
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Rapport d'activité du 1er semestre 2024",
-      "url": "https://www.brvm.org/sites/default/files/20240822_-_communique_-_nsia_banque_ci_3.pdf",
-      "publishedAt": "2024-08-22",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2024
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Rapport d'activités - 1er trimestre 2024",
-      "url": "https://www.brvm.org/sites/default/files/20240429_-_rapport_dactivites_-_1er_trimestre_2024_-_nsia_banque_ci.pdf",
-      "publishedAt": "2024-04-29",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2024
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Etats financiers - Exercice 2023",
-      "url": "https://www.brvm.org/sites/default/files/20240328_-_etats_financiers_-_exercice_2023_-_nsia_banque_ci.pdf",
-      "publishedAt": "2024-03-28",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2023
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Rapport d'activités du 3ème trimestre 2023",
-      "url": "https://www.brvm.org/sites/default/files/20231027_-_rapport_dactivites_-_3eme_trimestre_2023_-_nsia_banque.pdf",
-      "publishedAt": "2023-10-27",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2023
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Résultats financiers - 1er semestre 2023",
-      "url": "https://www.brvm.org/sites/default/files/20230823_-_resultats_financiers_-_1er_semestre_2023_-_nsia_banque_ci.pdf",
-      "publishedAt": "2023-08-23",
-      "type": "resultats_financiers",
-      "period": {
-        "type": "H1",
-        "year": 2023
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Rapport d'activité du 1er trimestre 2023",
-      "url": "https://www.brvm.org/sites/default/files/20230428_-_rapport_dactivite_-_1er_trimestre_2023_-_nsia_banque_ci.pdf",
-      "publishedAt": "2023-04-28",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2023
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Etats financiers exercice 2022",
-      "url": "https://www.brvm.org/sites/default/files/20230331_-_etats_financiers_exercice_2022_-_nsia_banque_ci.pdf",
-      "publishedAt": "2023-03-31",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2022
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Rapport d'activité du 3ème trimestre 2022",
-      "url": "https://www.brvm.org/sites/default/files/20221103_-_rapport_dactivite_-_3eme_trimestre_2022_-_nsia_banque_ci.pdf",
-      "publishedAt": "2022-11-03",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2022
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Rapport d'activité du 1er semestre 2022",
-      "url": "https://www.brvm.org/sites/default/files/20221028_-_rapport_dactivite_-_1er_semestre_2022_-_nsia_banque_ci.pdf",
-      "publishedAt": "2022-10-28",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2022
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Etats financiers - Exercice 2021 (Annule et Remplace le précédent)",
-      "url": "https://www.brvm.org/sites/default/files/20220512_-_etats_financiers_-_exercice_2021_-_nsia_banque_ci_annule_et_remplace_le_precedent.pdf",
-      "publishedAt": "2022-05-12",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2021
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Rapport d'activité du 1er trimestre 2022",
-      "url": "https://www.brvm.org/sites/default/files/20220425_-_rapport_dactivite_-_1er_trimestre_2022_-_nsia_banque_ci.pdf",
-      "publishedAt": "2022-04-25",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2022
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : États financiers exercice 2021",
-      "url": "https://www.brvm.org/sites/default/files/20220401_-_etats_financiers_exercice_2021_-_nsia_banque_ci.pdf",
-      "publishedAt": "2022-04-01",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2021
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Rapport d'activité au 3ème trimestre 2021",
-      "url": "https://www.brvm.org/sites/default/files/20211028_-_rapport_dactivite_au_3eme_trimestre_2021_-_nsia_banque_ci.pdf",
-      "publishedAt": "2021-10-28",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2021
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Rapport d'activités au 1er semestre 2021",
-      "url": "https://www.brvm.org/sites/default/files/20210906_-_rapport_dactivites_au_1er_semestre_2021_-_nsia_banque_ci.pdf",
-      "publishedAt": "2021-09-06",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2021
-      }
-    },
-    {
-      "title": "NSIA BANQUE CÔTE D'IVOIRE : Rapport d'activités au 1er trimestre 2021",
-      "url": "https://www.brvm.org/sites/default/files/20210526_-_rapport_dactivites_au_1er_trimestre_2021_-_nsia_banque_ci.pdf",
-      "publishedAt": "2021-05-26",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2021
-      }
-    },
-    {
-      "title": "NSIA BANQUE CÔTE D'IVOIRE : Etats Financiers - Exercice 2020",
-      "url": "https://www.brvm.org/sites/default/files/20210507_-_etats_financiers_-_exercice_2020_-nsia_banque_ci.pdf",
-      "publishedAt": "2021-05-07",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2020
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Rapport d'activités au 3ème trimestre 2020",
-      "url": "https://www.brvm.org/sites/default/files/20201030_-_rapport_dactivites_au_3eme_trimestre_2020_-_nsia_banque_ci.pdf",
-      "publishedAt": "2020-10-30",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2020
-      }
-    },
-    {
-      "title": "NSIA BANQUE : Rapport d'activité - 1er semestre 2020",
-      "url": "https://www.brvm.org/sites/default/files/20200923_-_rapport_dactivite_-_1er_semestre_2020_-_nsia_banque_ci.pdf",
-      "publishedAt": "2020-09-23",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2020
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Rapport d'activité du 1er trimestre 2020",
-      "url": "https://www.brvm.org/sites/default/files/20200428_-_rapport_dactivites_du_1er_trimestre_2020_-_nsia_banque_ci.pdf",
-      "publishedAt": "2020-04-28",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2020
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Etats financiers exercice 2019",
-      "url": "https://www.brvm.org/sites/default/files/20200424_-_etats_financiers_exercice_2019_-_nsia_banque_ci.pdf",
-      "publishedAt": "2020-04-24",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2019
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Rapport d'activités du 3e trimestre 2019",
-      "url": "https://www.brvm.org/sites/default/files/20191031_-_rapport_dactivites_au_3eme_trimestre_2019_-_nsia_banque_ci.pdf",
-      "publishedAt": "2019-10-31",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2019
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Etats financiers du 1er semestre 2019",
-      "url": "https://www.brvm.org/sites/default/files/20191018_-_etats_financiers_1er_semestre_2019_-_nsia_banque_ci.pdf",
-      "publishedAt": "2019-10-18",
-      "type": "etats_financiers_intermediaires",
-      "period": {
-        "type": "H1",
-        "year": 2019
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Attestation des Commissaires aux comptes sur le rapport d'activités du 1er semestre 2019",
-      "url": "https://www.brvm.org/sites/default/files/20191018_-_attestation_des_cac_au_30_juin_2019_-_nsia_banque_ci.pdf",
-      "publishedAt": "2019-10-18",
-      "type": "rapport_audit",
-      "period": {
-        "type": "H1",
-        "year": 2019
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Rapport d’activités du 1er semestre 2019",
-      "url": "https://www.brvm.org/sites/default/files/20191010_-_rapport_dactivites_du_1er_semestre_2019_-_nsia_banque_ci.pdf",
-      "publishedAt": "2019-10-10",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2019
+        "year": 2017
       }
     },
     {
@@ -369,59 +59,9 @@
       }
     },
     {
-      "title": "NSIA BANQUE CI : Rapport d’activités du 1er trimestre 2019",
-      "url": "https://www.brvm.org/sites/default/files/20190502_-_rapport_dactivites_du_1er_trimestre_2019_-_nsbc.pdf",
-      "publishedAt": "2019-05-02",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2019
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Etats financiers Exercice 2018",
-      "url": "https://www.brvm.org/sites/default/files/20190424_-_etats_financiers_exercice_2018_-_nsia_banque_ci.pdf",
-      "publishedAt": "2019-04-24",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2018
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Rapport d’activités du 3ème trimestre 2018",
-      "url": "https://www.brvm.org/sites/default/files/20181106_-_rapport_dactivites_du_3eme_trimestre_2018_-_nsia_banque_ci_0.pdf",
-      "publishedAt": "2018-11-06",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2018
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Attestation des Commissaires aux comptes du rapport d'activités du 1er semestre 2018",
-      "url": "https://www.brvm.org/sites/default/files/20181105_-_attestation_des_cac_au_30_juin_2018-nsia_banque_ci.pdf",
-      "publishedAt": "2018-11-05",
-      "type": "rapport_audit",
-      "period": {
-        "type": "H1",
-        "year": 2018
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Rapport d’activités du 1er semestre 2018",
-      "url": "https://www.brvm.org/sites/default/files/20181030_-_rapport_dactivites_du_1er_semestre_2018_-_nsia_banque_ci_0.pdf",
-      "publishedAt": "2018-10-30",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2018
-      }
-    },
-    {
-      "title": "NSIA BANQUE CI : Etats Financiers certifiés et approuvés - exercice 2017",
-      "url": "https://www.brvm.org/sites/default/files/etats_financiers_certifies_et_approuves_-_nsia_banque_ci.pdf",
-      "publishedAt": null,
+      "title": "NSIA BANQUE CI : Etats financiers exercice 2017",
+      "url": "https://www.brvm.org/sites/default/files/20180430_-_etats_financiers_annuels_2017-nsia_banque_ci.pdf",
+      "publishedAt": "2018-04-30",
       "type": "etats_financiers_annuels",
       "period": {
         "type": "FY",
@@ -436,16 +76,6 @@
       "period": null
     },
     {
-      "title": "NSIA BANQUE CI : Etats financiers exercice 2017",
-      "url": "https://www.brvm.org/sites/default/files/20180430_-_etats_financiers_annuels_2017-nsia_banque_ci.pdf",
-      "publishedAt": "2018-04-30",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2017
-      }
-    },
-    {
       "title": "NSIA BANQUE CI : Rapport d’activités du 1er trimestre 2018",
       "url": "https://www.brvm.org/sites/default/files/20180430_-_rapport_dactivite_du_premier_trimestre_2018-nsia_banque_ci.pdf",
       "publishedAt": "2018-04-30",
@@ -456,13 +86,383 @@
       }
     },
     {
-      "title": "NSIA BANQUE CI : Rapport d'activité du 3ème trimestre 2017",
-      "url": "https://www.brvm.org/sites/default/files/20171213-_rapport_dactivites_3_trimestre_2017_-_nsia_banque_ci_0.pdf",
-      "publishedAt": null,
+      "title": "NSIA BANQUE CI : Rapport d’activités du 1er semestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20181030_-_rapport_dactivites_du_1er_semestre_2018_-_nsia_banque_ci_0.pdf",
+      "publishedAt": "2018-10-30",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Attestation des Commissaires aux comptes du rapport d'activités du 1er semestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20181105_-_attestation_des_cac_au_30_juin_2018-nsia_banque_ci.pdf",
+      "publishedAt": "2018-11-05",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Rapport d’activités du 3ème trimestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20181106_-_rapport_dactivites_du_3eme_trimestre_2018_-_nsia_banque_ci_0.pdf",
+      "publishedAt": "2018-11-06",
       "type": "rapport_activites_trimestriel",
       "period": {
         "type": "Q3",
-        "year": 2017
+        "year": 2018
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Etats financiers Exercice 2018",
+      "url": "https://www.brvm.org/sites/default/files/20190424_-_etats_financiers_exercice_2018_-_nsia_banque_ci.pdf",
+      "publishedAt": "2019-04-24",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2018
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Rapport d’activités du 1er trimestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20190502_-_rapport_dactivites_du_1er_trimestre_2019_-_nsbc.pdf",
+      "publishedAt": "2019-05-02",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Rapport d’activités du 1er semestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20191010_-_rapport_dactivites_du_1er_semestre_2019_-_nsia_banque_ci.pdf",
+      "publishedAt": "2019-10-10",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Attestation des Commissaires aux comptes sur le rapport d'activités du 1er semestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20191018_-_attestation_des_cac_au_30_juin_2019_-_nsia_banque_ci.pdf",
+      "publishedAt": "2019-10-18",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Etats financiers du 1er semestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20191018_-_etats_financiers_1er_semestre_2019_-_nsia_banque_ci.pdf",
+      "publishedAt": "2019-10-18",
+      "type": "etats_financiers_intermediaires",
+      "period": {
+        "type": "H1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Rapport d'activités du 3e trimestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20191031_-_rapport_dactivites_au_3eme_trimestre_2019_-_nsia_banque_ci.pdf",
+      "publishedAt": "2019-10-31",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2019
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Etats financiers exercice 2019",
+      "url": "https://www.brvm.org/sites/default/files/20200424_-_etats_financiers_exercice_2019_-_nsia_banque_ci.pdf",
+      "publishedAt": "2020-04-24",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Rapport d'activité du 1er trimestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20200428_-_rapport_dactivites_du_1er_trimestre_2020_-_nsia_banque_ci.pdf",
+      "publishedAt": "2020-04-28",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "NSIA BANQUE : Rapport d'activité - 1er semestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20200923_-_rapport_dactivite_-_1er_semestre_2020_-_nsia_banque_ci.pdf",
+      "publishedAt": "2020-09-23",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Rapport d'activités au 3ème trimestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20201030_-_rapport_dactivites_au_3eme_trimestre_2020_-_nsia_banque_ci.pdf",
+      "publishedAt": "2020-10-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2020
+      }
+    },
+    {
+      "title": "NSIA BANQUE CÔTE D'IVOIRE : Etats Financiers - Exercice 2020",
+      "url": "https://www.brvm.org/sites/default/files/20210507_-_etats_financiers_-_exercice_2020_-nsia_banque_ci.pdf",
+      "publishedAt": "2021-05-07",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2020
+      }
+    },
+    {
+      "title": "NSIA BANQUE CÔTE D'IVOIRE : Rapport d'activités au 1er trimestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20210526_-_rapport_dactivites_au_1er_trimestre_2021_-_nsia_banque_ci.pdf",
+      "publishedAt": "2021-05-26",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Rapport d'activités au 1er semestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20210906_-_rapport_dactivites_au_1er_semestre_2021_-_nsia_banque_ci.pdf",
+      "publishedAt": "2021-09-06",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Rapport d'activité au 3ème trimestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20211028_-_rapport_dactivite_au_3eme_trimestre_2021_-_nsia_banque_ci.pdf",
+      "publishedAt": "2021-10-28",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2021
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : États financiers exercice 2021",
+      "url": "https://www.brvm.org/sites/default/files/20220401_-_etats_financiers_exercice_2021_-_nsia_banque_ci.pdf",
+      "publishedAt": "2022-04-01",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2021
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Rapport d'activité du 1er trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20220425_-_rapport_dactivite_-_1er_trimestre_2022_-_nsia_banque_ci.pdf",
+      "publishedAt": "2022-04-25",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Etats financiers - Exercice 2021 (Annule et Remplace le précédent)",
+      "url": "https://www.brvm.org/sites/default/files/20220512_-_etats_financiers_-_exercice_2021_-_nsia_banque_ci_annule_et_remplace_le_precedent.pdf",
+      "publishedAt": "2022-05-12",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2021
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Rapport d'activité du 1er semestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221028_-_rapport_dactivite_-_1er_semestre_2022_-_nsia_banque_ci.pdf",
+      "publishedAt": "2022-10-28",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Rapport d'activité du 3ème trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221103_-_rapport_dactivite_-_3eme_trimestre_2022_-_nsia_banque_ci.pdf",
+      "publishedAt": "2022-11-03",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2022
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Etats financiers exercice 2022",
+      "url": "https://www.brvm.org/sites/default/files/20230331_-_etats_financiers_exercice_2022_-_nsia_banque_ci.pdf",
+      "publishedAt": "2023-03-31",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2022
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Rapport d'activité du 1er trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20230428_-_rapport_dactivite_-_1er_trimestre_2023_-_nsia_banque_ci.pdf",
+      "publishedAt": "2023-04-28",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2023
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Résultats financiers - 1er semestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20230823_-_resultats_financiers_-_1er_semestre_2023_-_nsia_banque_ci.pdf",
+      "publishedAt": "2023-08-23",
+      "type": "resultats_financiers",
+      "period": {
+        "type": "H1",
+        "year": 2023
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Rapport d'activités du 3ème trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20231027_-_rapport_dactivites_-_3eme_trimestre_2023_-_nsia_banque.pdf",
+      "publishedAt": "2023-10-27",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2023
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Etats financiers - Exercice 2023",
+      "url": "https://www.brvm.org/sites/default/files/20240328_-_etats_financiers_-_exercice_2023_-_nsia_banque_ci.pdf",
+      "publishedAt": "2024-03-28",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2023
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Rapport d'activités - 1er trimestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20240429_-_rapport_dactivites_-_1er_trimestre_2024_-_nsia_banque_ci.pdf",
+      "publishedAt": "2024-04-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Rapport d'activité du 1er semestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20240822_-_communique_-_nsia_banque_ci_3.pdf",
+      "publishedAt": "2024-08-22",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "NSIA BANQUE CÔTE D'IVOIRE : Rapport d'activités du 3ème trimestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20241023_-_rapport_dactivites_-_3eme_trimestre_2024_-_nsia_banque_ci.pdf",
+      "publishedAt": "2024-10-23",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2024
+      }
+    },
+    {
+      "title": "NSIA BANQUE CÔTE D'IVOIRE : Etats financiers certifiés par les Commissaires Aux Comptes - Exercice 2024",
+      "url": "https://www.brvm.org/sites/default/files/20250325_-_etats_financiers_certifies_par_les_commissaires_aux_comptes_-_exercice_2024_-_nsia_banque_ci.pdf",
+      "publishedAt": "2025-03-25",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2024
+      }
+    },
+    {
+      "title": "NSIA BANQUE CÔTE D'IVOIRE : Rapport d'activités du 1er trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20250429_-_rapport_dactivites_-_1er_trimestre_2025_-_nsia_banque_ci.pdf",
+      "publishedAt": "2025-04-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "NSIA BANQUE CÔTE D'IVOIRE : Rapport d'activités - 1er semestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20250825_-_rapport_dactivites_-_1er_semestre_2025_-_nsia_banque_ci.pdf",
+      "publishedAt": "2025-08-25",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "NSIA BANQUE CÔTE D'IVOIRE : Rapport d'activités - 3ème trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20251029_-_rapport_dactivites_-_3eme_trimestre_2025_-_nsia_banque_ci.pdf",
+      "publishedAt": "2025-10-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2025
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Rapport d'activités - 1er trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20260430_-_rapport_dactivites_-_1er_trimestre_2026_-_nsia_banque_ci.pdf",
+      "publishedAt": "2026-04-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Etats financiers et Communiqué - Exercice 2025",
+      "url": "https://www.brvm.org/sites/default/files/20260513_-_etats_financiers_et_communique_-_exercice_2025_-_nsia_banque_ci.pdf",
+      "publishedAt": "2026-05-13",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2025
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Rapport d'activités - 1er semestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20261023_-_rapport_dactivites_-_1er_semestre_2026_-_nsia_banque_ci.pdf",
+      "publishedAt": "2026-10-23",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "NSIA BANQUE CI : Rapport d'activités - 3e trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20261030_-_rapport_dactivites_-_3e_trimestre_2026_-_nsia_banque_ci.pdf",
+      "publishedAt": "2026-10-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2026
       }
     }
   ]

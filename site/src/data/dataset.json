@@ -8317,6 +8317,208 @@
       "medianDailyTradedValueXOF": 17565275,
       "records": [
         {
+          "year": 2023,
+          "periodEnd": "2023-12-31",
+          "document": "SLBC-FY2023-FR",
+          "provenance": {
+            "url": "https://www.brvm.org/sites/default/files/20240513_-_etats_financiers_de_synthese_-_exercice_2023_-_solibra_ci.pdf",
+            "sha256": "5fe202f9077c2b0a30ad3b0721175afc69f73ea307e0d34d2beda4231dd8a45d",
+            "publishedAt": "2024-05-13",
+            "acquiredAt": "2026-12-07"
+          },
+          "extraction": {
+            "found": 6,
+            "total": 8,
+            "rate": "75%",
+            "date": "2026-12-09"
+          },
+          "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)",
+          "values": [
+            {
+              "id": "SLBC-revenue-2023",
+              "concept": "revenue",
+              "value": 311395,
+              "priorYear": 281880,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SLBC-operating-result-2023",
+              "concept": "operating_result",
+              "value": 16807,
+              "priorYear": 7112,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SLBC-tax-2023",
+              "concept": "income_tax",
+              "value": 3750,
+              "priorYear": 869,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SLBC-net-income-2023",
+              "concept": "net_income",
+              "value": 15078,
+              "priorYear": 1217,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.99,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SLBC-equity-total-2023",
+              "concept": "equity_total",
+              "value": 152909,
+              "priorYear": 137832,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 1.0,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                }
+              ]
+            },
+            {
+              "id": "SLBC-total-assets-2023",
+              "concept": "total_assets",
+              "value": 327698,
+              "priorYear": 334102,
+              "unit": "M XOF",
+              "unitUsd": null,
+              "valueUsd": null,
+              "priorYearUsd": null,
+              "sourceRef": {
+                "page": 1
+              },
+              "confidence": {
+                "score": 0.98,
+                "level": "high",
+                "reasons": [
+                  "label-unique:pass",
+                  "balance-identity:pass"
+                ]
+              },
+              "checks": [
+                {
+                  "id": "label-unique",
+                  "pass": true,
+                  "detail": "1 ligne(s) candidate(s) sur la page"
+                },
+                {
+                  "id": "balance-identity",
+                  "pass": true,
+                  "detail": "actif 327698 vs passif 327698"
+                }
+              ]
+            }
+          ],
+          "notEvaluated": [
+            {
+              "id": "SLBC-eps-basic-2023",
+              "concept": "earnings_per_share_basic",
+              "status": "non évalué",
+              "reason": "libellé 'earnings_per_share_basic' absent des états du document"
+            },
+            {
+              "id": "SLBC-dps-gross-proposed-2023",
+              "concept": "dividend_per_share_gross_proposed",
+              "status": "non évalué",
+              "reason": "libellé 'dividend_per_share_gross_proposed' absent des états du document"
+            }
+          ]
+        },
+        {
           "year": 2024,
           "periodEnd": "2024-12-31",
           "document": "SLBC-FY2024-FR",

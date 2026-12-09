@@ -6,7 +6,7 @@
     "authority": "official",
     "url": "https://www.brvm.org/fr/rapports-societe-cotes/ecobank-tg"
   },
-  "fetchedAt": "2026-12-07",
+  "fetchedAt": "2026-12-09",
   "rights": "usage privé d'analyse — référencer l'URL publique ; ne pas redistribuer le contenu des fichiers",
   "typeFacets": {
     "58": "Rapports annuels",
@@ -38,457 +38,12 @@
   ],
   "publications": [
     {
-      "title": "ETI TG : Rapport d'activités - 3e trimestre 2026",
-      "url": "https://www.brvm.org/sites/default/files/20261028_-_rapport_dactivites_-_3e_trimestre_2026_-_eti_tg.pdf",
-      "publishedAt": "2026-10-28",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2026
-      }
-    },
-    {
-      "title": "ETI TG : Rapport d'activités - 1er semestre 2026",
-      "url": "https://www.brvm.org/sites/default/files/20260729_-_rapport_dactivites_-_1er_semestre_2026_-_eti_tg.pdf",
-      "publishedAt": "2026-07-29",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2026
-      }
-    },
-    {
-      "title": "ETI TG : Rapport d'examen limité sur les informations financières intermédiaires - 1er semestre 2026",
-      "url": "https://www.brvm.org/sites/default/files/20260729_-_rapport_dexamen_limite_sur_les_informations_financieres_intermediaires_-_1er_semestre_2026_-_eti_tg.pdf",
-      "publishedAt": "2026-07-29",
-      "type": "rapport_audit",
-      "period": {
-        "type": "H1",
-        "year": 2026
-      }
-    },
-    {
-      "title": "ETI TG : Rapport d'activités - 1er trimestre 2026",
-      "url": "https://www.brvm.org/sites/default/files/20260429_-_rapport_dactivites_-_1er_trimestre_2026_-_eti_tg.pdf",
-      "publishedAt": "2026-04-29",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2026
-      }
-    },
-    {
-      "title": "ETI TG : Etats financiers IFRS - Exercice 2025",
-      "url": "https://www.brvm.org/sites/default/files/20260413_-_etats_financiers_ifrs_-_exercice_2025_-_eti_tg.pdf",
-      "publishedAt": "2026-04-13",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2025
-      }
-    },
-    {
-      "title": "ETI TG : Rapport des Commissaires Aux Comptes sur les Etats Financiers annuels - Exercice 2025",
-      "url": "https://www.brvm.org/sites/default/files/20260413_-_rapport_des_commissaires_aux_comptes_sur_les_etats_financiers_annuels_-_exercice_2025_-_eti_tg.pdf",
-      "publishedAt": "2026-04-13",
-      "type": "rapport_audit",
-      "period": {
-        "type": "FY",
-        "year": 2025
-      }
-    },
-    {
-      "title": "ETI TG : Rapport d'activités - 3ème trimestre 2025",
-      "url": "https://www.brvm.org/sites/default/files/20251028_-_rapport_dactivites_-_3eme_trimestre_2025_-_eti_tg.pdf",
-      "publishedAt": "2025-10-28",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2025
-      }
-    },
-    {
-      "title": "ETI TOGO : 1er semestre 2025",
-      "url": "https://www.brvm.org/sites/default/files/20250729_-_rapport_dactivites_-_1er_semestre_2025_-_eti_tg.pdf",
-      "publishedAt": "2025-07-29",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2025
-      }
-    },
-    {
-      "title": "ETI TOGO : Etats financiers certifiés par les Commissaires Aux Comptes - Exercice 2024",
-      "url": "https://www.brvm.org/sites/default/files/20250328_-_etats_financiers_certifies_par_les_commissaires_aux_comptes_-_exercice_2024_-_eti_tg.pdf",
-      "publishedAt": "2025-03-28",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2024
-      }
-    },
-    {
-      "title": "ETI TOGO : Rapport d'activités - 3ème trimestre 2024",
-      "url": "https://www.brvm.org/sites/default/files/20241029_-_rapport_dactivites_-_3eme_trimestre_2024_-_eti_tg.pdf",
-      "publishedAt": "2024-10-29",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2024
-      }
-    },
-    {
-      "title": "ETI TG : Rapport d'activités - 1er semestre 2024",
-      "url": "https://www.brvm.org/sites/default/files/20240730_-_rapport_dactivites_-_1er_semestre_2024_-_eti_tg.pdf",
-      "publishedAt": "2024-07-30",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2024
-      }
-    },
-    {
-      "title": "Ecobank Transnational Incorporated TOGO : Rapport d'activités - 1er trimestre 2024",
-      "url": "https://www.brvm.org/sites/default/files/20240421_-_rapport_dactivites_-_1er_trimestre_2024_-_eti_tg.pdf",
-      "publishedAt": "2024-04-21",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2024
-      }
-    },
-    {
-      "title": "ETI TOGO : Attestation des Commissaires Aux Comptes sur les Etats financiers consolidés",
-      "url": "https://www.brvm.org/sites/default/files/20240502_-_attestation_des_cac_sur_les_etats_financiers_consolides_-_eti_tg.pdf",
-      "publishedAt": "2024-05-02",
-      "type": "rapport_audit",
-      "period": null
-    },
-    {
-      "title": "ETI TOGO : Etats financiers - Exercice 2023",
-      "url": "https://www.brvm.org/sites/default/files/20240502_-_etats_financiers_-_exercice_2023_-_eti_tg.pdf",
-      "publishedAt": "2024-05-02",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2023
-      }
-    },
-    {
-      "title": "Ecobank Transnational Incorporated : Rapport d'activités - 3ème trimestre 2023",
-      "url": "https://www.brvm.org/sites/default/files/20231130_-_rapport_dactivites_-_3eme_trimestre_2023_-_ecobank_ci.pdf",
-      "publishedAt": "2023-11-30",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2023
-      }
-    },
-    {
-      "title": "ETI TOGO : Rapport d'activités du 1er semestre 2023 certifié par les Commissaires Aux Comptes",
-      "url": "https://www.brvm.org/sites/default/files/rapport_dactivites_-_1er_semestre_2023_certifie_par_les_cac_-_eti_tg.pdf",
-      "publishedAt": null,
-      "type": "rapport_audit",
-      "period": {
-        "type": "H1",
-        "year": 2023
-      }
-    },
-    {
-      "title": "ETI TOGO : Rapport d'activité du 1er trimestre 2023",
-      "url": "https://www.brvm.org/sites/default/files/20230428_-_rapport_dactivite_-_1er_trimestre_2023_-_eti_tg.pdf",
-      "publishedAt": "2023-04-28",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2023
-      }
-    },
-    {
-      "title": "ETI TOGO : Rapport d'activité audité du 3ème trimestre 2022",
-      "url": "https://www.brvm.org/sites/default/files/20221209_-_rapport_dactivite_audite_-_3eme_trimestre_2022_-_eti_tg.pdf",
-      "publishedAt": "2022-12-09",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2022
-      }
-    },
-    {
-      "title": "ETI TG : Rapport d'activité - 3ème trimestre 2022",
-      "url": "https://www.brvm.org/sites/default/files/20221202_-_rapport_dactivite_-_3eme_trimestre_2022_-_eti_tg.pdf",
-      "publishedAt": "2022-12-02",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2022
-      }
-    },
-    {
-      "title": "ETI TOGO : Rapport d'activités au 1er semestre 2022",
-      "url": "https://www.brvm.org/sites/default/files/20220726_-_rapport_dactivites_au_1er_semestre_2022_-_eti_tg.pdf",
-      "publishedAt": "2022-07-26",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2022
-      }
-    },
-    {
-      "title": "ETI TOGO : Rapport d'activité du 1er trimestre 2022",
-      "url": "https://www.brvm.org/sites/default/files/20220425_-_rapport_dactivite_-_1er_trimestre_2022_-_etit.pdf",
-      "publishedAt": "2022-04-25",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2022
-      }
-    },
-    {
-      "title": "ETI TOGO : États financiers audités exercice 2021",
-      "url": "https://www.brvm.org/sites/default/files/20220330_-_etats_financiers_audites_exercice_2021_-_etit.pdf",
-      "publishedAt": "2022-03-30",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2021
-      }
-    },
-    {
-      "title": "Ecobank Transnational Incorporated TOGO : Etats financiers exercice 2021",
-      "url": "https://www.brvm.org/sites/default/files/20220128_-_etats_financiers_exercice_2021_-_eti_tg.pdf",
-      "publishedAt": "2022-01-28",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2021
-      }
-    },
-    {
-      "title": "ETI TOGO : Rapport d'activité au 3ème trimestre 2021",
-      "url": "https://www.brvm.org/sites/default/files/20211206_-_rapport_dactivite_au_3eme_trimestre_2021_-_eti_tg.pdf",
-      "publishedAt": "2021-12-06",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2021
-      }
-    },
-    {
-      "title": "ETI TG : Rapport d'activités au 1er semestre 2021",
-      "url": "https://www.brvm.org/sites/default/files/20210726_-_rapport_dactivites_au_1er_semestre_2021_-_eti_tg.pdf",
-      "publishedAt": "2021-07-26",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2021
-      }
-    },
-    {
-      "title": "ETI TG : Rapport d'examen limité sur les informations financiers intermédiaires - 1er semestre 2021",
-      "url": "https://www.brvm.org/sites/default/files/20210726_-_rapport_dexamen_limite_sur_les_informations_financiers_intermediaires_-_1er_semestre_2021_-_eti_tg_0.pdf",
-      "publishedAt": "2021-07-26",
-      "type": "rapport_audit",
-      "period": {
-        "type": "H1",
-        "year": 2021
-      }
-    },
-    {
-      "title": "ETI TG : Rapport d'activité au 1er trimestre 2021",
-      "url": "https://www.brvm.org/sites/default/files/20210428_-_rapport_dactivite_au_1er_trimestre_2021_-_eti_tg_1.pdf",
-      "publishedAt": "2021-04-28",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2021
-      }
-    },
-    {
-      "title": "ETI TOGO : Rapport d'activités au 3ème trimestre 2020",
-      "url": "https://www.brvm.org/sites/default/files/20201207_-_rapport_dactivites_au_3eme_trimestre_2020_-_eti_tg.pdf",
-      "publishedAt": "2020-12-07",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2020
-      }
-    },
-    {
-      "title": "ETI TOGO : Rapport des auditeurs indépendants aux actionnaires",
-      "url": "https://www.brvm.org/sites/default/files/20201207_-_rapport_des_auditeurs_independants_aux_actionnaires_de_eti_tg.pdf",
-      "publishedAt": "2020-12-07",
-      "type": "rapport_audit",
-      "period": null
-    },
-    {
-      "title": "Ecobank Transnational Inc. TOGO : Rapport d'activité du 1er semestre 2020",
-      "url": "https://www.brvm.org/sites/default/files/20200729_-_rapport_dactivite_-_1er_semestre_2020_-_eti_tg.pdf",
-      "publishedAt": "2020-07-29",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2020
-      }
-    },
-    {
-      "title": "Ecobank Transnational Inc. TOGO : Rapport d'examen limité sur les informations financières intermédiaires du 1er semestre 2020",
-      "url": "https://www.brvm.org/sites/default/files/20200729_-_rapport_dexamen_limite_sur_les_informations_financieres_intermediaires_du_1er_semestre_2020_-_eti_tg.pdf",
-      "publishedAt": "2020-07-29",
-      "type": "rapport_audit",
-      "period": {
-        "type": "H1",
-        "year": 2020
-      }
-    },
-    {
-      "title": "ETI TOGO : Rapport d'activité du 1er trimestre 2020",
-      "url": "https://www.brvm.org/sites/default/files/20200424_-_rapport_dactivite_du_1er_trimestre_2020_-_etit_tg.pdf",
-      "publishedAt": "2020-04-24",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2020
-      }
-    },
-    {
-      "title": "ETI TOGO : Etats financiers exercice 2019",
-      "url": "https://www.brvm.org/sites/default/files/20200323_-_etats_financiers_exercice_2019_-_eti_tg.pdf",
-      "publishedAt": "2020-03-23",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2019
-      }
-    },
-    {
-      "title": "ETI TOGO : Rapport d'activités du 3e trimestre 2019",
-      "url": "https://www.brvm.org/sites/default/files/20191029_-_rapport_dactivites_au_3eme_trimestre_2019_-_eti_tg_0.pdf",
-      "publishedAt": "2019-10-29",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2019
-      }
-    },
-    {
-      "title": "ECOBANK GROUP : Rapport Annuel 2018",
-      "url": "https://www.brvm.org/sites/default/files/rapport_annuel_2018_ecobank_group.pdf",
-      "publishedAt": null,
-      "type": "rapport_activites_annuel",
-      "period": null
-    },
-    {
-      "title": "ETI TG : Rapport d’activités du 1er trimestre 2019",
-      "url": "https://www.brvm.org/sites/default/files/20190430_-_rapport_dactivites_du_1er_trimestre_2019_-_eti_tg.pdf",
-      "publishedAt": "2019-04-30",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2019
-      }
-    },
-    {
-      "title": "ECOBANK CI : Résultats financiers exercice 2018",
-      "url": "https://www.brvm.org/sites/default/files/20190409_-_communique_-_resultats_financiers_exercice_2018_-_ecobank_ci.pdf",
-      "publishedAt": "2019-04-09",
-      "type": "resultats_financiers",
-      "period": {
-        "type": "FY",
-        "year": 2018
-      }
-    },
-    {
-      "title": "ETI TOGO : Etats financiers Exercice 2018- Partie 2",
-      "url": "https://www.brvm.org/sites/default/files/20190329_-_etats_financiers_2018_-_ecobank_tg_2.pdf",
-      "publishedAt": "2019-03-29",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2018
-      }
-    },
-    {
-      "title": "ETI TOGO : Etats financiers Exercice 2018-Partie 1",
-      "url": "https://www.brvm.org/sites/default/files/20190329_-_etats_financiers_2018_-_ecobank_tg_1.pdf",
-      "publishedAt": "2019-03-29",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2018
-      }
-    },
-    {
-      "title": "Ecobank Transnational Incorp. : Rapport d’activités du 3ème trimestre 2018",
-      "url": "https://www.brvm.org/sites/default/files/20101024_-_rapport_dactivites_au_3ieme_trimestre_-_eti.pdf",
-      "publishedAt": "2010-10-24",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2018
-      }
-    },
-    {
-      "title": "ECOBANK TRANS. INCORP. TOGO : Rapport d’activités du 1er trimestre 2018",
-      "url": "https://www.brvm.org/sites/default/files/eti_rapport_dactivites_1er_semestre_2018.pdf",
+      "title": "Rapport d'activité 1er trimestre 2017-ETI TG",
+      "url": "https://www.brvm.org/sites/default/files/20170427-_rapport_dactivite_1er_trimestre_2017-eti_tg.pdf",
       "publishedAt": null,
       "type": "rapport_activites_trimestriel",
       "period": {
         "type": "Q1",
-        "year": 2018
-      }
-    },
-    {
-      "title": "ECOBANK TRANS. INCORP. TOGO : Attestation des Commissaires aux comptes du rapport d'activités du 1er semestre 2018",
-      "url": "https://www.brvm.org/sites/default/files/eti_-_attestation_des_cac_au_30_juin_2018.pdf",
-      "publishedAt": null,
-      "type": "rapport_audit",
-      "period": {
-        "type": "H1",
-        "year": 2018
-      }
-    },
-    {
-      "title": "ECOBANK Trans. Incorp. : Résultats Financiers du 1er trimestre 2018",
-      "url": "https://www.brvm.org/sites/default/files/20180423_-_resultats_financiers_1er_trimestre_2018_-_etit.pdf",
-      "publishedAt": "2018-04-23",
-      "type": "resultats_financiers",
-      "period": {
-        "type": "Q1",
-        "year": 2018
-      }
-    },
-    {
-      "title": "ECOBANK Trans. Incorp. : Etats Financiers 2017",
-      "url": "https://www.brvm.org/sites/default/files/etats_financiers_2017_ecobank_ci.pdf",
-      "publishedAt": null,
-      "type": "etats_financiers_annuels",
-      "period": null
-    },
-    {
-      "title": "Rapport d'activités du 3e trimestre - ECOBANK CI",
-      "url": "https://www.brvm.org/sites/default/files/20171212_-_rapport_dactivites_3e_trimestre_-ecobank_ci.pdf",
-      "publishedAt": "2017-12-12",
-      "type": "rapport_activites_trimestriel",
-      "period": null
-    },
-    {
-      "title": "Rapport des activités au 3ème trimestre 2017 - ECOBANK TOGO",
-      "url": "https://www.brvm.org/sites/default/files/20171031_-_presentation_resultats_fin_sept_2017.pdf",
-      "publishedAt": "2017-10-31",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2017
-      }
-    },
-    {
-      "title": "Rapport d'activités au 3ème trimestre 2017- ETI TOGO",
-      "url": "https://www.brvm.org/sites/default/files/20171025-rapport_dactivites_au_troisieme_trimestre_2017-_eti_tg.pdf",
-      "publishedAt": null,
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
         "year": 2017
       }
     },
@@ -503,467 +58,124 @@
       }
     },
     {
-      "title": "Rapport d'activité 1er trimestre 2017-ETI TG",
-      "url": "https://www.brvm.org/sites/default/files/20170427-_rapport_dactivite_1er_trimestre_2017-eti_tg.pdf",
+      "title": "Rapport d'activités au 3ème trimestre 2017- ETI TOGO",
+      "url": "https://www.brvm.org/sites/default/files/20171025-rapport_dactivites_au_troisieme_trimestre_2017-_eti_tg.pdf",
       "publishedAt": null,
       "type": "rapport_activites_trimestriel",
       "period": {
-        "type": "Q1",
+        "type": "Q3",
         "year": 2017
       }
     },
     {
-      "title": "Etats Financiers au 30 Septembre 2016 - ECOBANK TRANS. INCORP. TG",
-      "url": "https://www.brvm.org/sites/default/files/20161028_-_etats_financiers_au_30_septembre_2016_-_ecobank_trans._incorp._tg.pdf",
-      "publishedAt": "2016-10-28",
+      "title": "ECOBANK Trans. Incorp. : Etats Financiers 2017",
+      "url": "https://www.brvm.org/sites/default/files/etats_financiers_2017_ecobank_ci.pdf",
+      "publishedAt": null,
       "type": "etats_financiers_annuels",
       "period": null
     },
     {
-      "title": "Rapport annuel Exercice 2015 ECOBANK TG",
-      "url": "https://www.brvm.org/sites/default/files/20160225_-_ra_-_ecobank_tg_-_excercice_2015.pdf",
-      "publishedAt": "2016-02-25",
+      "title": "ECOBANK TRANS. INCORP. TOGO : Attestation des Commissaires aux comptes du rapport d'activités du 1er semestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/eti_-_attestation_des_cac_au_30_juin_2018.pdf",
+      "publishedAt": null,
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "ECOBANK TRANS. INCORP. TOGO : Rapport d’activités du 1er trimestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/eti_rapport_dactivites_1er_semestre_2018.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "ECOBANK GROUP : Rapport Annuel 2018",
+      "url": "https://www.brvm.org/sites/default/files/rapport_annuel_2018_ecobank_group.pdf",
+      "publishedAt": null,
       "type": "rapport_activites_annuel",
+      "period": null
+    },
+    {
+      "title": "ETI TOGO : Rapport d'activités du 1er semestre 2023 certifié par les Commissaires Aux Comptes",
+      "url": "https://www.brvm.org/sites/default/files/rapport_dactivites_-_1er_semestre_2023_certifie_par_les_cac_-_eti_tg.pdf",
+      "publishedAt": null,
+      "type": "rapport_audit",
       "period": {
-        "type": "FY",
-        "year": 2015
+        "type": "H1",
+        "year": 2023
       }
     },
     {
-      "title": "Rapport premier trimestre - ECOBANK TG - Exercice 2016",
-      "url": "https://www.brvm.org/sites/default/files/20160414_-_rt1_-_ecobank_tg_-_exercice_2016.pdf",
-      "publishedAt": "2016-04-14",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2016
-      }
-    },
-    {
-      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2015",
-      "url": "https://www.brvm.org/sites/default/files/20160413_-_efp_-_ecobank_tg_-_exercice_2015.pdf",
-      "publishedAt": "2016-04-13",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2015
-      }
-    },
-    {
-      "title": "Rapport troisième trimestre - ECOBANK TG - Exercice 2015",
-      "url": "https://www.brvm.org/sites/default/files/20151027_-_rt3_-_ecobank_tg_-_exercice_2015.pdf",
-      "publishedAt": "2015-10-27",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2015
-      }
-    },
-    {
-      "title": "Rapport semestriel - ECOBANK TG - Exercice 2015",
-      "url": "https://www.brvm.org/sites/default/files/20150729_-_rs_-_ecobank_tg_-_exercice_2015.pdf",
-      "publishedAt": "2015-07-29",
+      "title": "Rapport semestriel - ECOBANK TG - Exercice 2006",
+      "url": "https://www.brvm.org/sites/default/files/20060912_-_rs_-_ecobank_tg_-_exercice_2006.pdf",
+      "publishedAt": "2006-09-12",
       "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2015
-      }
-    },
-    {
-      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2014",
-      "url": "https://www.brvm.org/sites/default/files/20150723_-_efp_-_ecobank_tg_-_exercice_2014.pdf",
-      "publishedAt": "2015-07-23",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2014
-      }
-    },
-    {
-      "title": "Rapport premier trimestre - ECOBANK TG - Exercice 2015",
-      "url": "https://www.brvm.org/sites/default/files/20150430_-_rt1_-_ecobank_tg_-_exercice_2015.pdf",
-      "publishedAt": "2015-04-30",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2015
-      }
-    },
-    {
-      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2014",
-      "url": "https://www.brvm.org/sites/default/files/20150420_-_efp_-_ecobank_tg_-_exercice_2014.pdf",
-      "publishedAt": "2015-04-20",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2014
-      }
-    },
-    {
-      "title": "Rapport troisième trimestre - ECOBANK TG - Exercice 2014",
-      "url": "https://www.brvm.org/sites/default/files/20141029_-_rt3_-_ecobank_tg_-_exercice_2014.pdf",
-      "publishedAt": "2014-10-29",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2014
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2013 ECOBANK TG",
-      "url": "https://www.brvm.org/sites/default/files/20140825_-_ra_-_ecobank_tg_-_exercice_2013.pdf",
-      "publishedAt": "2014-08-25",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2013
-      }
-    },
-    {
-      "title": "Etats financiers approuvés - ECOBANK TG - Exercice 2013",
-      "url": "https://www.brvm.org/sites/default/files/20140808_-_efa_-_ecobank_tg_-_exercice_2013.pdf",
-      "publishedAt": "2014-08-08",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2013
-      }
-    },
-    {
-      "title": "Rapport semestriel - ECOBANK TG - Exercice 2014",
-      "url": "https://www.brvm.org/sites/default/files/20140731_-_rs_-_ecobank_tg_-_exercice_2014.pdf",
-      "publishedAt": "2014-07-31",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2014
-      }
-    },
-    {
-      "title": "Rapport premier trimestre - ECOBANK TG - Exercice 2014",
-      "url": "https://www.brvm.org/sites/default/files/20140502_-_rt1_-_ecobank_tg_-_exercice_2014.pdf",
-      "publishedAt": "2014-05-02",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2014
-      }
-    },
-    {
-      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2013",
-      "url": "https://www.brvm.org/sites/default/files/20140430_-_efp_-_ecobank_tg_-_exercice_2013.pdf",
-      "publishedAt": "2014-04-30",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2013
-      }
-    },
-    {
-      "title": "Commentaires sur activités annuelles - ECOBANK TG - Exercice 2013",
-      "url": "https://www.brvm.org/sites/default/files/20140430_-_caa_-_ecobank_tg_-_exercice_2013.pdf",
-      "publishedAt": "2014-04-30",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2013
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2012 ECOBANK TG",
-      "url": "https://www.brvm.org/sites/default/files/20140124_-_ra_-_ecobank_tg_-_exercice_2012.pdf",
-      "publishedAt": "2014-01-24",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2012
-      }
-    },
-    {
-      "title": "Rapport troisième trimestre - ECOBANK TG - Exercice 2013",
-      "url": "https://www.brvm.org/sites/default/files/20131029_-_rt3_-_ecobank_tg_-_exercice_2013.pdf",
-      "publishedAt": "2013-10-29",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2013
-      }
-    },
-    {
-      "title": "Rapport semestriel - ECOBANK TG - Exercice 2013",
-      "url": "https://www.brvm.org/sites/default/files/20130729_-_rs_-_ecobank_tg_-_exercice_2013.pdf",
-      "publishedAt": "2013-07-29",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2013
-      }
-    },
-    {
-      "title": "Etats financiers approuvés - ECOBANK TG - Exercice 2012",
-      "url": "https://www.brvm.org/sites/default/files/20130712_-_efa_-_ecobank_tg_-_exercice_2012.pdf",
-      "publishedAt": "2013-07-12",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2012
-      }
-    },
-    {
-      "title": "Rapport premier trimestre - ECOBANK TG - Exercice 2013",
-      "url": "https://www.brvm.org/sites/default/files/20130423_-_rt1_-_ecobank_tg_-_exercice_2013.pdf",
-      "publishedAt": "2013-04-23",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2013
-      }
-    },
-    {
-      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2012",
-      "url": "https://www.brvm.org/sites/default/files/20130326_-_efp_-_ecobank_tg_-_exercice_2012.pdf",
-      "publishedAt": "2013-03-26",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2012
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2011 ECOBANK TG",
-      "url": "https://www.brvm.org/sites/default/files/20130125_-_ra_-_ecobank_tg_-_exercice_2011.pdf",
-      "publishedAt": "2013-01-25",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2011
-      }
-    },
-    {
-      "title": "Rapport troisième trimestre - ECOBANK TG - Exercice 2012",
-      "url": "https://www.brvm.org/sites/default/files/20121024_-_rt3_-_ecobank_tg_-_exercice_2012.pdf",
-      "publishedAt": "2012-10-24",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2012
-      }
-    },
-    {
-      "title": "Rapport semestriel - ECOBANK TG - Exercice 2012",
-      "url": "https://www.brvm.org/sites/default/files/20120727_-_rs_-_ecobank_tg_-_exxercice_2012_0.pdf",
-      "publishedAt": "2012-07-27",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2012
-      }
-    },
-    {
-      "title": "Etats financiers approuvés - ECOBANK TG - Exercice 2011",
-      "url": "https://www.brvm.org/sites/default/files/20120720_-_efa_-_ecobank_tg_-_exercice_2011.pdf",
-      "publishedAt": "2012-07-20",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2011
-      }
-    },
-    {
-      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2011",
-      "url": "https://www.brvm.org/sites/default/files/20120329_-_efp_-_ecobank_tg_-_exercice_2011.pdf",
-      "publishedAt": "2012-03-29",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2011
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2010 ECOBANK TG",
-      "url": "https://www.brvm.org/sites/default/files/20111121_-_ra_-_ecobank_tg_-_excercice_2010.pdf",
-      "publishedAt": "2011-11-21",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2010
-      }
-    },
-    {
-      "title": "Rapport troisième trimestre - ECOBANK TG - Exercice 2011",
-      "url": "https://www.brvm.org/sites/default/files/20111014_-_rt3_-_ecobank_tg_-_exercice_2011.pdf",
-      "publishedAt": "2011-10-14",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2011
-      }
-    },
-    {
-      "title": "Etats financiers approuvés - ECOBANK TG - Exercice 2010",
-      "url": "https://www.brvm.org/sites/default/files/20110810_-_efa_-_ecobank_tg_-_exercice_2010.pdf",
-      "publishedAt": "2011-08-10",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2010
-      }
-    },
-    {
-      "title": "Rapport semestriel - ECOBANK TG - Exercice 2011",
-      "url": "https://www.brvm.org/sites/default/files/20110721_-_rs_-_ecobank_tg_-_exercice_2011.pdf",
-      "publishedAt": "2011-07-21",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2011
-      }
-    },
-    {
-      "title": "Commentaires sur activités annuelles - ECOBANK TG - Exercice 2010",
-      "url": "https://www.brvm.org/sites/default/files/20110630_-_caa_-_ecobank_tg_-_exercice_2010.pdf",
-      "publishedAt": "2011-06-30",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2010
-      }
-    },
-    {
-      "title": "Rapport premier trimestre - ECOBANK TG - Exercice 2011",
-      "url": "https://www.brvm.org/sites/default/files/20110428_-_rt1_-_ecobank_tg_-_exercice_2011.pdf",
-      "publishedAt": "2011-04-28",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2011
-      }
-    },
-    {
-      "title": "Rapport troisième trimestre - ECOBANK TG - Exercice 2010",
-      "url": "https://www.brvm.org/sites/default/files/20101027_-_rt3_-_ecobank_tg_-_exercice_2010.pdf",
-      "publishedAt": "2010-10-27",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2010
-      }
-    },
-    {
-      "title": "Etats financiers approuves - ECOBANK TG - Exercice 2009",
-      "url": "https://www.brvm.org/sites/default/files/20100922_-_efa_-_ecobank_tg_-_exercice_2009.pdf",
-      "publishedAt": "2010-09-22",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2009
-      }
-    },
-    {
-      "title": "Rapport semestriel - ECOBANK TG - Exercice 2010",
-      "url": "https://www.brvm.org/sites/default/files/20100730_-_rs_-_ecobank_tg_-_exercice_2010.pdf",
-      "publishedAt": "2010-07-30",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2010
-      }
-    },
-    {
-      "title": "Commentaires sur activités annuelles - ECOBANK TG - Exercice 2009",
-      "url": "https://www.brvm.org/sites/default/files/20100611_-_caa_-_ecobank_tg_-_exercice_2009.pdf",
-      "publishedAt": "2010-06-11",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2009
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2009 ECOBANK TG",
-      "url": "https://www.brvm.org/sites/default/files/20100602_-_ra_-_ecobank_tg_-_exercice_2009.pdf",
-      "publishedAt": "2010-06-02",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2009
-      }
-    },
-    {
-      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2009",
-      "url": "https://www.brvm.org/sites/default/files/20100430_-_efp_-_ecobank_tg_-_exercice_2009.pdf",
-      "publishedAt": "2010-04-30",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2009
-      }
-    },
-    {
-      "title": "Rapport premier trimestre - ECOBANK TG - Exercice 2010",
-      "url": "https://www.brvm.org/sites/default/files/20100430_-_rt1_-_ecobank_tg_-_exercice_2010.pdf",
-      "publishedAt": "2010-04-30",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2010
-      }
-    },
-    {
-      "title": "Rapport troisième trimestre - ECOBANK TG - Exercice 2009",
-      "url": "https://www.brvm.org/sites/default/files/20091028_-_rt3_-_ecobank_tg_-_exercice_2009.pdf",
-      "publishedAt": "2009-10-28",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2009
-      }
-    },
-    {
-      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2006",
-      "url": "https://www.brvm.org/sites/default/files/20090915_-_efp_-_ecobank_tg_-_exercice_2006.pdf",
-      "publishedAt": "2009-09-15",
-      "type": "etats_financiers_annuels",
       "period": {
         "type": "FY",
         "year": 2006
       }
     },
     {
-      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2007",
-      "url": "https://www.brvm.org/sites/default/files/20090915_-_efp_-_ecobank_tg_-_exercice_2007.pdf",
-      "publishedAt": "2009-09-15",
-      "type": "etats_financiers_annuels",
+      "title": "Rapport premier trimestre - ECOBANK TG - Exercice 2007",
+      "url": "https://www.brvm.org/sites/default/files/20070424_-_rt1_-_ecobank_tg_-_exercice_2007.pdf",
+      "publishedAt": "2007-04-24",
+      "type": "rapport_activites_trimestriel",
       "period": {
         "type": "FY",
         "year": 2007
       }
     },
     {
-      "title": "Rapport annuel Exercice 2008 ECOBANK TG",
-      "url": "https://www.brvm.org/sites/default/files/20090617_-_ra_-_ecobank_tg_-_exercice_2008.pdf",
-      "publishedAt": "2009-06-17",
-      "type": "rapport_activites_annuel",
+      "title": "Rapport troisième trimestre - ECOBANK TG - Exercice 2007",
+      "url": "https://www.brvm.org/sites/default/files/20071028_-_rt3_-_ecobank_tg_-_exercice_2007.pdf",
+      "publishedAt": "2007-10-28",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2007
+      }
+    },
+    {
+      "title": "Rapport premier trimestre - ECOBANK TG - Exercice 2008",
+      "url": "https://www.brvm.org/sites/default/files/20080426_-_rt1_-_ecobank_tg_-_exercice_2008.pdf",
+      "publishedAt": "2008-04-26",
+      "type": "rapport_activites_trimestriel",
       "period": {
         "type": "FY",
         "year": 2008
       }
     },
     {
-      "title": "Rapport premier trimestre - ECOBANK TG - Exercice 2009",
-      "url": "https://www.brvm.org/sites/default/files/20090512_-_rt1_-_ecobank_tg_-_exercice_2009.pdf",
-      "publishedAt": "2009-05-12",
-      "type": "rapport_activites_trimestriel",
+      "title": "Rapport annuel Exercice 2007 ECOBANK TG",
+      "url": "https://www.brvm.org/sites/default/files/20080502_-_ra_-_ecobank_tg_-_exercice_2007.pdf",
+      "publishedAt": "2008-05-02",
+      "type": "rapport_activites_annuel",
       "period": {
         "type": "FY",
-        "year": 2009
+        "year": 2007
       }
     },
     {
-      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2008",
-      "url": "https://www.brvm.org/sites/default/files/20090504_-_efp_-_ecobank_tg_-_exercice_2008.pdf",
-      "publishedAt": "2009-05-04",
-      "type": "etats_financiers_annuels",
+      "title": "Rapport semestriel - ECOBANK TG - Exercice 2008",
+      "url": "https://www.brvm.org/sites/default/files/20080729_-_rs_-_ecobank_tg_-_exercice_2008.pdf",
+      "publishedAt": "2008-07-29",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2008
+      }
+    },
+    {
+      "title": "Rapport troisième trimestre - ECOBANK TG - Exercice 2008",
+      "url": "https://www.brvm.org/sites/default/files/20081029_-_rt3_-_ecobank_tg_-_exercice_2008.pdf",
+      "publishedAt": "2008-10-29",
+      "type": "rapport_activites_trimestriel",
       "period": {
         "type": "FY",
         "year": 2008
@@ -1010,73 +222,861 @@
       }
     },
     {
-      "title": "Rapport troisième trimestre - ECOBANK TG - Exercice 2008",
-      "url": "https://www.brvm.org/sites/default/files/20081029_-_rt3_-_ecobank_tg_-_exercice_2008.pdf",
-      "publishedAt": "2008-10-29",
+      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2008",
+      "url": "https://www.brvm.org/sites/default/files/20090504_-_efp_-_ecobank_tg_-_exercice_2008.pdf",
+      "publishedAt": "2009-05-04",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2008
+      }
+    },
+    {
+      "title": "Rapport premier trimestre - ECOBANK TG - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20090512_-_rt1_-_ecobank_tg_-_exercice_2009.pdf",
+      "publishedAt": "2009-05-12",
       "type": "rapport_activites_trimestriel",
       "period": {
         "type": "FY",
-        "year": 2008
+        "year": 2009
       }
     },
     {
-      "title": "Rapport semestriel - ECOBANK TG - Exercice 2008",
-      "url": "https://www.brvm.org/sites/default/files/20080729_-_rs_-_ecobank_tg_-_exercice_2008.pdf",
-      "publishedAt": "2008-07-29",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2008
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2007 ECOBANK TG",
-      "url": "https://www.brvm.org/sites/default/files/20080502_-_ra_-_ecobank_tg_-_exercice_2007.pdf",
-      "publishedAt": "2008-05-02",
+      "title": "Rapport annuel Exercice 2008 ECOBANK TG",
+      "url": "https://www.brvm.org/sites/default/files/20090617_-_ra_-_ecobank_tg_-_exercice_2008.pdf",
+      "publishedAt": "2009-06-17",
       "type": "rapport_activites_annuel",
       "period": {
         "type": "FY",
-        "year": 2007
-      }
-    },
-    {
-      "title": "Rapport premier trimestre - ECOBANK TG - Exercice 2008",
-      "url": "https://www.brvm.org/sites/default/files/20080426_-_rt1_-_ecobank_tg_-_exercice_2008.pdf",
-      "publishedAt": "2008-04-26",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
         "year": 2008
       }
     },
     {
-      "title": "Rapport troisième trimestre - ECOBANK TG - Exercice 2007",
-      "url": "https://www.brvm.org/sites/default/files/20071028_-_rt3_-_ecobank_tg_-_exercice_2007.pdf",
-      "publishedAt": "2007-10-28",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2007
-      }
-    },
-    {
-      "title": "Rapport premier trimestre - ECOBANK TG - Exercice 2007",
-      "url": "https://www.brvm.org/sites/default/files/20070424_-_rt1_-_ecobank_tg_-_exercice_2007.pdf",
-      "publishedAt": "2007-04-24",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2007
-      }
-    },
-    {
-      "title": "Rapport semestriel - ECOBANK TG - Exercice 2006",
-      "url": "https://www.brvm.org/sites/default/files/20060912_-_rs_-_ecobank_tg_-_exercice_2006.pdf",
-      "publishedAt": "2006-09-12",
-      "type": "rapport_activites_semestriel",
+      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2006",
+      "url": "https://www.brvm.org/sites/default/files/20090915_-_efp_-_ecobank_tg_-_exercice_2006.pdf",
+      "publishedAt": "2009-09-15",
+      "type": "etats_financiers_annuels",
       "period": {
         "type": "FY",
         "year": 2006
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2007",
+      "url": "https://www.brvm.org/sites/default/files/20090915_-_efp_-_ecobank_tg_-_exercice_2007.pdf",
+      "publishedAt": "2009-09-15",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2007
+      }
+    },
+    {
+      "title": "Rapport troisième trimestre - ECOBANK TG - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20091028_-_rt3_-_ecobank_tg_-_exercice_2009.pdf",
+      "publishedAt": "2009-10-28",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20100430_-_efp_-_ecobank_tg_-_exercice_2009.pdf",
+      "publishedAt": "2010-04-30",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Rapport premier trimestre - ECOBANK TG - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20100430_-_rt1_-_ecobank_tg_-_exercice_2010.pdf",
+      "publishedAt": "2010-04-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2009 ECOBANK TG",
+      "url": "https://www.brvm.org/sites/default/files/20100602_-_ra_-_ecobank_tg_-_exercice_2009.pdf",
+      "publishedAt": "2010-06-02",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Commentaires sur activités annuelles - ECOBANK TG - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20100611_-_caa_-_ecobank_tg_-_exercice_2009.pdf",
+      "publishedAt": "2010-06-11",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Rapport semestriel - ECOBANK TG - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20100730_-_rs_-_ecobank_tg_-_exercice_2010.pdf",
+      "publishedAt": "2010-07-30",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Etats financiers approuves - ECOBANK TG - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20100922_-_efa_-_ecobank_tg_-_exercice_2009.pdf",
+      "publishedAt": "2010-09-22",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Ecobank Transnational Incorp. : Rapport d’activités du 3ème trimestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20101024_-_rapport_dactivites_au_3ieme_trimestre_-_eti.pdf",
+      "publishedAt": "2010-10-24",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2018
+      }
+    },
+    {
+      "title": "Rapport troisième trimestre - ECOBANK TG - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20101027_-_rt3_-_ecobank_tg_-_exercice_2010.pdf",
+      "publishedAt": "2010-10-27",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Rapport premier trimestre - ECOBANK TG - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20110428_-_rt1_-_ecobank_tg_-_exercice_2011.pdf",
+      "publishedAt": "2011-04-28",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Commentaires sur activités annuelles - ECOBANK TG - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20110630_-_caa_-_ecobank_tg_-_exercice_2010.pdf",
+      "publishedAt": "2011-06-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Rapport semestriel - ECOBANK TG - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20110721_-_rs_-_ecobank_tg_-_exercice_2011.pdf",
+      "publishedAt": "2011-07-21",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - ECOBANK TG - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20110810_-_efa_-_ecobank_tg_-_exercice_2010.pdf",
+      "publishedAt": "2011-08-10",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Rapport troisième trimestre - ECOBANK TG - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20111014_-_rt3_-_ecobank_tg_-_exercice_2011.pdf",
+      "publishedAt": "2011-10-14",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2010 ECOBANK TG",
+      "url": "https://www.brvm.org/sites/default/files/20111121_-_ra_-_ecobank_tg_-_excercice_2010.pdf",
+      "publishedAt": "2011-11-21",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20120329_-_efp_-_ecobank_tg_-_exercice_2011.pdf",
+      "publishedAt": "2012-03-29",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - ECOBANK TG - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20120720_-_efa_-_ecobank_tg_-_exercice_2011.pdf",
+      "publishedAt": "2012-07-20",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Rapport semestriel - ECOBANK TG - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20120727_-_rs_-_ecobank_tg_-_exxercice_2012_0.pdf",
+      "publishedAt": "2012-07-27",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Rapport troisième trimestre - ECOBANK TG - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20121024_-_rt3_-_ecobank_tg_-_exercice_2012.pdf",
+      "publishedAt": "2012-10-24",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2011 ECOBANK TG",
+      "url": "https://www.brvm.org/sites/default/files/20130125_-_ra_-_ecobank_tg_-_exercice_2011.pdf",
+      "publishedAt": "2013-01-25",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20130326_-_efp_-_ecobank_tg_-_exercice_2012.pdf",
+      "publishedAt": "2013-03-26",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Rapport premier trimestre - ECOBANK TG - Exercice 2013",
+      "url": "https://www.brvm.org/sites/default/files/20130423_-_rt1_-_ecobank_tg_-_exercice_2013.pdf",
+      "publishedAt": "2013-04-23",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - ECOBANK TG - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20130712_-_efa_-_ecobank_tg_-_exercice_2012.pdf",
+      "publishedAt": "2013-07-12",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Rapport semestriel - ECOBANK TG - Exercice 2013",
+      "url": "https://www.brvm.org/sites/default/files/20130729_-_rs_-_ecobank_tg_-_exercice_2013.pdf",
+      "publishedAt": "2013-07-29",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Rapport troisième trimestre - ECOBANK TG - Exercice 2013",
+      "url": "https://www.brvm.org/sites/default/files/20131029_-_rt3_-_ecobank_tg_-_exercice_2013.pdf",
+      "publishedAt": "2013-10-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2012 ECOBANK TG",
+      "url": "https://www.brvm.org/sites/default/files/20140124_-_ra_-_ecobank_tg_-_exercice_2012.pdf",
+      "publishedAt": "2014-01-24",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Commentaires sur activités annuelles - ECOBANK TG - Exercice 2013",
+      "url": "https://www.brvm.org/sites/default/files/20140430_-_caa_-_ecobank_tg_-_exercice_2013.pdf",
+      "publishedAt": "2014-04-30",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2013",
+      "url": "https://www.brvm.org/sites/default/files/20140430_-_efp_-_ecobank_tg_-_exercice_2013.pdf",
+      "publishedAt": "2014-04-30",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Rapport premier trimestre - ECOBANK TG - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20140502_-_rt1_-_ecobank_tg_-_exercice_2014.pdf",
+      "publishedAt": "2014-05-02",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport semestriel - ECOBANK TG - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20140731_-_rs_-_ecobank_tg_-_exercice_2014.pdf",
+      "publishedAt": "2014-07-31",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - ECOBANK TG - Exercice 2013",
+      "url": "https://www.brvm.org/sites/default/files/20140808_-_efa_-_ecobank_tg_-_exercice_2013.pdf",
+      "publishedAt": "2014-08-08",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2013 ECOBANK TG",
+      "url": "https://www.brvm.org/sites/default/files/20140825_-_ra_-_ecobank_tg_-_exercice_2013.pdf",
+      "publishedAt": "2014-08-25",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Rapport troisième trimestre - ECOBANK TG - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20141029_-_rt3_-_ecobank_tg_-_exercice_2014.pdf",
+      "publishedAt": "2014-10-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20150420_-_efp_-_ecobank_tg_-_exercice_2014.pdf",
+      "publishedAt": "2015-04-20",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport premier trimestre - ECOBANK TG - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20150430_-_rt1_-_ecobank_tg_-_exercice_2015.pdf",
+      "publishedAt": "2015-04-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20150723_-_efp_-_ecobank_tg_-_exercice_2014.pdf",
+      "publishedAt": "2015-07-23",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport semestriel - ECOBANK TG - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20150729_-_rs_-_ecobank_tg_-_exercice_2015.pdf",
+      "publishedAt": "2015-07-29",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Rapport troisième trimestre - ECOBANK TG - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20151027_-_rt3_-_ecobank_tg_-_exercice_2015.pdf",
+      "publishedAt": "2015-10-27",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2015 ECOBANK TG",
+      "url": "https://www.brvm.org/sites/default/files/20160225_-_ra_-_ecobank_tg_-_excercice_2015.pdf",
+      "publishedAt": "2016-02-25",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - ECOBANK TG - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20160413_-_efp_-_ecobank_tg_-_exercice_2015.pdf",
+      "publishedAt": "2016-04-13",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Rapport premier trimestre - ECOBANK TG - Exercice 2016",
+      "url": "https://www.brvm.org/sites/default/files/20160414_-_rt1_-_ecobank_tg_-_exercice_2016.pdf",
+      "publishedAt": "2016-04-14",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2016
+      }
+    },
+    {
+      "title": "Etats Financiers au 30 Septembre 2016 - ECOBANK TRANS. INCORP. TG",
+      "url": "https://www.brvm.org/sites/default/files/20161028_-_etats_financiers_au_30_septembre_2016_-_ecobank_trans._incorp._tg.pdf",
+      "publishedAt": "2016-10-28",
+      "type": "etats_financiers_annuels",
+      "period": null
+    },
+    {
+      "title": "Rapport des activités au 3ème trimestre 2017 - ECOBANK TOGO",
+      "url": "https://www.brvm.org/sites/default/files/20171031_-_presentation_resultats_fin_sept_2017.pdf",
+      "publishedAt": "2017-10-31",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2017
+      }
+    },
+    {
+      "title": "Rapport d'activités du 3e trimestre - ECOBANK CI",
+      "url": "https://www.brvm.org/sites/default/files/20171212_-_rapport_dactivites_3e_trimestre_-ecobank_ci.pdf",
+      "publishedAt": "2017-12-12",
+      "type": "rapport_activites_trimestriel",
+      "period": null
+    },
+    {
+      "title": "ECOBANK Trans. Incorp. : Résultats Financiers du 1er trimestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20180423_-_resultats_financiers_1er_trimestre_2018_-_etit.pdf",
+      "publishedAt": "2018-04-23",
+      "type": "resultats_financiers",
+      "period": {
+        "type": "Q1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "ETI TOGO : Etats financiers Exercice 2018-Partie 1",
+      "url": "https://www.brvm.org/sites/default/files/20190329_-_etats_financiers_2018_-_ecobank_tg_1.pdf",
+      "publishedAt": "2019-03-29",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2018
+      }
+    },
+    {
+      "title": "ETI TOGO : Etats financiers Exercice 2018- Partie 2",
+      "url": "https://www.brvm.org/sites/default/files/20190329_-_etats_financiers_2018_-_ecobank_tg_2.pdf",
+      "publishedAt": "2019-03-29",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2018
+      }
+    },
+    {
+      "title": "ECOBANK CI : Résultats financiers exercice 2018",
+      "url": "https://www.brvm.org/sites/default/files/20190409_-_communique_-_resultats_financiers_exercice_2018_-_ecobank_ci.pdf",
+      "publishedAt": "2019-04-09",
+      "type": "resultats_financiers",
+      "period": {
+        "type": "FY",
+        "year": 2018
+      }
+    },
+    {
+      "title": "ETI TG : Rapport d’activités du 1er trimestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20190430_-_rapport_dactivites_du_1er_trimestre_2019_-_eti_tg.pdf",
+      "publishedAt": "2019-04-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "ETI TOGO : Rapport d'activités du 3e trimestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20191029_-_rapport_dactivites_au_3eme_trimestre_2019_-_eti_tg_0.pdf",
+      "publishedAt": "2019-10-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2019
+      }
+    },
+    {
+      "title": "ETI TOGO : Etats financiers exercice 2019",
+      "url": "https://www.brvm.org/sites/default/files/20200323_-_etats_financiers_exercice_2019_-_eti_tg.pdf",
+      "publishedAt": "2020-03-23",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "ETI TOGO : Rapport d'activité du 1er trimestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20200424_-_rapport_dactivite_du_1er_trimestre_2020_-_etit_tg.pdf",
+      "publishedAt": "2020-04-24",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "Ecobank Transnational Inc. TOGO : Rapport d'activité du 1er semestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20200729_-_rapport_dactivite_-_1er_semestre_2020_-_eti_tg.pdf",
+      "publishedAt": "2020-07-29",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "Ecobank Transnational Inc. TOGO : Rapport d'examen limité sur les informations financières intermédiaires du 1er semestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20200729_-_rapport_dexamen_limite_sur_les_informations_financieres_intermediaires_du_1er_semestre_2020_-_eti_tg.pdf",
+      "publishedAt": "2020-07-29",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "ETI TOGO : Rapport d'activités au 3ème trimestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20201207_-_rapport_dactivites_au_3eme_trimestre_2020_-_eti_tg.pdf",
+      "publishedAt": "2020-12-07",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2020
+      }
+    },
+    {
+      "title": "ETI TOGO : Rapport des auditeurs indépendants aux actionnaires",
+      "url": "https://www.brvm.org/sites/default/files/20201207_-_rapport_des_auditeurs_independants_aux_actionnaires_de_eti_tg.pdf",
+      "publishedAt": "2020-12-07",
+      "type": "rapport_audit",
+      "period": null
+    },
+    {
+      "title": "ETI TG : Rapport d'activité au 1er trimestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20210428_-_rapport_dactivite_au_1er_trimestre_2021_-_eti_tg_1.pdf",
+      "publishedAt": "2021-04-28",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "ETI TG : Rapport d'activités au 1er semestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20210726_-_rapport_dactivites_au_1er_semestre_2021_-_eti_tg.pdf",
+      "publishedAt": "2021-07-26",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "ETI TG : Rapport d'examen limité sur les informations financiers intermédiaires - 1er semestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20210726_-_rapport_dexamen_limite_sur_les_informations_financiers_intermediaires_-_1er_semestre_2021_-_eti_tg_0.pdf",
+      "publishedAt": "2021-07-26",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "ETI TOGO : Rapport d'activité au 3ème trimestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20211206_-_rapport_dactivite_au_3eme_trimestre_2021_-_eti_tg.pdf",
+      "publishedAt": "2021-12-06",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2021
+      }
+    },
+    {
+      "title": "Ecobank Transnational Incorporated TOGO : Etats financiers exercice 2021",
+      "url": "https://www.brvm.org/sites/default/files/20220128_-_etats_financiers_exercice_2021_-_eti_tg.pdf",
+      "publishedAt": "2022-01-28",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2021
+      }
+    },
+    {
+      "title": "ETI TOGO : États financiers audités exercice 2021",
+      "url": "https://www.brvm.org/sites/default/files/20220330_-_etats_financiers_audites_exercice_2021_-_etit.pdf",
+      "publishedAt": "2022-03-30",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2021
+      }
+    },
+    {
+      "title": "ETI TOGO : Rapport d'activité du 1er trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20220425_-_rapport_dactivite_-_1er_trimestre_2022_-_etit.pdf",
+      "publishedAt": "2022-04-25",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "ETI TOGO : Rapport d'activités au 1er semestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20220726_-_rapport_dactivites_au_1er_semestre_2022_-_eti_tg.pdf",
+      "publishedAt": "2022-07-26",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2022
+      }
+    },
+    {
+      "title": "ETI TG : Rapport d'activité - 3ème trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221202_-_rapport_dactivite_-_3eme_trimestre_2022_-_eti_tg.pdf",
+      "publishedAt": "2022-12-02",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2022
+      }
+    },
+    {
+      "title": "ETI TOGO : Rapport d'activité audité du 3ème trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221209_-_rapport_dactivite_audite_-_3eme_trimestre_2022_-_eti_tg.pdf",
+      "publishedAt": "2022-12-09",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2022
+      }
+    },
+    {
+      "title": "ETI TOGO : Rapport d'activité du 1er trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20230428_-_rapport_dactivite_-_1er_trimestre_2023_-_eti_tg.pdf",
+      "publishedAt": "2023-04-28",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2023
+      }
+    },
+    {
+      "title": "Ecobank Transnational Incorporated : Rapport d'activités - 3ème trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20231130_-_rapport_dactivites_-_3eme_trimestre_2023_-_ecobank_ci.pdf",
+      "publishedAt": "2023-11-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2023
+      }
+    },
+    {
+      "title": "Ecobank Transnational Incorporated TOGO : Rapport d'activités - 1er trimestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20240421_-_rapport_dactivites_-_1er_trimestre_2024_-_eti_tg.pdf",
+      "publishedAt": "2024-04-21",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "ETI TOGO : Attestation des Commissaires Aux Comptes sur les Etats financiers consolidés",
+      "url": "https://www.brvm.org/sites/default/files/20240502_-_attestation_des_cac_sur_les_etats_financiers_consolides_-_eti_tg.pdf",
+      "publishedAt": "2024-05-02",
+      "type": "rapport_audit",
+      "period": null
+    },
+    {
+      "title": "ETI TOGO : Etats financiers - Exercice 2023",
+      "url": "https://www.brvm.org/sites/default/files/20240502_-_etats_financiers_-_exercice_2023_-_eti_tg.pdf",
+      "publishedAt": "2024-05-02",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2023
+      }
+    },
+    {
+      "title": "ETI TG : Rapport d'activités - 1er semestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20240730_-_rapport_dactivites_-_1er_semestre_2024_-_eti_tg.pdf",
+      "publishedAt": "2024-07-30",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "ETI TOGO : Rapport d'activités - 3ème trimestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20241029_-_rapport_dactivites_-_3eme_trimestre_2024_-_eti_tg.pdf",
+      "publishedAt": "2024-10-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2024
+      }
+    },
+    {
+      "title": "ETI TOGO : Etats financiers certifiés par les Commissaires Aux Comptes - Exercice 2024",
+      "url": "https://www.brvm.org/sites/default/files/20250328_-_etats_financiers_certifies_par_les_commissaires_aux_comptes_-_exercice_2024_-_eti_tg.pdf",
+      "publishedAt": "2025-03-28",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2024
+      }
+    },
+    {
+      "title": "ETI TOGO : 1er semestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20250729_-_rapport_dactivites_-_1er_semestre_2025_-_eti_tg.pdf",
+      "publishedAt": "2025-07-29",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "ETI TG : Rapport d'activités - 3ème trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20251028_-_rapport_dactivites_-_3eme_trimestre_2025_-_eti_tg.pdf",
+      "publishedAt": "2025-10-28",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2025
+      }
+    },
+    {
+      "title": "ETI TG : Etats financiers IFRS - Exercice 2025",
+      "url": "https://www.brvm.org/sites/default/files/20260413_-_etats_financiers_ifrs_-_exercice_2025_-_eti_tg.pdf",
+      "publishedAt": "2026-04-13",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2025
+      }
+    },
+    {
+      "title": "ETI TG : Rapport des Commissaires Aux Comptes sur les Etats Financiers annuels - Exercice 2025",
+      "url": "https://www.brvm.org/sites/default/files/20260413_-_rapport_des_commissaires_aux_comptes_sur_les_etats_financiers_annuels_-_exercice_2025_-_eti_tg.pdf",
+      "publishedAt": "2026-04-13",
+      "type": "rapport_audit",
+      "period": {
+        "type": "FY",
+        "year": 2025
+      }
+    },
+    {
+      "title": "ETI TG : Rapport d'activités - 1er trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20260429_-_rapport_dactivites_-_1er_trimestre_2026_-_eti_tg.pdf",
+      "publishedAt": "2026-04-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "ETI TG : Rapport d'activités - 1er semestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20260729_-_rapport_dactivites_-_1er_semestre_2026_-_eti_tg.pdf",
+      "publishedAt": "2026-07-29",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "ETI TG : Rapport d'examen limité sur les informations financières intermédiaires - 1er semestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20260729_-_rapport_dexamen_limite_sur_les_informations_financieres_intermediaires_-_1er_semestre_2026_-_eti_tg.pdf",
+      "publishedAt": "2026-07-29",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "ETI TG : Rapport d'activités - 3e trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20261028_-_rapport_dactivites_-_3e_trimestre_2026_-_eti_tg.pdf",
+      "publishedAt": "2026-10-28",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2026
       }
     }
   ]

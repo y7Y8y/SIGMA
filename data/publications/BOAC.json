@@ -6,7 +6,7 @@
     "authority": "official",
     "url": "https://www.brvm.org/fr/rapports-societe-cotes/bank-africa-ci"
   },
-  "fetchedAt": "2026-12-07",
+  "fetchedAt": "2026-12-09",
   "rights": "usage privé d'analyse — référencer l'URL publique ; ne pas redistribuer le contenu des fichiers",
   "typeFacets": {
     "58": "Rapports annuels",
@@ -31,206 +31,6 @@
   ],
   "publications": [
     {
-      "title": "BOA CI : Rapport d'activités - 3e trimestre 2026",
-      "url": "https://www.brvm.org/sites/default/files/20261102_-_rapport_dactivites_-_3e_trimestre_2026_-_boa_ci.pdf",
-      "publishedAt": "2026-11-02",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2026
-      }
-    },
-    {
-      "title": "BOA CI : Rapport d'activités - 1er semestre 2026",
-      "url": "https://www.brvm.org/sites/default/files/20261001_-_rapport_dactivites_-_1er_semestre_2026_-_boa_ci.pdf",
-      "publishedAt": "2026-10-01",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2026
-      }
-    },
-    {
-      "title": "BOA CI : Rapport d’examen limité des états financiers - 1er semestre 2026",
-      "url": "https://www.brvm.org/sites/default/files/20261001_-_rapport_dexamen_limite_des_etats_financiers_-_1er_semestre_2026_-_boa_ci.pdf",
-      "publishedAt": "2026-10-01",
-      "type": "rapport_audit",
-      "period": {
-        "type": "H1",
-        "year": 2026
-      }
-    },
-    {
-      "title": "BOA CI : Rapport des Commissaires Aux Comptes et Etats Financiers annuels - Exercice 2025",
-      "url": "https://www.brvm.org/sites/default/files/20260612_-_rapport_des_commissaires_aux_comptes_et_etats_financiers_annuels_-_exercice_2025_-_boa_ci.pdf",
-      "publishedAt": "2026-06-12",
-      "type": "rapport_audit",
-      "period": {
-        "type": "FY",
-        "year": 2025
-      }
-    },
-    {
-      "title": "BOA CI : Rapport d'activités - 1er trimestre 2026",
-      "url": "https://www.brvm.org/sites/default/files/20260601_-_rapport_dactivites_-_1er_trimestre_2026_-_boa_ci.pdf",
-      "publishedAt": "2026-06-01",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2026
-      }
-    },
-    {
-      "title": "BOA CI : Rapport d'activités - 3ème trimestre 2025",
-      "url": "https://www.brvm.org/sites/default/files/20251201_-_rapport_dactivites_-_3eme_trimestre_2025_-_boa_ci.pdf",
-      "publishedAt": "2025-12-01",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2025
-      }
-    },
-    {
-      "title": "BOA CÔTE D'IVOIRE : Rapport d'activités - 1er semestre 2025",
-      "url": "https://www.brvm.org/sites/default/files/20251106_-_rapport_dactivites_-_1er_semestre_2025_-_boa_ci.pdf",
-      "publishedAt": "2025-11-06",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2025
-      }
-    },
-    {
-      "title": "BOA CÔTE D'IVOIRE : Rapport d'activités du 1er trimestre 2025",
-      "url": "https://www.brvm.org/sites/default/files/20250516_-_rapport_dactivites_-_1er_trimestre_2025_-_boa_ci.pdf",
-      "publishedAt": "2025-05-16",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2025
-      }
-    },
-    {
-      "title": "BOA CÔTE D'IVOIRE : Etats financiers - Exercice 2024",
-      "url": "https://www.brvm.org/sites/default/files/20250402_-_etats_financiers_-_exercice_2024_-_boa_ci.pdf",
-      "publishedAt": "2025-04-02",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2024
-      }
-    },
-    {
-      "title": "BOA CI : Rapport d'activités - 3ème trimestre 2024",
-      "url": "https://www.brvm.org/sites/default/files/20241120_-_rapport_dactivites_-_3eme_trimestre_2024_-_boa_ci.pdf",
-      "publishedAt": "2024-11-20",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2024
-      }
-    },
-    {
-      "title": "BOA CÔTE D'IVOIRE : Rapport d'activités - 1er semestre 2024",
-      "url": "https://www.brvm.org/sites/default/files/20241016_-_rapport_dactivites_-_1er_semestre_2024_-_boa_ci.pdf",
-      "publishedAt": "2024-10-16",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2024
-      }
-    },
-    {
-      "title": "BOA CI : Rapport d'activités du 1er trimestre 2024",
-      "url": "https://www.brvm.org/sites/default/files/20240514_-_rapport_dactivites_-_1er_trimestre_2024_-_boa_ci.pdf",
-      "publishedAt": "2024-05-14",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2024
-      }
-    },
-    {
-      "title": "BOA CÔTE D'IVOIRE : Etats financiers - Exercice 2023",
-      "url": "https://www.brvm.org/sites/default/files/20240314_-_etats_financiers_-_exercice_2023_-_boa_ci.pdf",
-      "publishedAt": "2024-03-14",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2023
-      }
-    },
-    {
-      "title": "BANK OF AFRICA CI : Rapport d'activités - 3ème trimestre 2023",
-      "url": "https://www.brvm.org/sites/default/files/20231030_-_rapport_dactivites_-_3eme_trimestre_2023_-_boa_ci.pdf",
-      "publishedAt": "2023-10-30",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2023
-      }
-    },
-    {
-      "title": "BOA CÔTE D'IVOIRE : Rapport d'activités du 1er Semestre 2023",
-      "url": "https://www.brvm.org/sites/default/files/20231010_-_rapport_dactivites_-_1er_semestre_2023_-_boa_ci.pdf",
-      "publishedAt": "2023-10-10",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2023
-      }
-    },
-    {
-      "title": "BOA CÔTE D'IVOIRE : Rapport d'activité du 1er trimestre 2023",
-      "url": "https://www.brvm.org/sites/default/files/20230427_-_rapport_dactivite_-_1er_trimestre_2023_-_boa_ci.pdf",
-      "publishedAt": "2023-04-27",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2023
-      }
-    },
-    {
-      "title": "BOA CI : Etats financiers exercice 2022",
-      "url": "https://www.brvm.org/sites/default/files/20230405_-_etats_financiers_exercice_2022_-_boa_ci.pdf",
-      "publishedAt": "2023-04-05",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2022
-      }
-    },
-    {
-      "title": "BOA CÔTE D'IVOIRE : Rapport d'activité du 3ème trimestre 2022",
-      "url": "https://www.brvm.org/sites/default/files/20221107_-_rapport_dactivite_-_3eme_trimestre_2022_-_boa_ci.pdf",
-      "publishedAt": "2022-11-07",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2022
-      }
-    },
-    {
-      "title": "BOA CÔTE D'IVOIRE : Etats financiers du 1er semestre 2022",
-      "url": "https://www.brvm.org/sites/default/files/20221027_-_etats_financiers_-_1er_semestre_2022_-_boa_ci.pdf",
-      "publishedAt": "2022-10-27",
-      "type": "etats_financiers_intermediaires",
-      "period": {
-        "type": "H1",
-        "year": 2022
-      }
-    },
-    {
-      "title": "BOA CÔTE D'IVOIRE : Etats financiers certifiés du 1er semestre 2022",
-      "url": "https://www.brvm.org/sites/default/files/20221027_-_etats_financiers_certifies_-_1er_semestre_2022_-_boa_ci_0.pdf",
-      "publishedAt": "2022-10-27",
-      "type": "etats_financiers_intermediaires",
-      "period": {
-        "type": "H1",
-        "year": 2022
-      }
-    },
-    {
       "title": "BOA CI: Rapport d'activités du 1er semestre 2022",
       "url": "https://www.brvm.org/sites/default/files/1er_semestre_final_-_boa_ci.pdf",
       "publishedAt": null,
@@ -241,22 +41,533 @@
       }
     },
     {
-      "title": "BOA CÔTE D'IVOIRE : Rapport d'activité 1er trimestre 2022",
-      "url": "https://www.brvm.org/sites/default/files/20220429_-_rapport_dactivite_-_1er_trimestre_2022_-_boa_ci.pdf",
-      "publishedAt": "2022-04-29",
+      "title": "Rapport d'activités du 1er trimestre 2017- BOA CI",
+      "url": "https://www.brvm.org/sites/default/files/20170512-_rapport_dactivites_du_1er_trimestre_2017-_boa_ci.pdf",
+      "publishedAt": null,
       "type": "rapport_activites_trimestriel",
       "period": {
         "type": "Q1",
-        "year": 2022
+        "year": 2017
       }
     },
     {
-      "title": "BOA CI : Rapport d'activité au 3ème trimestre 2021",
-      "url": "https://www.brvm.org/sites/default/files/20211102_-_rapport_dactivite_au_3eme_trimestre_2021_-_boa_ci.pdf",
-      "publishedAt": "2021-11-02",
+      "title": "Rapport d'activités - 1er semestre 2017 - BOA CI",
+      "url": "https://www.brvm.org/sites/default/files/20171002-rapport_d27activites_-_1er_semestre_2017_-_boa_ci.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2017
+      }
+    },
+    {
+      "title": "BOA CÔTE D'IVOIRE : Etats financiers 31 Décembre 2017",
+      "url": "https://www.brvm.org/sites/default/files/20180423-boa-ci_etats_financiers_31_decembre_2017.pdf",
+      "publishedAt": null,
+      "type": "etats_financiers_annuels",
+      "period": null
+    },
+    {
+      "title": "Rapport activité 1er semestre 2017 - BANK OF AFRICA CI",
+      "url": "https://www.brvm.org/sites/default/files/fiche_ci_0.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2017
+      }
+    },
+    {
+      "title": "BOA COTE D'IVOIRE : Rapport Annuel 2018",
+      "url": "https://www.brvm.org/sites/default/files/rapport_annuel_2018_boa_cote_divoire.pdf",
+      "publishedAt": null,
+      "type": "rapport_activites_annuel",
+      "period": null
+    },
+    {
+      "title": "Rapport d'activité au 3ème trimestre 2016 BOA-CI",
+      "url": "https://www.brvm.org/sites/default/files/rapport_dactivites_au_30_09_2016_boa-ci_0.pdf",
+      "publishedAt": null,
       "type": "rapport_activites_trimestriel",
       "period": {
         "type": "Q3",
+        "year": 2016
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2008 BANK OF AFRICA CI",
+      "url": "https://www.brvm.org/sites/default/files/20100602_-_ra_-_bank_of_africa_ci_-_exercice_2008.pdf",
+      "publishedAt": "2010-06-02",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2008
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2009 BANK OF AFRICA CI",
+      "url": "https://www.brvm.org/sites/default/files/20100719_-_ra_-_bank_of_africa_ci_-_exercice_2009.pdf",
+      "publishedAt": "2010-07-19",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - BANK OF AFRICA CI - Exercice 2009",
+      "url": "https://www.brvm.org/sites/default/files/20100924_-_efa_-_bank_of_africa_ci_-_exercice_2009.pdf",
+      "publishedAt": "2010-09-24",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2009
+      }
+    },
+    {
+      "title": "Rapport semestriel - BANK OF AFRICA CI - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20100924_-_rs_-_bank_of_africa_ci_-_exercice_2010.pdf",
+      "publishedAt": "2010-09-24",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - BANK OF AFRICA CI - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20110726_-_efa_-_bank_of_africa_ci_-_exercice_2010.pdf",
+      "publishedAt": "2011-07-26",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - BANK OF AFRICA CI - Exercice 2010",
+      "url": "https://www.brvm.org/sites/default/files/20110823_-_efa_-_bank_of_africa_ci_-_exercice_2010.pdf",
+      "publishedAt": "2011-08-23",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2010 BANK OF AFRICA CI",
+      "url": "https://www.brvm.org/sites/default/files/20111004_-_ra_-_bank_of_africa_ci_-_exercice_2010.pdf",
+      "publishedAt": "2011-10-04",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2010
+      }
+    },
+    {
+      "title": "Rapport semestriel - BANK OF AFRICA CI - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20111028_-_rs_-_bank_of_africa_ci_-_exercice_2011.pdf",
+      "publishedAt": "2011-10-28",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BANK OF AFRICA CI - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20120403_-_efp_-_bank_of_africa_ci_-_exercice_2011.pdf",
+      "publishedAt": "2012-04-03",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - BANK OF AFRICA CI - Exercice 2011",
+      "url": "https://www.brvm.org/sites/default/files/20120802_-_efa_-_bank_of_africa_ci_-_exercice_2011.pdf",
+      "publishedAt": "2012-08-02",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Rapport semestriel - BANK OF AFRICA CI - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20121031_-_rs_-_bank_of_africa_ci_-_exercice_2012.pdf",
+      "publishedAt": "2012-10-31",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Rapport troisième trimestre - SERVAIR ABIDJAN CI - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20121221_-_rt3_-_servair_abidjan_ci_-_exercice_2012.pdf",
+      "publishedAt": "2012-12-21",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BANK OF AFRICA CI - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20130403_-_efp_-_bank_of_africa_ci_-_exercice_2012.pdf",
+      "publishedAt": "2013-04-03",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Rapport premier trimestre - BANK OF AFRICA CI - Exercice 2013",
+      "url": "https://www.brvm.org/sites/default/files/20130515_-_rt1_-_bank_of_africa_ci_-_exercice_2013.pdf",
+      "publishedAt": "2013-05-15",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Etats financiers approuvés - BANK OF AFRICA CI - Exercice 2012",
+      "url": "https://www.brvm.org/sites/default/files/20130731_-_efa_-_bank_of_africa_ci_-_exercice_2012.pdf",
+      "publishedAt": "2013-07-31",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Rapport semestriel - BANK OF AFRICA CI - Exercice 2013",
+      "url": "https://www.brvm.org/sites/default/files/20130916_-_rs_-_bank_of_africa_ci_-_exercice_2013.pdf",
+      "publishedAt": "2013-09-16",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2012 BANK OF AFRICA CI",
+      "url": "https://www.brvm.org/sites/default/files/20130920_-_ra_-_bank_of_africa_ci_-_exercice_2012.pdf",
+      "publishedAt": "2013-09-20",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2012
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2011 BANK OF AFRICA CI",
+      "url": "https://www.brvm.org/sites/default/files/20130923_-_ra_-_bank_of_africa_ci_-_exercice_2011.pdf",
+      "publishedAt": "2013-09-23",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2011
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BANK OF AFRICA CI - Exercice 2013",
+      "url": "https://www.brvm.org/sites/default/files/20140326_-_efp_-_bank_of_africa_ci_-_exercice_2013.pdf",
+      "publishedAt": "2014-03-26",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Rapport premier trimestre - BANK OF AFRICA CI - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20140619_-_rt1_-_bank_of_africa_ci_-_exercice_2014.pdf",
+      "publishedAt": "2014-06-19",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2013 BANK OF AFRICA CI",
+      "url": "https://www.brvm.org/sites/default/files/20140825_-_ra_-_bank_of_africa_ci_-_exercice_2013.pdf",
+      "publishedAt": "2014-08-25",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2013
+      }
+    },
+    {
+      "title": "Rapport semestriel - BANK OF AFRICA CI - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20141021_-_rs_-_bank_of_africa_ci_-_exercice_2014.pdf",
+      "publishedAt": "2014-10-21",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport troisième trimestre - BANK OF AFRICA CI - Exercice 2014",
+      "url": "https://www.brvm.org/sites/default/files/20141215_-_rt3_-_bank_of_africa_ci_-_exercice_2014.pdf",
+      "publishedAt": "2014-12-15",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport annuel Exercice 2014 BANK OF AFRICA CI",
+      "url": "https://www.brvm.org/sites/default/files/20150616_-_ra_-_bank_of_africa_ci_-_exercice_2014.pdf",
+      "publishedAt": "2015-06-16",
+      "type": "rapport_activites_annuel",
+      "period": {
+        "type": "FY",
+        "year": 2014
+      }
+    },
+    {
+      "title": "Rapport semestriel - SERVAIR ABIDJAN CI - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20150929_-_rs_-_servair_abidjan_ci_-_exercice_2015.pdf",
+      "publishedAt": "2015-09-29",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Rapport semestriel - BANK OF AFRICA CI - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20151028_-_rs_-_bank_of_africa_ci_-_exercice_2015.pdf",
+      "publishedAt": "2015-10-28",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Etats financiers provisoires - BANK OF AFRICA CI - Exercice 2015",
+      "url": "https://www.brvm.org/sites/default/files/20160303_-_efp_-_bank_of_africa_ci_-_exercice_2015.pdf",
+      "publishedAt": "2016-03-03",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2015
+      }
+    },
+    {
+      "title": "Rapport premier trimestre - BANK OF AFRICA CI - Exercice 2016",
+      "url": "https://www.brvm.org/sites/default/files/20160430_-_rt1_-_bank_of_africa_ci_-_exercice_2016.pdf",
+      "publishedAt": "2016-04-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "FY",
+        "year": 2016
+      }
+    },
+    {
+      "title": "Rapport d'activités_3e trimestre 2017 - BOA CI",
+      "url": "https://www.brvm.org/sites/default/files/20171208_-_rapport_dactivites_3e_trimestre_2017_-_boa_ci.pdf",
+      "publishedAt": "2017-12-08",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2017
+      }
+    },
+    {
+      "title": "BOA CÔTE D'IVOIRE : Rapport d’activités du 1er trimestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20180430_-_boaci_-_rapport_dactivites_au_1er_trimestre_2018.pdf",
+      "publishedAt": "2018-04-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "BOA CI : Rapport d’activités du 1er semestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20181024_-_rapport_dactivites_au_1er_semestre_2018_-_boac.pdf",
+      "publishedAt": "2018-10-24",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "BOA CI : Attestation des Commissaires aux comptes du rapport d'activités du 1er semestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20181026_-_attestation_des_commissaires_aux_comptes_du_rapport_dactivites_du_1er_semestre_2018_-_boac.pdf",
+      "publishedAt": "2018-10-26",
+      "type": "rapport_audit",
+      "period": {
+        "type": "H1",
+        "year": 2018
+      }
+    },
+    {
+      "title": "BOA CI : Rapport d’activités du 3ème trimestre 2018",
+      "url": "https://www.brvm.org/sites/default/files/20181205_-_rapport_dactivites_du_3eme_trimestre_2018_-_boa_ci_0.pdf",
+      "publishedAt": "2018-12-05",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2018
+      }
+    },
+    {
+      "title": "BOA CÔTE D'IVOIRE : Etats financiers provisoires Exercice 2018",
+      "url": "https://www.brvm.org/sites/default/files/20190329_-_boaci_-_etats_financiers_2018_provisoires.pdf",
+      "publishedAt": "2019-03-29",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2018
+      }
+    },
+    {
+      "title": "BOA CÔTE D'IVOIRE : Rapport d’activités du 1er trimestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20190515_-_rapport_dactivites_du_1er_trimestre_2019_-_boac.pdf",
+      "publishedAt": "2019-05-15",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "BOA CÔTE D'IVOIRE : Etats financiers certifiés du 1er semestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20190930_-_etats_financiers_certifies_30_juin_2019_-_boa_ci.pdf",
+      "publishedAt": "2019-09-30",
+      "type": "etats_financiers_intermediaires",
+      "period": {
+        "type": "H1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "BOA CÔTE D'IVOIRE : Rapport d'activités du 1er semestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20190930_-_rapport_dactivite_30_juin_2019_-_boa_ci.pdf",
+      "publishedAt": "2019-09-30",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2019
+      }
+    },
+    {
+      "title": "BOA CÔTE D'IVOIRE : Attestation du 1er trimestre des Commissaires aux Comptes",
+      "url": "https://www.brvm.org/sites/default/files/20190930_-_rapport_des_commissaires_aux_comptes_30_juin_2019_-_boa_ci.pdf",
+      "publishedAt": "2019-09-30",
+      "type": "rapport_audit",
+      "period": null
+    },
+    {
+      "title": "BOA CÔTE D'IVOIRE : Rapport d'activités du 3e trimestre 2019",
+      "url": "https://www.brvm.org/sites/default/files/20191113_-_rapport_dactivites_au_3eme_trimestre_2019_-_boa_ci.pdf",
+      "publishedAt": "2019-11-13",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2019
+      }
+    },
+    {
+      "title": "BANK OF AFRICA CÔTE D'IVOIRE : Etats financiers exercice 2019",
+      "url": "https://www.brvm.org/sites/default/files/20200423_-_etats_financiers_exercice_2019_-_boa_ci.pdf",
+      "publishedAt": "2020-04-23",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "BANK OF AFRICA CI : Etats financiers exercice 2019 (annule et remplace celui du 23 avril 2020)",
+      "url": "https://www.brvm.org/sites/default/files/20200424_-_etats_financiers_exercice_2019_-_bank_of_africa_ci.pdf",
+      "publishedAt": "2020-04-24",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2019
+      }
+    },
+    {
+      "title": "BANK OF AFRICA CI : Rapport d'activité du 1er trimestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20200429_-_rapport_dactivite_du_1er_trimestre_2020_-_bank_of_africa_ci.pdf",
+      "publishedAt": "2020-04-29",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "BANK OF AFRICA CI : Etats financiers certifiés au 1er semestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20201014_-_etats_financiers_certifies_1er_semestre_2020_-_boa_ci.pdf",
+      "publishedAt": "2020-10-14",
+      "type": "etats_financiers_intermediaires",
+      "period": {
+        "type": "H1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "BANK OF AFRICA CI : Rapport d'activités du 1er semestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20201014_-_rapport_dactivite_1er_semestre_2020_-_boa_ci.pdf",
+      "publishedAt": "2020-10-14",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2020
+      }
+    },
+    {
+      "title": "BOA COTE D'IVOIRE : Rapport d'activités au 3ème trimestre 2020",
+      "url": "https://www.brvm.org/sites/default/files/20201027_-_rapport_dactivites_du_3eme_trimestre_2020_-_boa_cote_divoire.pdf",
+      "publishedAt": "2020-10-27",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2020
+      }
+    },
+    {
+      "title": "BOA CÔTE D'IVOIRE : Etats Financiers - Exercice 2020",
+      "url": "https://www.brvm.org/sites/default/files/20210412_-_etats_financiers_-_exercice_2020_-_boa_ci.pdf",
+      "publishedAt": "2021-04-12",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2020
+      }
+    },
+    {
+      "title": "BOA CÔTE D'IVOIRE : Rapport d'activité au 1er trimestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20210426_-_rapport_dactivite_au_1er_trimestre_2021_-_boa_ci.pdf",
+      "publishedAt": "2021-04-26",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2021
+      }
+    },
+    {
+      "title": "BOA CÔTE D'IVOIRE : Rapport d'activité du 1er semestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20211005_-_rapport_dactivites_1er_semestre_-_boa_ci.pdf",
+      "publishedAt": "2021-10-05",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
         "year": 2021
       }
     },
@@ -281,534 +592,223 @@
       }
     },
     {
-      "title": "BOA CÔTE D'IVOIRE : Rapport d'activité du 1er semestre 2021",
-      "url": "https://www.brvm.org/sites/default/files/20211005_-_rapport_dactivites_1er_semestre_-_boa_ci.pdf",
-      "publishedAt": "2021-10-05",
-      "type": "rapport_activites_semestriel",
+      "title": "BOA CI : Rapport d'activité au 3ème trimestre 2021",
+      "url": "https://www.brvm.org/sites/default/files/20211102_-_rapport_dactivite_au_3eme_trimestre_2021_-_boa_ci.pdf",
+      "publishedAt": "2021-11-02",
+      "type": "rapport_activites_trimestriel",
       "period": {
-        "type": "H1",
+        "type": "Q3",
         "year": 2021
       }
     },
     {
-      "title": "BOA CÔTE D'IVOIRE : Rapport d'activité au 1er trimestre 2021",
-      "url": "https://www.brvm.org/sites/default/files/20210426_-_rapport_dactivite_au_1er_trimestre_2021_-_boa_ci.pdf",
-      "publishedAt": "2021-04-26",
+      "title": "BOA CÔTE D'IVOIRE : Rapport d'activité 1er trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20220429_-_rapport_dactivite_-_1er_trimestre_2022_-_boa_ci.pdf",
+      "publishedAt": "2022-04-29",
       "type": "rapport_activites_trimestriel",
       "period": {
         "type": "Q1",
-        "year": 2021
+        "year": 2022
       }
     },
     {
-      "title": "BOA CÔTE D'IVOIRE : Etats Financiers - Exercice 2020",
-      "url": "https://www.brvm.org/sites/default/files/20210412_-_etats_financiers_-_exercice_2020_-_boa_ci.pdf",
-      "publishedAt": "2021-04-12",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2020
-      }
-    },
-    {
-      "title": "BOA COTE D'IVOIRE : Rapport d'activités au 3ème trimestre 2020",
-      "url": "https://www.brvm.org/sites/default/files/20201027_-_rapport_dactivites_du_3eme_trimestre_2020_-_boa_cote_divoire.pdf",
-      "publishedAt": "2020-10-27",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2020
-      }
-    },
-    {
-      "title": "BANK OF AFRICA CI : Rapport d'activités du 1er semestre 2020",
-      "url": "https://www.brvm.org/sites/default/files/20201014_-_rapport_dactivite_1er_semestre_2020_-_boa_ci.pdf",
-      "publishedAt": "2020-10-14",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2020
-      }
-    },
-    {
-      "title": "BANK OF AFRICA CI : Etats financiers certifiés au 1er semestre 2020",
-      "url": "https://www.brvm.org/sites/default/files/20201014_-_etats_financiers_certifies_1er_semestre_2020_-_boa_ci.pdf",
-      "publishedAt": "2020-10-14",
+      "title": "BOA CÔTE D'IVOIRE : Etats financiers du 1er semestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221027_-_etats_financiers_-_1er_semestre_2022_-_boa_ci.pdf",
+      "publishedAt": "2022-10-27",
       "type": "etats_financiers_intermediaires",
       "period": {
         "type": "H1",
-        "year": 2020
+        "year": 2022
       }
     },
     {
-      "title": "BANK OF AFRICA CI : Rapport d'activité du 1er trimestre 2020",
-      "url": "https://www.brvm.org/sites/default/files/20200429_-_rapport_dactivite_du_1er_trimestre_2020_-_bank_of_africa_ci.pdf",
-      "publishedAt": "2020-04-29",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2020
-      }
-    },
-    {
-      "title": "BANK OF AFRICA CI : Etats financiers exercice 2019 (annule et remplace celui du 23 avril 2020)",
-      "url": "https://www.brvm.org/sites/default/files/20200424_-_etats_financiers_exercice_2019_-_bank_of_africa_ci.pdf",
-      "publishedAt": "2020-04-24",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2019
-      }
-    },
-    {
-      "title": "BANK OF AFRICA CÔTE D'IVOIRE : Etats financiers exercice 2019",
-      "url": "https://www.brvm.org/sites/default/files/20200423_-_etats_financiers_exercice_2019_-_boa_ci.pdf",
-      "publishedAt": "2020-04-23",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2019
-      }
-    },
-    {
-      "title": "BOA CÔTE D'IVOIRE : Rapport d'activités du 3e trimestre 2019",
-      "url": "https://www.brvm.org/sites/default/files/20191113_-_rapport_dactivites_au_3eme_trimestre_2019_-_boa_ci.pdf",
-      "publishedAt": "2019-11-13",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2019
-      }
-    },
-    {
-      "title": "BOA CÔTE D'IVOIRE : Rapport d'activités du 1er semestre 2019",
-      "url": "https://www.brvm.org/sites/default/files/20190930_-_rapport_dactivite_30_juin_2019_-_boa_ci.pdf",
-      "publishedAt": "2019-09-30",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2019
-      }
-    },
-    {
-      "title": "BOA CÔTE D'IVOIRE : Attestation du 1er trimestre des Commissaires aux Comptes",
-      "url": "https://www.brvm.org/sites/default/files/20190930_-_rapport_des_commissaires_aux_comptes_30_juin_2019_-_boa_ci.pdf",
-      "publishedAt": "2019-09-30",
-      "type": "rapport_audit",
-      "period": null
-    },
-    {
-      "title": "BOA CÔTE D'IVOIRE : Etats financiers certifiés du 1er semestre 2019",
-      "url": "https://www.brvm.org/sites/default/files/20190930_-_etats_financiers_certifies_30_juin_2019_-_boa_ci.pdf",
-      "publishedAt": "2019-09-30",
+      "title": "BOA CÔTE D'IVOIRE : Etats financiers certifiés du 1er semestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221027_-_etats_financiers_certifies_-_1er_semestre_2022_-_boa_ci_0.pdf",
+      "publishedAt": "2022-10-27",
       "type": "etats_financiers_intermediaires",
       "period": {
         "type": "H1",
-        "year": 2019
+        "year": 2022
       }
     },
     {
-      "title": "BOA COTE D'IVOIRE : Rapport Annuel 2018",
-      "url": "https://www.brvm.org/sites/default/files/rapport_annuel_2018_boa_cote_divoire.pdf",
-      "publishedAt": null,
-      "type": "rapport_activites_annuel",
-      "period": null
-    },
-    {
-      "title": "BOA CÔTE D'IVOIRE : Rapport d’activités du 1er trimestre 2019",
-      "url": "https://www.brvm.org/sites/default/files/20190515_-_rapport_dactivites_du_1er_trimestre_2019_-_boac.pdf",
-      "publishedAt": "2019-05-15",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2019
-      }
-    },
-    {
-      "title": "BOA CÔTE D'IVOIRE : Etats financiers provisoires Exercice 2018",
-      "url": "https://www.brvm.org/sites/default/files/20190329_-_boaci_-_etats_financiers_2018_provisoires.pdf",
-      "publishedAt": "2019-03-29",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2018
-      }
-    },
-    {
-      "title": "BOA CI : Rapport d’activités du 3ème trimestre 2018",
-      "url": "https://www.brvm.org/sites/default/files/20181205_-_rapport_dactivites_du_3eme_trimestre_2018_-_boa_ci_0.pdf",
-      "publishedAt": "2018-12-05",
+      "title": "BOA CÔTE D'IVOIRE : Rapport d'activité du 3ème trimestre 2022",
+      "url": "https://www.brvm.org/sites/default/files/20221107_-_rapport_dactivite_-_3eme_trimestre_2022_-_boa_ci.pdf",
+      "publishedAt": "2022-11-07",
       "type": "rapport_activites_trimestriel",
       "period": {
         "type": "Q3",
-        "year": 2018
+        "year": 2022
       }
     },
     {
-      "title": "BOA CI : Attestation des Commissaires aux comptes du rapport d'activités du 1er semestre 2018",
-      "url": "https://www.brvm.org/sites/default/files/20181026_-_attestation_des_commissaires_aux_comptes_du_rapport_dactivites_du_1er_semestre_2018_-_boac.pdf",
-      "publishedAt": "2018-10-26",
+      "title": "BOA CI : Etats financiers exercice 2022",
+      "url": "https://www.brvm.org/sites/default/files/20230405_-_etats_financiers_exercice_2022_-_boa_ci.pdf",
+      "publishedAt": "2023-04-05",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2022
+      }
+    },
+    {
+      "title": "BOA CÔTE D'IVOIRE : Rapport d'activité du 1er trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20230427_-_rapport_dactivite_-_1er_trimestre_2023_-_boa_ci.pdf",
+      "publishedAt": "2023-04-27",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2023
+      }
+    },
+    {
+      "title": "BOA CÔTE D'IVOIRE : Rapport d'activités du 1er Semestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20231010_-_rapport_dactivites_-_1er_semestre_2023_-_boa_ci.pdf",
+      "publishedAt": "2023-10-10",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2023
+      }
+    },
+    {
+      "title": "BANK OF AFRICA CI : Rapport d'activités - 3ème trimestre 2023",
+      "url": "https://www.brvm.org/sites/default/files/20231030_-_rapport_dactivites_-_3eme_trimestre_2023_-_boa_ci.pdf",
+      "publishedAt": "2023-10-30",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2023
+      }
+    },
+    {
+      "title": "BOA CÔTE D'IVOIRE : Etats financiers - Exercice 2023",
+      "url": "https://www.brvm.org/sites/default/files/20240314_-_etats_financiers_-_exercice_2023_-_boa_ci.pdf",
+      "publishedAt": "2024-03-14",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2023
+      }
+    },
+    {
+      "title": "BOA CI : Rapport d'activités du 1er trimestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20240514_-_rapport_dactivites_-_1er_trimestre_2024_-_boa_ci.pdf",
+      "publishedAt": "2024-05-14",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "BOA CÔTE D'IVOIRE : Rapport d'activités - 1er semestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20241016_-_rapport_dactivites_-_1er_semestre_2024_-_boa_ci.pdf",
+      "publishedAt": "2024-10-16",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2024
+      }
+    },
+    {
+      "title": "BOA CI : Rapport d'activités - 3ème trimestre 2024",
+      "url": "https://www.brvm.org/sites/default/files/20241120_-_rapport_dactivites_-_3eme_trimestre_2024_-_boa_ci.pdf",
+      "publishedAt": "2024-11-20",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2024
+      }
+    },
+    {
+      "title": "BOA CÔTE D'IVOIRE : Etats financiers - Exercice 2024",
+      "url": "https://www.brvm.org/sites/default/files/20250402_-_etats_financiers_-_exercice_2024_-_boa_ci.pdf",
+      "publishedAt": "2025-04-02",
+      "type": "etats_financiers_annuels",
+      "period": {
+        "type": "FY",
+        "year": 2024
+      }
+    },
+    {
+      "title": "BOA CÔTE D'IVOIRE : Rapport d'activités du 1er trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20250516_-_rapport_dactivites_-_1er_trimestre_2025_-_boa_ci.pdf",
+      "publishedAt": "2025-05-16",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "BOA CÔTE D'IVOIRE : Rapport d'activités - 1er semestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20251106_-_rapport_dactivites_-_1er_semestre_2025_-_boa_ci.pdf",
+      "publishedAt": "2025-11-06",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2025
+      }
+    },
+    {
+      "title": "BOA CI : Rapport d'activités - 3ème trimestre 2025",
+      "url": "https://www.brvm.org/sites/default/files/20251201_-_rapport_dactivites_-_3eme_trimestre_2025_-_boa_ci.pdf",
+      "publishedAt": "2025-12-01",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q3",
+        "year": 2025
+      }
+    },
+    {
+      "title": "BOA CI : Rapport d'activités - 1er trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20260601_-_rapport_dactivites_-_1er_trimestre_2026_-_boa_ci.pdf",
+      "publishedAt": "2026-06-01",
+      "type": "rapport_activites_trimestriel",
+      "period": {
+        "type": "Q1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "BOA CI : Rapport des Commissaires Aux Comptes et Etats Financiers annuels - Exercice 2025",
+      "url": "https://www.brvm.org/sites/default/files/20260612_-_rapport_des_commissaires_aux_comptes_et_etats_financiers_annuels_-_exercice_2025_-_boa_ci.pdf",
+      "publishedAt": "2026-06-12",
+      "type": "rapport_audit",
+      "period": {
+        "type": "FY",
+        "year": 2025
+      }
+    },
+    {
+      "title": "BOA CI : Rapport d'activités - 1er semestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20261001_-_rapport_dactivites_-_1er_semestre_2026_-_boa_ci.pdf",
+      "publishedAt": "2026-10-01",
+      "type": "rapport_activites_semestriel",
+      "period": {
+        "type": "H1",
+        "year": 2026
+      }
+    },
+    {
+      "title": "BOA CI : Rapport d’examen limité des états financiers - 1er semestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20261001_-_rapport_dexamen_limite_des_etats_financiers_-_1er_semestre_2026_-_boa_ci.pdf",
+      "publishedAt": "2026-10-01",
       "type": "rapport_audit",
       "period": {
         "type": "H1",
-        "year": 2018
+        "year": 2026
       }
     },
     {
-      "title": "BOA CI : Rapport d’activités du 1er semestre 2018",
-      "url": "https://www.brvm.org/sites/default/files/20181024_-_rapport_dactivites_au_1er_semestre_2018_-_boac.pdf",
-      "publishedAt": "2018-10-24",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2018
-      }
-    },
-    {
-      "title": "BOA CÔTE D'IVOIRE : Rapport d’activités du 1er trimestre 2018",
-      "url": "https://www.brvm.org/sites/default/files/20180430_-_boaci_-_rapport_dactivites_au_1er_trimestre_2018.pdf",
-      "publishedAt": "2018-04-30",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2018
-      }
-    },
-    {
-      "title": "BOA CÔTE D'IVOIRE : Etats financiers 31 Décembre 2017",
-      "url": "https://www.brvm.org/sites/default/files/20180423-boa-ci_etats_financiers_31_decembre_2017.pdf",
-      "publishedAt": null,
-      "type": "etats_financiers_annuels",
-      "period": null
-    },
-    {
-      "title": "Rapport d'activités_3e trimestre 2017 - BOA CI",
-      "url": "https://www.brvm.org/sites/default/files/20171208_-_rapport_dactivites_3e_trimestre_2017_-_boa_ci.pdf",
-      "publishedAt": "2017-12-08",
+      "title": "BOA CI : Rapport d'activités - 3e trimestre 2026",
+      "url": "https://www.brvm.org/sites/default/files/20261102_-_rapport_dactivites_-_3e_trimestre_2026_-_boa_ci.pdf",
+      "publishedAt": "2026-11-02",
       "type": "rapport_activites_trimestriel",
       "period": {
         "type": "Q3",
-        "year": 2017
-      }
-    },
-    {
-      "title": "Rapport activité 1er semestre 2017 - BANK OF AFRICA CI",
-      "url": "https://www.brvm.org/sites/default/files/fiche_ci_0.pdf",
-      "publishedAt": null,
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2017
-      }
-    },
-    {
-      "title": "Rapport d'activités - 1er semestre 2017 - BOA CI",
-      "url": "https://www.brvm.org/sites/default/files/20171002-rapport_d27activites_-_1er_semestre_2017_-_boa_ci.pdf",
-      "publishedAt": null,
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "H1",
-        "year": 2017
-      }
-    },
-    {
-      "title": "Rapport d'activités du 1er trimestre 2017- BOA CI",
-      "url": "https://www.brvm.org/sites/default/files/20170512-_rapport_dactivites_du_1er_trimestre_2017-_boa_ci.pdf",
-      "publishedAt": null,
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q1",
-        "year": 2017
-      }
-    },
-    {
-      "title": "Rapport d'activité au 3ème trimestre 2016 BOA-CI",
-      "url": "https://www.brvm.org/sites/default/files/rapport_dactivites_au_30_09_2016_boa-ci_0.pdf",
-      "publishedAt": null,
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "Q3",
-        "year": 2016
-      }
-    },
-    {
-      "title": "Rapport premier trimestre - BANK OF AFRICA CI - Exercice 2016",
-      "url": "https://www.brvm.org/sites/default/files/20160430_-_rt1_-_bank_of_africa_ci_-_exercice_2016.pdf",
-      "publishedAt": "2016-04-30",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2016
-      }
-    },
-    {
-      "title": "Etats financiers provisoires - BANK OF AFRICA CI - Exercice 2015",
-      "url": "https://www.brvm.org/sites/default/files/20160303_-_efp_-_bank_of_africa_ci_-_exercice_2015.pdf",
-      "publishedAt": "2016-03-03",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2015
-      }
-    },
-    {
-      "title": "Rapport semestriel - BANK OF AFRICA CI - Exercice 2015",
-      "url": "https://www.brvm.org/sites/default/files/20151028_-_rs_-_bank_of_africa_ci_-_exercice_2015.pdf",
-      "publishedAt": "2015-10-28",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2015
-      }
-    },
-    {
-      "title": "Rapport semestriel - SERVAIR ABIDJAN CI - Exercice 2015",
-      "url": "https://www.brvm.org/sites/default/files/20150929_-_rs_-_servair_abidjan_ci_-_exercice_2015.pdf",
-      "publishedAt": "2015-09-29",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2015
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2014 BANK OF AFRICA CI",
-      "url": "https://www.brvm.org/sites/default/files/20150616_-_ra_-_bank_of_africa_ci_-_exercice_2014.pdf",
-      "publishedAt": "2015-06-16",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2014
-      }
-    },
-    {
-      "title": "Rapport troisième trimestre - BANK OF AFRICA CI - Exercice 2014",
-      "url": "https://www.brvm.org/sites/default/files/20141215_-_rt3_-_bank_of_africa_ci_-_exercice_2014.pdf",
-      "publishedAt": "2014-12-15",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2014
-      }
-    },
-    {
-      "title": "Rapport semestriel - BANK OF AFRICA CI - Exercice 2014",
-      "url": "https://www.brvm.org/sites/default/files/20141021_-_rs_-_bank_of_africa_ci_-_exercice_2014.pdf",
-      "publishedAt": "2014-10-21",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2014
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2013 BANK OF AFRICA CI",
-      "url": "https://www.brvm.org/sites/default/files/20140825_-_ra_-_bank_of_africa_ci_-_exercice_2013.pdf",
-      "publishedAt": "2014-08-25",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2013
-      }
-    },
-    {
-      "title": "Rapport premier trimestre - BANK OF AFRICA CI - Exercice 2014",
-      "url": "https://www.brvm.org/sites/default/files/20140619_-_rt1_-_bank_of_africa_ci_-_exercice_2014.pdf",
-      "publishedAt": "2014-06-19",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2014
-      }
-    },
-    {
-      "title": "Etats financiers provisoires - BANK OF AFRICA CI - Exercice 2013",
-      "url": "https://www.brvm.org/sites/default/files/20140326_-_efp_-_bank_of_africa_ci_-_exercice_2013.pdf",
-      "publishedAt": "2014-03-26",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2013
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2011 BANK OF AFRICA CI",
-      "url": "https://www.brvm.org/sites/default/files/20130923_-_ra_-_bank_of_africa_ci_-_exercice_2011.pdf",
-      "publishedAt": "2013-09-23",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2011
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2012 BANK OF AFRICA CI",
-      "url": "https://www.brvm.org/sites/default/files/20130920_-_ra_-_bank_of_africa_ci_-_exercice_2012.pdf",
-      "publishedAt": "2013-09-20",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2012
-      }
-    },
-    {
-      "title": "Rapport semestriel - BANK OF AFRICA CI - Exercice 2013",
-      "url": "https://www.brvm.org/sites/default/files/20130916_-_rs_-_bank_of_africa_ci_-_exercice_2013.pdf",
-      "publishedAt": "2013-09-16",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2013
-      }
-    },
-    {
-      "title": "Etats financiers approuvés - BANK OF AFRICA CI - Exercice 2012",
-      "url": "https://www.brvm.org/sites/default/files/20130731_-_efa_-_bank_of_africa_ci_-_exercice_2012.pdf",
-      "publishedAt": "2013-07-31",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2012
-      }
-    },
-    {
-      "title": "Rapport premier trimestre - BANK OF AFRICA CI - Exercice 2013",
-      "url": "https://www.brvm.org/sites/default/files/20130515_-_rt1_-_bank_of_africa_ci_-_exercice_2013.pdf",
-      "publishedAt": "2013-05-15",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2013
-      }
-    },
-    {
-      "title": "Etats financiers provisoires - BANK OF AFRICA CI - Exercice 2012",
-      "url": "https://www.brvm.org/sites/default/files/20130403_-_efp_-_bank_of_africa_ci_-_exercice_2012.pdf",
-      "publishedAt": "2013-04-03",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2012
-      }
-    },
-    {
-      "title": "Rapport troisième trimestre - SERVAIR ABIDJAN CI - Exercice 2012",
-      "url": "https://www.brvm.org/sites/default/files/20121221_-_rt3_-_servair_abidjan_ci_-_exercice_2012.pdf",
-      "publishedAt": "2012-12-21",
-      "type": "rapport_activites_trimestriel",
-      "period": {
-        "type": "FY",
-        "year": 2012
-      }
-    },
-    {
-      "title": "Rapport semestriel - BANK OF AFRICA CI - Exercice 2012",
-      "url": "https://www.brvm.org/sites/default/files/20121031_-_rs_-_bank_of_africa_ci_-_exercice_2012.pdf",
-      "publishedAt": "2012-10-31",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2012
-      }
-    },
-    {
-      "title": "Etats financiers approuvés - BANK OF AFRICA CI - Exercice 2011",
-      "url": "https://www.brvm.org/sites/default/files/20120802_-_efa_-_bank_of_africa_ci_-_exercice_2011.pdf",
-      "publishedAt": "2012-08-02",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2011
-      }
-    },
-    {
-      "title": "Etats financiers provisoires - BANK OF AFRICA CI - Exercice 2011",
-      "url": "https://www.brvm.org/sites/default/files/20120403_-_efp_-_bank_of_africa_ci_-_exercice_2011.pdf",
-      "publishedAt": "2012-04-03",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2011
-      }
-    },
-    {
-      "title": "Rapport semestriel - BANK OF AFRICA CI - Exercice 2011",
-      "url": "https://www.brvm.org/sites/default/files/20111028_-_rs_-_bank_of_africa_ci_-_exercice_2011.pdf",
-      "publishedAt": "2011-10-28",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2011
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2010 BANK OF AFRICA CI",
-      "url": "https://www.brvm.org/sites/default/files/20111004_-_ra_-_bank_of_africa_ci_-_exercice_2010.pdf",
-      "publishedAt": "2011-10-04",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2010
-      }
-    },
-    {
-      "title": "Etats financiers approuvés - BANK OF AFRICA CI - Exercice 2010",
-      "url": "https://www.brvm.org/sites/default/files/20110823_-_efa_-_bank_of_africa_ci_-_exercice_2010.pdf",
-      "publishedAt": "2011-08-23",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2010
-      }
-    },
-    {
-      "title": "Etats financiers approuvés - BANK OF AFRICA CI - Exercice 2010",
-      "url": "https://www.brvm.org/sites/default/files/20110726_-_efa_-_bank_of_africa_ci_-_exercice_2010.pdf",
-      "publishedAt": "2011-07-26",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2010
-      }
-    },
-    {
-      "title": "Rapport semestriel - BANK OF AFRICA CI - Exercice 2010",
-      "url": "https://www.brvm.org/sites/default/files/20100924_-_rs_-_bank_of_africa_ci_-_exercice_2010.pdf",
-      "publishedAt": "2010-09-24",
-      "type": "rapport_activites_semestriel",
-      "period": {
-        "type": "FY",
-        "year": 2010
-      }
-    },
-    {
-      "title": "Etats financiers approuvés - BANK OF AFRICA CI - Exercice 2009",
-      "url": "https://www.brvm.org/sites/default/files/20100924_-_efa_-_bank_of_africa_ci_-_exercice_2009.pdf",
-      "publishedAt": "2010-09-24",
-      "type": "etats_financiers_annuels",
-      "period": {
-        "type": "FY",
-        "year": 2009
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2009 BANK OF AFRICA CI",
-      "url": "https://www.brvm.org/sites/default/files/20100719_-_ra_-_bank_of_africa_ci_-_exercice_2009.pdf",
-      "publishedAt": "2010-07-19",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2009
-      }
-    },
-    {
-      "title": "Rapport annuel Exercice 2008 BANK OF AFRICA CI",
-      "url": "https://www.brvm.org/sites/default/files/20100602_-_ra_-_bank_of_africa_ci_-_exercice_2008.pdf",
-      "publishedAt": "2010-06-02",
-      "type": "rapport_activites_annuel",
-      "period": {
-        "type": "FY",
-        "year": 2008
+        "year": 2026
       }
     }
   ]
