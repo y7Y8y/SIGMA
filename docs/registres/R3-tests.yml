@@ -178,3 +178,39 @@
   what: "P/E indicatif dans le dataset (pipeline/build_dataset.py + engines indicativePer) : dernier cours officiel ÷ BPA publié ajusté des fractionnements — SNTS 4000/342 = 11,7× (BPA 3420 ÷10 : sans ajustement le P/E serait faux d'un facteur 10) ; CIEC 19,3× ; ETIT 4,9× ; ORAC 22,9× ; SGBC et les 44 autres : non évalué avec raison (BPA non extrait ou cours non acquis), jamais deviné. Garde engines : entrées nulles, non finies ou non positives → null (2 tests vitest)."
   how: "python3 pipeline/build_dataset.py (48/49 émetteurs avec cours officiels, 5 P/E indicatifs) ; npx vitest run engines (57/57) ; blocs « P/E indicatif » affichés avec marqueur dérivé et raisonnement, pas une recommandation."
   status: executed-passed
+
+- id: TEST-GEO-014
+  requirement: REQ-DATA-001
+  what: "Backfill BOAS FY2023/FY2024 (4 pages enti\u00e8rement scann\u00e9es, OCR RapidOCR) \u2014 8/8 + 8/8 confiance \u00ab high \u00bb, crosscheck 16/16 concordances. Quatre bugs racine du moteur corrig\u00e9s : (a) artefact OCR \u00ab 1905 \u00bb (= l'imp\u00f4t 2023 imprim\u00e9 seul sur une ligne) passait YEAR_TOKEN (19xx) et empoisonnait detect_years par nearest \u2014 filtre de plausibilit\u00e9 1980\u20132099 dans year_words_of ; (b) patterns d'equity exigeant \\s+ \u00e9chouaient sur les libell\u00e9s OCR coll\u00e9s \u2014 \\s* ; (c) montant orphelin devenu libell\u00e9 d'une ligne de nombres r\u00e9cup\u00e9r\u00e9 (label_words num\u00e9riques purs) ; (d) libell\u00e9 contenant un nombre additionnel (\u00ab Impotssurlesbenefices 1905 \u00bb) \u2014 label_nums ajout\u00e9s si la ligne porte moins de 2 nombres."
+  how: "pipeline/geometry.py --company BOAS sur originals/BOAS-FY202{3,4}-FR.pdf ; r\u00e9gression 16/16 z\u00e9ro diff ; crosscheck-BOAS.md. V\u00e9rification humaine contre le PDF requise (P5) \u2014 r\u00e9serve agent_extracted non lev\u00e9e."
+  status: executed-passed
+
+- id: TEST-GEO-015
+  requirement: REQ-DATA-001
+  what: "Backfill ORAC FY2023/FY2024 (\u00e9tats consolid\u00e9s IFRS en milliards) \u2014 8/11 + 9/11, crosscheck 17 concordances / 0 \u00e9cart. Moteur \u00e9tendu : imp\u00f4t ancr\u00e9 sur \u00ab imp\u00f4ts sur le r\u00e9sultat \u00bb / \u00ab imp\u00f4t sur les soci\u00e9t\u00e9s \u00bb avec exclusion des flux \u00ab d\u00e9caiss\u00e9s \u00bb, signe -1 normalis\u00e9 ; \u00ab Total Actif \u00bb FY2023 reconnu ; nouvelle garde m\u00e9tier : BPA imprim\u00e9 \u00ab 0,0 \u00bb sur une page en milliards = arrondi d'affichage (ORAC FY2024) \u2192 non \u00e9valu\u00e9, jamais une valeur par action nulle ; equity_total FY2023 non imprim\u00e9 (seuls sous-totaux part du groupe 627 178 et minoritaires 96 782) \u2192 non \u00e9valu\u00e9 l\u00e9gitime, jamais reconstruit."
+  how: "pipeline/geometry.py --company ORAC sur originals/ORAC-FY202{3,4}-FR.pdf ; r\u00e9gression 16/16 z\u00e9ro diff ; crosscheck-ORAC.md."
+  status: executed-passed
+
+- id: TEST-GEO-016
+  requirement: REQ-DATA-001
+  what: "Backfill SDSC FY2023/FY2024 (Africa Global Logistics, synth\u00e8se 1 page \u00e0 tableaux juxtapos\u00e9s interp\u00e9n\u00e9tr\u00e9s : compte de r\u00e9sultats | tr\u00e9sorerie c\u00f4te \u00e0 c\u00f4te, actif | passif c\u00f4te \u00e0 c\u00f4te) \u2014 les lignes fusionnaient les libell\u00e9s d'un tableau avec les nombres de l'autre (valeurs fausses -5 008 048 / 10 044 129 / 5 314 278 \u00e9limin\u00e9es). Moteur \u00e9tendu : zonage demi-plan page_half left/right sur ConceptSpec + page_width sur PageGeometry + fusion bidirectionnelle des lignes voisines (\u00b112 px, filtre demi-plan sur les nombres r\u00e9cup\u00e9r\u00e9s). R\u00e9sultats : FY2023 6/7 (operating 547 366, net 17 138 527, equity 61 034 257), FY2024 6/7 (equity 77 095 183), FY2025 re-extrait 7/7 ; share_capital FY2023/FY2024 non \u00e9valu\u00e9 (libell\u00e9 absent de la synth\u00e8se). Zones v\u00e9rifi\u00e9es visuellement par lecture d'image."
+  how: "pipeline/geometry.py --company SDSC sur originals/SDSC-FY202{3,4}-FR.pdf ; r\u00e9gression 16/16 z\u00e9ro diff ; crosscheck-SDSC.md (8 concordances dont arrondis, 4 \u00e9carts document\u00e9s)."
+  status: executed-passed
+
+- id: TEST-GEO-017
+  requirement: REQ-DATA-001
+  what: "Backfill STBC FY2023/FY2024 \u2014 8/8 puis 7/8 (dps absent FY2024, non \u00e9valu\u00e9). \u00c9carts 2024 vs comparatifs du FY2025 (0,5\u20131,5 %, ex. r\u00e9sultat d'exploitation 55 005 589 361 imprim\u00e9 FY2024) valid\u00e9s fid\u00e8les par lecture image du PDF : retraitement par l'\u00e9metteur dans le document FY2025, valeurs fid\u00e8les conserv\u00e9es, \u00e0 trancher en P5."
+  how: "pipeline/geometry.py --company STBC sur originals/STBC-FY202{3,4}-FR.pdf ; lecture image des zones ; crosscheck-STBC.md."
+  status: executed-passed
+
+- id: TEST-GEO-018
+  requirement: REQ-DATA-001
+  what: "Backfill BICB FY2024 (\u00ab publication BIIC \u00bb 4 pages scann\u00e9es : ACTIF/PASSIF/HORS BILAN/COMPTE DE R\u00c9SULTAT, colonnes 2023|2024 invers\u00e9es) \u2014 9/10, confiance \u00ab high \u00bb partout (PNB 45 207, PBT 32 739, imp\u00f4t -2 398, net 30 341, total bilan 1 520 447, capitaux propres 125 910, capital 82 514) ; BPA non \u00e9valu\u00e9 (absent du document, jamais d\u00e9riv\u00e9). Specs BICB r\u00e9\u00e9crites : ancres souples ^(?:\\d{1,2}\\s+)?\u2026$ (pr\u00e9fixe num\u00e9rique optionnel, ni suffixe d'exercice ni \u00ab par action \u00bb), \\s* contre libell\u00e9s OCR coll\u00e9s, min_cx=450 restaur\u00e9 (colonne \u00ab montants bruts \u00bb exclue), equity = total des capitaux propres / capitaux propres et ressources assimil\u00e9es. Normalisation m\u00e9tier : sign=-1 devient -abs() \u2014 une charge est toujours n\u00e9gative, on n'inverse jamais une valeur d\u00e9j\u00e0 n\u00e9gative (BICB imprime 2 398 positif en FY2024 et (5 209) en FY2025)."
+  how: "pipeline/geometry.py --company BICB sur originals/BICB-FY2024-FR.pdf ; r\u00e9gression 16/16 z\u00e9ro diff ; crosscheck-BICB.md."
+  status: executed-passed
+
+- id: TEST-XDOC-002
+  requirement: REQ-DATA-001
+  what: "Recoupement inter-documents \u00e9tendu aux 10 \u00e9metteurs backfill\u00e9s, avec statut \u00ab rounded \u00bb (concordance \u00e0 l'arrondi d'impression pr\u00e8s : ORAC 1 016,5 vs 1 016,532) pour \u00e9liminer le bruit des pr\u00e9cisions d'impression diff\u00e9rentes. \u00c9carts inter-documents document\u00e9s, jamais corrig\u00e9s ni arbitr\u00e9s : NSBC 2024 (equity 215 330 vs 211 371, total 2 514 388 vs 2 510 429 \u2014 m\u00eame \u00e9cart 3 959, retraitement FY2025), STBC 2024 (\u00e9carts 0,5\u20131,5 % valid\u00e9s fid\u00e8les par lecture image), SDSC (\u00b11 unit\u00e9 OCR + retraitement total 2023), BICB (format \u00ab publication BIIC \u00bb vs rapport complet FY2025). R\u00e8gle : chaque JSON enregistre ce que son document imprime \u2014 \u00e0 trancher en P5."
+  how: "pipeline/crosscheck.py --company {BOAS,NSBC,ORAC,SDSC,STBC,BICB,BOAC,ETIT,CIEC,SNTS} \u2192 data/extraction-reports/crosscheck-*.md."
+  status: executed-passed
