@@ -443,3 +443,49 @@ footer p {
 .how-to-read li strong.badge {
   margin-right: 0.35rem;
 }
+
+/* ---- Onglet « À vérifier » (file de vérification P4) ---- */
+
+.muted {
+  color: var(--text-dim, #94a3b8);
+  font-size: 0.92rem;
+}
+
+.review h2 {
+  margin-bottom: 0.4rem;
+}
+
+.review-group {
+  margin-top: 1.6rem;
+}
+
+.review-group h3 {
+  font-size: 1.02rem;
+  margin-bottom: 0.3rem;
+}
+
+.review-items {
+  list-style: none;
+  padding: 0;
+  margin: 0.6rem 0 0;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.review-item {
+  border: 1px solid var(--border, #e2e8f0);
+  border-left: 3px solid #fbbf24;
+  border-radius: 8px;
+  padding: 0.7rem 0.9rem;
+  background: var(--card, #fafaf9);
+}
+
+.review-item strong {
+  font-size: 0.95rem;
+}
+
+.review-item p {
+  margin: 0.3rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}

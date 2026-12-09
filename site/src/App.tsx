@@ -10,6 +10,47 @@ import {
 } from "@sigma/engines";
 import { timeWeightedReturn } from "@sigma/engines";
 import datasetJson from "./data/dataset.json";
+import verifyQueueJson from "./data/verify-queue.json";
+
+interface VerifyItem {
+  id: string;
+  type: string;
+  company?: string;
+  title: string;
+  detail: string;
+  evidence?: Record<string, unknown>;
+}
+
+interface VerifyQueue {
+  generatedAt: string;
+  counts: Record<string, number>;
+  items: VerifyItem[];
+}
+
+const verifyQueue = verifyQueueJson as unknown as VerifyQueue;
+
+const REVIEW_SECTIONS: { type: string; heading: string; note: string }[] = [
+  {
+    type: "new-document",
+    heading: "Nouveaux documents officiels à intégrer",
+    note: "Un document a été publié sur le site officiel BRVM mais n'est pas encore dans le tableau ci-dessus. Il sera intégré automatiquement, sauf si sa mise en page est inattendue (dans ce cas il attend une vérification).",
+  },
+  {
+    type: "crosscheck",
+    heading: "Deux documents officiels ne sont pas d'accord",
+    note: "Un même chiffre diffère entre deux publications officielles du même émetteur (reformulation, arrondi ou coquille). Le site affiche ce que chaque document imprime — c'est en comparant les deux PDF qu'on tranche.",
+  },
+  {
+    type: "shares",
+    heading: "Nombres d'actions à confirmer",
+    note: "Les calculs par action (bénéfice, dividende, P/E) reposent sur un nombre d'actions à confirmer avec une source officielle.",
+  },
+  {
+    type: "human-review",
+    heading: "Vérification humaine échantillonnée",
+    note: "Ces valeurs ont été extraites automatiquement et portent la mention « À vérifier avant de s'en servir ». Comparer quelques-unes au hasard avec les PDF suffit à lever le doute sur l'ensemble.",
+  },
+];
 
 function fmtDec(n: number | null | undefined, digits = 2): string {
   if (n === null || n === undefined) return "—";
@@ -379,9 +420,63 @@ function Market() {
 const TABS = [
   { id: "overview", label: "Vue d'ensemble" },
   { id: "issuers", label: "Émetteurs" },
+  { id: "review", label: `À vérifier (${verifyQueue.items.length})` },
 ] as const;
 
 type TabId = (typeof TABS)[number]["id"];
+
+function Review() {
+  if (verifyQueue.items.length === 0) {
+    return (
+      <section className="review">
+        <h2>À vérifier</h2>
+        <p className="not-evaluated">
+          Rien à vérifier pour le moment : tous les contrôles automatiques passent et aucun document
+          officiel n'attend d'être intégré.
+        </p>
+      </section>
+    );
+  }
+  return (
+    <section className="review">
+      <h2>À vérifier</h2>
+      <p className="muted">
+        Ce que les contrôles automatiques n'ont pas pu trancher seuls — {verifyQueue.items.length} item(s),
+        mis à jour le {verifyQueue.generatedAt}. Rien n'est corrigé ni inventé ici : chaque item explique
+        quoi regarder et où.
+      </p>
+      {REVIEW_SECTIONS.map((section) => {
+        const items = verifyQueue.items.filter((it) => it.type === section.type);
+        if (items.length === 0) return null;
+        return (
+          <div key={section.type} className="review-group">
+            <h3>
+              {section.heading} <span className="badge badge-reserve">{items.length}</span>
+            </h3>
+            <p className="muted">{section.note}</p>
+            <ul className="review-items">
+              {items.map((it) => {
+                const url = it.evidence?.url;
+                const document = it.evidence?.document;
+                return (
+                  <li key={it.id} className="review-item">
+                    <strong>{it.company ? `${it.company} — ` : ""}{it.title}</strong>
+                    <p>{it.detail}</p>
+                    {typeof url === "string" && typeof document === "string" ? (
+                      <p>
+                        <a href={url} target="_blank" rel="noreferrer">Document officiel ({document})</a>
+                      </p>
+                    ) : null}
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        );
+      })}
+    </section>
+  );
+}
 
 function HowToRead() {
   return (
@@ -452,6 +547,7 @@ export function App() {
         </>
       ) : null}
       {tab === "issuers" ? <Companies /> : null}
+      {tab === "review" ? <Review /> : null}
 
       <footer>
         <p>
