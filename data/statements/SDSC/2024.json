@@ -1,0 +1,185 @@
+{
+  "company": "SDSC",
+  "year": 2024,
+  "period": {
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "type": "FY"
+  },
+  "document": "SDSC-FY2024-FR",
+  "extraction": {
+    "tool": "pipeline/geometry.py",
+    "engine": "geometry (pymupdf/pdfplumber) + exercices par tokens d'années + décimales à virgule per-share + checks R1 + confiance + OCR RapidOCR (pages scannées)",
+    "date": "2026-12-09",
+    "rate": "86%",
+    "found": 6,
+    "total": 7,
+    "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)"
+  },
+  "values": [
+    {
+      "id": "SDSC-revenue-2024",
+      "concept": "revenue",
+      "value": 85643038,
+      "unit": "k XOF",
+      "priorYear": 82623385,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SDSC-operating-result-2024",
+      "concept": "operating_result",
+      "value": 941676,
+      "unit": "k XOF",
+      "priorYear": 547366,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 0.97,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SDSC-tax-2024",
+      "concept": "income_tax",
+      "value": -677946,
+      "unit": "k XOF",
+      "priorYear": -1488257,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 0.0,
+        "level": "low",
+        "reasons": [
+          "label-unique:fail"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": false,
+          "detail": "0 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SDSC-net-income-2024",
+      "concept": "net_income",
+      "value": 21068974,
+      "unit": "k XOF",
+      "priorYear": 17138527,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 0.97,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SDSC-equity-total-2024",
+      "concept": "equity_total",
+      "value": 77095183,
+      "unit": "k XOF",
+      "priorYear": 61034257,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 0.98,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "SDSC-total-assets-2024",
+      "concept": "total_assets",
+      "value": 188126016,
+      "unit": "k XOF",
+      "priorYear": 157733319,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 0.95,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "balance-identity:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "balance-identity",
+          "pass": true,
+          "detail": "actif 188126016 vs passif 188126016"
+        }
+      ]
+    }
+  ],
+  "notEvaluated": [
+    {
+      "id": "SDSC-share-capital-2024",
+      "concept": "share_capital",
+      "status": "non évalué",
+      "reason": "libellé 'share_capital' absent des états du document"
+    }
+  ],
+  "notes": [
+    "Convention de page : sourceRef.page = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document peut différer.",
+    "Valeur principale en millions FCFA (= M XOF) ; valueUsd en milliers $EU quand le document fournit les deux monnaies.",
+    "Exercices attribués aux colonnes par les tokens d'années de la page (ordre 2024|2025 ou 2025|2024 géré) ; repli sur la position des colonnes si aucune année détectée.",
+    "Pages scannées : texte reconstitué par OCR (RapidOCR) ; libellés parfois privés d'espaces — vérification humaine renforcée requise."
+  ]
+}

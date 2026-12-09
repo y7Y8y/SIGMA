@@ -28,13 +28,44 @@ INT_THOUSANDS = re.compile(r"^[-(]?(\d{1,3}(,\d{3})+|\d{4,})\)?$")
 DECIMAL = re.compile(r"^[-(]?(\d+)\.(\d{1,2})\)?$")
 PARTIAL_THOUSANDS = re.compile(r"^[-(]?\d{1,3}( \d{3})*$")
 DIGIT_GROUP = re.compile(r"^\d{3}\)?$")
-UNIT_WORDS = {"milliers", "millions"}
+UNIT_WORDS = {"milliers", "millions", "milliards"}
 CURRENCY_WORDS = {"$EU", "FCFA", "FCFA)"}
+
+
+def unit_word(text: str) -> str | None:
+    """Caption d'échelle reconnue, casse indifférente (ex. « Milliards » ORAC p.4)."""
+    low = text.lower()
+    return low if low in UNIT_WORDS else None
 YEAR_TOKEN = re.compile(r"^(19|20)\d{2}$")
 
 
 class ParseError(ValueError):
     pass
+
+
+class NotEvaluableError(ValueError):
+    """Ligne trouvée mais aucune valeur exploitable dans une monnaie imprimée
+    (ex. document en $EU seulement pour un concept défini en FCFA) — non évalué,
+    jamais deviné."""
+
+
+UNIT_SCALES = {"XOF": 1.0, "k XOF": 1e3, "M XOF": 1e6, "Md XOF": 1e9}
+USD_SCALES = {"k USD": 1e3, "M USD": 1e6, "Md USD": 1e9}
+CAPTION_SCALES = {"milliers": 1e3, "millions": 1e6, "milliards": 1e9}
+
+
+def caption_scale(column: dict | None, spec_unit: str) -> float:
+    """Facteur à appliquer quand la caption imprimée diffère de l'unité du concept.
+
+    Ex. Sonatel FY2023 imprime « (en milliers FCFA) » : 1 620 700 751 milliers
+    = 1 620 700,751 M XOF (le comparatif du FY2024 confirme 1 620 701). Sans
+    ce facteur, la valeur serait enregistrée ×1000 — jamais devinée, lue.
+    """
+    caption = (column or {}).get("unit")
+    target = UNIT_SCALES.get(spec_unit)
+    if caption in CAPTION_SCALES and target:
+        return CAPTION_SCALES[caption] / target
+    return 1.0
 
 
 def parse_number(token: str, comma_decimal: bool = False) -> float:
@@ -111,6 +142,9 @@ def year_words_of(words: list[dict]) -> list[dict]:
             concat = "".join(x["text"] for x in run)
             if YEAR_TOKEN.match(concat):
                 out.append({"text": concat, "x0": run[0]["x0"], "x1": run[-1]["x1"]})
+    # Filtre d'années plausibles : les artefacts OCR (ex. « 1905 » sur BOAS p.4)
+    # passent YEAR_TOKEN (19xx) et empoisonnent detect_years par nearest.
+    out = [w for w in out if 1980 <= int(w["text"]) <= 2099]
     return out
 
 
@@ -120,6 +154,7 @@ class Line:
     label: str
     numbers: list[dict]  # [{token, x0, x1, cx}]
     minor_numbers: list[dict] = field(default_factory=list)  # décimales < 3 chiffres (8,2), per-share uniquement
+    label_words: list[dict] = field(default_factory=list)  # mots du label avec positions (labels numériques orphelins de l'OCR)
 
 
 @dataclass
@@ -132,6 +167,7 @@ class ConceptSpec:
     kind: str = "statement"  # statement | eps
     check_only: bool = False
     min_cx: float | None = None  # région horizontale (tables jumelles côte à côte)
+    page_half: str | None = None  # "left"/"right" : synthèses à tableaux juxtaposés (SDSC : CR|TFT, ACTIF|PASSIF)
     use_minors: bool = False  # inclure les décimales < 3 chiffres (montants en milliards : 6,0)
     sign: int = 1  # -1 : charge imprimée positive dans le document, concept signé négatif (impôts)
 
@@ -145,6 +181,7 @@ class PageGeometry:
     year_words: list[dict] = field(default_factory=list)  # tokens d'années bruts
     years: dict[int, int] = field(default_factory=dict)  # index de colonne -> exercice
     comma_is_decimal: bool = False  # page à milliers espaçés => virgule = décimale (1,355 = 1.355)
+    page_width: float = 0.0  # étendue horizontale approximative (max des x1 des mots)
 
 
 NUM_FRAGMENT = re.compile(r"^[.,][\d,]+[.)]?$")
@@ -208,8 +245,8 @@ def build_lines(words: list[dict], tol: float = 2.5) -> list[Line]:
             elif NUM_TOKEN.match(w["text"]) and DECIMAL_COMMA.match(w["text"]):
                 minors.append({"token": w["text"], "x0": w["x0"], "x1": w["x1"], "cx": (w["x0"] + w["x1"]) / 2})
             else:
-                label_words.append(w["text"])
-        lines.append(Line(top=top, label=" ".join(label_words).strip(), numbers=nums, minor_numbers=minors))
+                label_words.append(w)
+        lines.append(Line(top=top, label=" ".join(lw["text"] for lw in label_words).strip(), numbers=nums, minor_numbers=minors, label_words=label_words))
     return lines
 
 
@@ -219,11 +256,22 @@ def detect_columns(page: PageGeometry) -> None:
     if not xs:
         return
     currency_words = [w for w in page.header_words if w["text"] in CURRENCY_WORDS]
-    unit_words = [w for w in page.header_words if w["text"] in UNIT_WORDS]
+    unit_words = [w for w in page.header_words if unit_word(w["text"])]
     # Découpage par écarts entre centres de nombres : les captions de devise
     # d'en-tête (ex. « ...de FCFA » répétées dans des titres CIEC p.3 ou
     # empilées SIBC) ne fiabilisent pas un compte de colonnes — la branche qui
     # s'en servait produisait des fusions de colonnes 2025/2024.
+    # Monnaie par défaut de la page : un document qui déclare « Montants en
+    # milliers de Dollars EU » sans aucune colonne FCFA (ex. ETIT FY2023) ne
+    # doit pas voir ses colonnes traitées comme des FCFA par défaut.
+    page_default_currency = "XOF"
+    if not currency_words:
+        page_text = " ".join(l.label for l in page.lines)
+        if re.search(r"montants? en .{0,40}dollars", page_text, re.I) and not re.search(
+            r"francs?\s+cfa", page_text, re.I
+        ):
+            page_default_currency = "USD"
+
     median_gap = statistics.median((b - a for a, b in zip(xs, xs[1:]))) or 1.0
     bounds = [float("-inf")]
     for a, b in zip(xs, xs[1:]):
@@ -235,15 +283,25 @@ def detect_columns(page: PageGeometry) -> None:
         if not members:
             continue
         cx = statistics.median(members)
-        currency, unit = "XOF", "millions"
+        currency, unit = page_default_currency, None
+        # unit=None tant qu'aucune caption réelle n'est trouvée : le repli
+        # « millions » historique est un placeholder, pas une lecture — le
+        # caption_scale ne doit jamais s'appuyer dessus (SDSC/STBC n'impriment
+        # aucune échelle ; les valeurs restent à l'unité du concept).
         if currency_words:
             nearest = min(currency_words, key=lambda w: abs((w["x0"] + w["x1"]) / 2 - cx))
             if abs((nearest["x0"] + nearest["x1"]) / 2 - cx) < 250:
                 currency = "USD" if "$EU" in nearest["text"] else "XOF"
         if unit_words:
             nearest_u = min(unit_words, key=lambda w: abs((w["x0"] + w["x1"]) / 2 - cx))
+            distinct_units = {unit_word(w["text"]) for w in unit_words}
             if abs((nearest_u["x0"] + nearest_u["x1"]) / 2 - cx) < 250:
-                unit = nearest_u["text"]
+                unit = unit_word(nearest_u["text"])
+            elif len(distinct_units) == 1:
+                # Caption unique à l'échelle de la page (ex. Sonatel FY2023 :
+                # « (en milliers FCFA) » à gauche d'un tableau paysage) : elle
+                # qualifie toutes les colonnes, pas seulement les proches.
+                unit = unit_word(nearest_u["text"])
         page.columns.append({"cx": cx, "unit": unit, "currency": currency})
 
 
@@ -285,7 +343,7 @@ def find_concept(page: PageGeometry, spec: ConceptSpec) -> dict | None:
     rx = re.compile(spec.label_pattern, re.IGNORECASE)
     per_share = "/share" in spec.unit
     best = None
-    for line in page.lines:
+    for li, line in enumerate(page.lines):
         if not rx.search(line.label):
             continue
         nums = (
@@ -297,6 +355,54 @@ def find_concept(page: PageGeometry, spec: ConceptSpec) -> dict | None:
             nums = [n for n in nums if n["cx"] >= spec.min_cx]
         if per_share and not re.search(r"par action|per share", line.label, re.IGNORECASE):
             continue
+        # Lignes éclatées par le scan/OCR (ex. BOAS FY2023 : libellé sur une
+        # ligne, nombres sur la ligne collée ~5 px dessous, contre ~20 px
+        # entre rangées) : fusion des nombres de la ligne suivante.
+        # Synthèses à tableaux juxtaposés (SDSC : CR|TFT, ACTIF|PASSIF) : les
+        # lignes des deux tableaux s'interpénètrent et les nombres du tableau
+        # voisin polluent la ligne. On ne garde que le demi-plan déclaré.
+        if spec.page_half and page.page_width > 0:
+            half = page.page_width / 2
+            keep = (lambda n: n["cx"] < half) if spec.page_half == "left" else (lambda n: n["cx"] >= half)
+            nums = [n for n in nums if keep(n)]
+
+        # Nombres purs restés dans le label (OCR : « Impots sur les benefices 1905 »
+        # avec 2904 seul dans nums — BOAS FY2024 p.4) : ajoutés seulement si la
+        # ligne est pauvre en nombres (même garde que la fusion ci-dessous).
+        if not per_share and len(nums) < 2:
+            label_nums = [
+                {"token": lw["text"], "x0": lw["x0"], "x1": lw["x1"], "cx": (lw["x0"] + lw["x1"]) / 2}
+                for lw in line.label_words
+                if PURE_DIGITS.match(lw["text"]) and len(lw["text"]) >= 3 and not NOTE_REF.match(lw["text"])
+            ]
+            if label_nums:
+                nums = sorted(nums + label_nums, key=lambda n: n["cx"])
+        # Lignes éclatées par le scan/OCR ou interpénétrées (libellé sur une
+        # ligne, nombres sur la ligne collée à ±12 px) : fusion des nombres de
+        # la ligne voisine — en dessous (BOAS, documents scannés) comme au-
+        # dessus (SDSC : CR|TFT juxtaposés, le label d'un tableau et les nombres
+        # de l'autre alternent entre deux tops distants de ~4 px).
+        if not per_share and len(nums) < 2:
+            for j in (li - 1, li + 1):
+                if not (0 <= j < len(page.lines)):
+                    continue
+                nb = page.lines[j]
+                if not (0 < abs(nb.top - line.top) <= 12):
+                    continue
+                extra = list(nb.numbers)
+                # L'OCR peut faire du montant le « label » d'une ligne de nombres
+                # (BOAS FY2023 : « 1905 » seul, ligne collée ~5 px sous « Impôts
+                # sur les bénéfices ») — nombre pur isolé => on le récupère.
+                if len(nb.label_words) == 1 and PURE_DIGITS.match(nb.label_words[0]["text"]):
+                    lw = nb.label_words[0]
+                    extra.append({"token": lw["text"], "x0": lw["x0"], "x1": lw["x1"], "cx": (lw["x0"] + lw["x1"]) / 2})
+                if spec.page_half and page.page_width > 0:
+                    half = page.page_width / 2
+                    keep = (lambda n: n["cx"] < half) if spec.page_half == "left" else (lambda n: n["cx"] >= half)
+                    extra = [n for n in extra if keep(n)]
+                nums = sorted(nums + extra, key=lambda n: n["cx"])
+                if len(nums) >= 2:
+                    break
         if len(nums) < (1 if per_share else 2):
             if per_share and not nums:
                 m = AMOUNT_PER_ACTION.search(line.label)
@@ -364,17 +470,94 @@ def value_from(candidate: dict, page: PageGeometry, spec: ConceptSpec) -> dict:
         tokens = sorted(cols[idx], key=lambda n: n["cx"])
         return tokens[0]["token"] if tokens else None
 
+    # Prose pages (per-share concepts) have empty page.columns while the
+    # candidate may carry cols={0: [...]}. Never index page.columns out of
+    # bounds: a column id without a matching entry gets no caption scale.
+    def col_at(idx: int | None) -> dict | None:
+        if idx is None or idx < 0 or idx >= ncols:
+            return None
+        return page.columns[idx]
+
+    def usd_scale(column: dict | None, usd_unit: str) -> float:
+        caption = (column or {}).get("unit")
+        target = USD_SCALES.get(usd_unit)
+        if caption in CAPTION_SCALES and target:
+            return CAPTION_SCALES[caption] / target
+        return 1.0
+
+    def usd_take(idx: int | None):
+        if idx is None or idx not in cols:
+            return None
+        tokens = sorted(cols[idx], key=lambda n: n["cx"])
+        return tokens[0]["token"] if tokens else None
+
+    def norm(x: float):
+        return int(x) if float(x).is_integer() else round(x, 6)
+
     tok = take(xof_cur)
+    if tok is None and xof_cols:
+        # pick() a choisi une colonne sans nombre pour cette ligne (ex. SGBC
+        # dps p.4, candidat en colonne 3) : repli sur la première colonne FCFA
+        # porteuse du candidat — jamais sur une colonne d'une autre monnaie.
+        xof_candidate = [i for i in sorted(cols) if i < ncols and page.columns[i]["currency"] == "XOF"]
+        if xof_candidate:
+            xof_cur = xof_candidate[0]
+            tok = take(xof_cur)
+    usd_tok = usd_take(usd_cur)
+
+    if tok is None and ncols > 0:
+        # Aucune colonne FCFA exploitable sur une page à colonnes. Si le
+        # document imprime la valeur en dollars EU (ex. ETIT FY2023,
+        # « Montants en milliers de Dollars EU »), on enregistre la valeur
+        # imprimée avec SON unité — jamais une valeur FCFA devinée depuis une
+        # colonne $EU, et jamais une unité M XOF arbitraire.
+        if usd_tok is None:
+            raise NotEvaluableError(
+                f"ligne {spec.concept!r} trouvée mais nombre illisible après fusion des tokens"
+            )
+        if not spec.unit_usd:
+            raise NotEvaluableError(
+                f"ligne {spec.concept!r} trouvée mais imprimée en $EU seulement, "
+                "sans équivalent FCFA dans le document"
+            )
+        out = {
+            "value": norm(parse_number(usd_tok, comma_decimal=comma_decimal)
+                          * usd_scale(col_at(usd_cur), spec.unit_usd)),
+            "unit": spec.unit_usd,
+        }
+        usd_p = usd_take(usd_prior) if usd_prior is not None and usd_prior != usd_cur else None
+        if usd_p:
+            out["priorYear"] = norm(parse_number(usd_p, comma_decimal=comma_decimal)
+                                    * usd_scale(col_at(usd_prior), spec.unit_usd))
+        if spec.sign == -1:
+            for k in ("value", "priorYear"):
+                if out.get(k) is not None:
+                    out[k] = -out[k]
+        return out
+
     if tok is None:
         first_col = min(cols)
         tok = sorted(cols[first_col], key=lambda n: n["cx"])[0]["token"]
         xof_cur = first_col
-    value = parse_number(tok, comma_decimal=comma_decimal)
-    out = {"value": int(value) if float(value).is_integer() else value, "unit": spec.unit}
+    value = parse_number(tok, comma_decimal=comma_decimal) * caption_scale(
+        col_at(xof_cur), spec.unit
+    )
+    value = int(value) if float(value).is_integer() else round(value, 6)
+    # BPA/dividende imprimé « 0,0 » sur une page en milliards (ex. ORAC FY2024
+    # p.7) : c'est un arrondi d'affichage de l'émetteur, pas une valeur par
+    # action — stocker 0 XOF/share serait faux. Non évalué, jamais deviné.
+    if "/share" in spec.unit and value == 0 and (col_at(xof_cur) or {}).get("unit") == "milliards":
+        raise NotEvaluableError(
+            f"{spec.concept!r} imprimé « 0,0 » sur une page en milliards : "
+            "arrondi d'affichage, pas une valeur par action exploitable"
+        )
+    out = {"value": value, "unit": spec.unit}
     prior_tok = take(xof_prior) if xof_prior is not None and xof_prior != xof_cur else None
     if prior_tok:
-        prior = parse_number(prior_tok, comma_decimal=comma_decimal)
-        out["priorYear"] = int(prior) if float(prior).is_integer() else prior
+        prior = parse_number(prior_tok, comma_decimal=comma_decimal) * caption_scale(
+            col_at(xof_prior), spec.unit
+        )
+        out["priorYear"] = int(prior) if float(prior).is_integer() else round(prior, 6)
     if usd_cur is not None and usd_cur in cols:
         usd = parse_number(sorted(cols[usd_cur], key=lambda n: n["cx"])[0]["token"], comma_decimal=comma_decimal)
         out["valueUsd"] = int(usd) if float(usd).is_integer() else usd
@@ -383,9 +566,13 @@ def value_from(candidate: dict, page: PageGeometry, spec: ConceptSpec) -> dict:
             usd_p = parse_number(sorted(cols[usd_prior], key=lambda n: n["cx"])[0]["token"], comma_decimal=comma_decimal)
             out["priorYearUsd"] = int(usd_p) if float(usd_p).is_integer() else usd_p
     if spec.sign == -1:
+        # Convention de stockage : une charge est négative. Un document qui
+        # imprime (5 209) donne déjà -5 209 (parenthèses) ; un autre imprime
+        # 2 398 positif (publication simplifiée BICB FY2024) - on force le
+        # signe négatif sans jamais inverser une valeur déjà négative.
         for k in ("value", "priorYear", "valueUsd", "priorYearUsd"):
             if out.get(k) is not None:
-                out[k] = -out[k]
+                out[k] = -abs(out[k])
     return out
 
 
@@ -478,13 +665,15 @@ ETIT_SPECS = [
     ConceptSpec("ETIT-non-interest", "non_interest_income", r"Revenus hors int[ée]r[êe]ts", "M XOF", "k USD", check_only=True),
     ConceptSpec("ETIT-operating-result", "operating_result", r"R[ée]sultat d['’]exploitation", "M XOF", "k USD"),
     ConceptSpec("ETIT-profit-before-tax", "profit_before_tax", r"R[ée]sultat avant imp[ôo]ts", "M XOF", "k USD"),
-    ConceptSpec("ETIT-tax", "income_tax", r"Imp[ôo]ts sur le r[ée]sultat", "M XOF", "k USD"),
+    ConceptSpec("ETIT-tax", "income_tax", r"Imp[ôo]ts? sur (le r[ée]sultat|les b[ée]n[ée]fices)", "M XOF", "k USD"),
     ConceptSpec("ETIT-discontinued", "discontinued_operations", r"Activit[ée]s arr[êe]t[ée]es", "M XOF", "k USD", check_only=True),
     ConceptSpec("ETIT-net-income-consolidated", "net_income_consolidated", r"R[ée]sultat net consolid[ée]", "M XOF", "k USD"),
     ConceptSpec("ETIT-net-income-parent", "net_income_parent", r"R[ée]sultat net, part du Groupe", "M XOF", "k USD"),
     ConceptSpec("ETIT-eps-basic", "earnings_per_share_basic", r"R[ée]sultat de base par action", "XOF/share", "cents USD/share", kind="eps"),
     ConceptSpec("ETIT-equity-parent", "equity_parent", r"Capitaux propres part du Groupe", "M XOF", "k USD"),
-    ConceptSpec("ETIT-equity-total", "equity_total", r"Total capitaux propres", "M XOF", "k USD"),
+    # (?!, part) : la ligne « Total capitaux propres, part du Groupe » (ETIT
+    # FY2023) ne doit pas capter le total incluant les intérêts minoritaires.
+    ConceptSpec("ETIT-equity-total", "equity_total", r"Total capitaux propres(?!, part)", "M XOF", "k USD"),
     ConceptSpec("ETIT-total-assets", "total_assets", r"Total Actif", "M XOF", "k USD"),
     ConceptSpec("ETIT-total-liabilities", "total_liabilities", r"Total Passif", "M XOF", "k USD", check_only=True),
     ConceptSpec("ETIT-dps-gross-proposed", "dividend_per_share_gross_proposed", r"dividende", "XOF/share"),
@@ -507,7 +696,7 @@ SNTS_SPECS = [
     ConceptSpec("SNTS-revenue", "revenue", r"Chiffre d['’]affaires", "M XOF"),
     ConceptSpec("SNTS-operating-result", "operating_result", r"R[ée]sultat d['’]exploitation", "M XOF"),
     ConceptSpec("SNTS-net-income-consolidated", "net_income_consolidated", r"R[ée]sultat net de l['’]ensemble consolid[ée]", "M XOF"),
-    ConceptSpec("SNTS-net-income-parent", "net_income_parent", r"maison m[èe]re", "M XOF"),
+    ConceptSpec("SNTS-net-income-parent", "net_income_parent", r"maison m[èe]re|QP\s+Groupe", "M XOF"),
     ConceptSpec("SNTS-eps-basic", "earnings_per_share_basic", r"par actions", "XOF/share", kind="eps"),
     ConceptSpec("SNTS-equity-total", "equity_total", r"Total capitaux propres", "M XOF"),
     ConceptSpec("SNTS-equity-parent", "equity_parent", r"Capitaux propres attribuables aux propri[ée]taires de la soci[ée]t[ée] m[èe]re", "M XOF"),
@@ -557,12 +746,16 @@ SIBC_SPECS = [
 ORAC_SPECS = [
     ConceptSpec("ORAC-revenue", "revenue", r"chiffre d['’]affaires", "Md XOF"),
     ConceptSpec("ORAC-operating-result", "operating_result", r"r[ée]sultat d['’]exploitation", "Md XOF"),
-    ConceptSpec("ORAC-tax", "income_tax", r"imp[ôo]t sur les soci[ée]t[ée]s\s+\d+\.\d+", "Md XOF"),
+    # FY2025 : « Impôt sur les sociétés 4.9 » (communiqué) ; FY2023 : « Impôts
+    # sur le résultat -13,0% ». L'ancrage numérique est optionnel et les flux
+    # « décaissés » du tableau de trésorerie sont exclus (jamais la charge).
+    ConceptSpec("ORAC-tax", "income_tax", r"imp[ôo]ts? sur (le\s+r[ée]sultat|les\s+soci[ée]t[ée]s(?!\s+d[ée]caiss))(\s+\d+\.\d+)?", "Md XOF", sign=-1),
     ConceptSpec("ORAC-net-income-consolidated", "net_income_consolidated", r"r[ée]sultat net de l['’]ensemble consolid[ée]", "Md XOF"),
     ConceptSpec("ORAC-net-income-parent", "net_income_parent", r"r[ée]sultat net attribuable aux propri[ée]taires de la maison m[èe]re", "Md XOF"),
     ConceptSpec("ORAC-equity-parent", "equity_parent", r"capitaux propres attribuables aux propri[ée]taires de la soci[ée]t[ée] m[èe]re", "Md XOF"),
     ConceptSpec("ORAC-equity-total", "equity_total", r"^total capitaux propres", "Md XOF"),
-    ConceptSpec("ORAC-total-assets", "total_assets", r"^total de l['’]actif(?!\s+(?:non\s+)?courant)", "Md XOF"),
+    # FY2025 : « Total de l'actif » ; FY2023 : « Total Actif » (bilan p.9).
+    ConceptSpec("ORAC-total-assets", "total_assets", r"^(?:total\s+de\s+l['’]actif(?!\s+(?:non\s+)?courant)|total\s+actif\b)", "Md XOF"),
     ConceptSpec("ORAC-total-liabilities", "total_liabilities", r"^total du passif", "Md XOF", check_only=True),
     ConceptSpec("ORAC-share-capital", "share_capital", r"^capital social", "Md XOF", use_minors=True),
     ConceptSpec("ORAC-eps-basic", "earnings_per_share_basic", r"r[ée]sultat net par actions?", "XOF/share", kind="eps", min_cx=540),
@@ -575,7 +768,9 @@ BOAS_SPECS = [
     ConceptSpec("BOAS-profit-before-tax", "profit_before_tax", r"r[ée]sultat\s*avant\s*imp[ôo]t", "M XOF"),
     ConceptSpec("BOAS-tax", "income_tax", r"imp[ôo]ts?\s*sur\s*les\s*b[ée]n[ée]fices", "M XOF", sign=-1),
     ConceptSpec("BOAS-net-income", "net_income", r"r[ée]sultat\s*net\b", "M XOF"),
-    ConceptSpec("BOAS-equity-total", "equity_total", r"capitaux\s*propres\s+et\s*ressources\s+assimil[ée]es", "M XOF"),
+    # \s* entre les groupes : les libellés OCR arrivent souvent sans espaces
+    # (« Capitauxpropresetressourcesassimilees ») — \s+ exigeait au moins un blanc.
+    ConceptSpec("BOAS-equity-total", "equity_total", r"capitaux\s*propres\s*et\s*ressources\s*assimil[ée]es", "M XOF"),
     ConceptSpec("BOAS-total-assets", "total_assets", r"total\s*de\s*l['’]\s*actif", "M XOF"),
     ConceptSpec("BOAS-total-liabilities", "total_liabilities", r"total\s*du\s*passif", "M XOF", check_only=True),
     ConceptSpec("BOAS-share-capital", "share_capital", r"capital\s*souscrit", "M XOF"),
@@ -594,27 +789,31 @@ NSBC_SPECS = [
 ]
 
 SDSC_SPECS = [
-    ConceptSpec("SDSC-revenue", "revenue", r"chiffre\s*d['’]\s*affaires", "k XOF"),
-    ConceptSpec("SDSC-operating-result", "operating_result", r"r[ée]sultat\s*d['’]\s*exploitation", "k XOF"),
-    ConceptSpec("SDSC-tax", "income_tax", r"imp[ôo]ts?\s*sur\s*le\s*r[ée]sultat", "k XOF", sign=-1),
-    ConceptSpec("SDSC-net-income", "net_income", r"r[ée]sultat\s*net\b", "k XOF"),
-    ConceptSpec("SDSC-equity-total", "equity_total", r"situation\s*nette", "k XOF", min_cx=600),
-    ConceptSpec("SDSC-total-assets", "total_assets", r"^total\s+total$", "k XOF"),
-    ConceptSpec("SDSC-total-liabilities", "total_liabilities", r"^total\s+total$", "k XOF", check_only=True, min_cx=600),
-    ConceptSpec("SDSC-share-capital", "share_capital", r"incorporelles\s+capital\b", "k XOF", min_cx=600),
+    ConceptSpec("SDSC-revenue", "revenue", r"chiffre\s*d['’]\s*affaires", "k XOF", page_half="left"),
+    ConceptSpec("SDSC-operating-result", "operating_result", r"r[ée]sultat\s*d['’]\s*exploitation", "k XOF", page_half="left"),
+    ConceptSpec("SDSC-tax", "income_tax", r"imp[ôo]ts?\s*sur\s*le\s*r[ée]sultat", "k XOF", sign=-1, page_half="left"),
+    ConceptSpec("SDSC-net-income", "net_income", r"r[ée]sultat\s*net\b", "k XOF", page_half="left"),
+    ConceptSpec("SDSC-equity-total", "equity_total", r"situation\s*nette", "k XOF", min_cx=600, page_half="right"),
+    ConceptSpec("SDSC-total-assets", "total_assets", r"^total\s+total$", "k XOF", page_half="left"),
+    ConceptSpec("SDSC-total-liabilities", "total_liabilities", r"^total\s+total$", "k XOF", check_only=True, min_cx=600, page_half="right"),
+    ConceptSpec("SDSC-share-capital", "share_capital", r"incorporelles\s+capital\b", "k XOF", min_cx=600, page_half="right"),
 ]
 
 BICB_SPECS = [
-    ConceptSpec("BICB-revenue", "revenue", r"produit\s+net\s+bancaire", "M XOF"),
-    ConceptSpec("BICB-operating-result", "operating_result", r"r[ée]sultat\s+d['’]exploitation", "M XOF"),
-    ConceptSpec("BICB-profit-before-tax", "profit_before_tax", r"r[ée]sultat\s+avant\s+imp[oô]t", "M XOF"),
-    ConceptSpec("BICB-tax", "income_tax", r"imp[oô]ts?\s+sur\s+les\s+b[ée]n[ée]fices", "M XOF"),
-    ConceptSpec("BICB-net-income", "net_income", r"^r[ée]sultat\s+net$", "M XOF"),
+    ConceptSpec("BICB-revenue", "revenue", r"produit\s*net\s*bancaire", "M XOF"),
+    ConceptSpec("BICB-operating-result", "operating_result", r"r[ée]sultat\s*d['’]\s*exploitation", "M XOF"),
+    ConceptSpec("BICB-profit-before-tax", "profit_before_tax", r"r[ée]sultat\s*avant\s*imp[oô]t", "M XOF"),
+    ConceptSpec("BICB-tax", "income_tax", r"imp[oô]ts?\s*sur\s*les\s*b[ée]n[ée]fices", "M XOF", sign=-1),
+    # Ancre souple : préfixe numérique OCR optionnel (« 20 RESULTATNET »), mais
+    # ni suffixe (« Résultat net 2024 » p.21) ni « par action ».
+    ConceptSpec("BICB-net-income", "net_income", r"^(?:\d{1,2}\s+)?r[ée]sultat\s*net$", "M XOF"),
     ConceptSpec("BICB-eps", "eps", r"r[ée]sultat\s+net\s+par\s+action", "XOF/share", kind="eps"),
-    ConceptSpec("BICB-total-assets", "total_assets", r"^total\s+actif\b", "M XOF", min_cx=450),
-    ConceptSpec("BICB-total-liabilities", "total_liabilities", r"^total\s+passif$", "M XOF", min_cx=450),
-    ConceptSpec("BICB-equity-total", "equity_total", r"total\s+des\s+capitaux\s+propres", "M XOF", min_cx=450),
-    ConceptSpec("BICB-share-capital", "share_capital", r"^capital\s+social\b", "M XOF", min_cx=450),
+    ConceptSpec("BICB-total-assets", "total_assets", r"^(?:\d{1,2}\s+)?total\s*actif\b", "M XOF", min_cx=450),
+    ConceptSpec("BICB-total-liabilities", "total_liabilities", r"^(?:\d{1,2}\s+)?total\s*passif\b", "M XOF", min_cx=450),
+    # Publication BIIC : « Capitaux propre et ressources assimilees » (OCR sans
+    # espaces, singulier « propre »).
+    ConceptSpec("BICB-equity-total", "equity_total", r"total\s+des\s+capitaux\s+propres|capitaux\s*propres?\s*et\s*ressources\s*assimil[ée]es", "M XOF", min_cx=450),
+    ConceptSpec("BICB-share-capital", "share_capital", r"capital\s+social\b|capital\s*souscrit", "M XOF", min_cx=450),
 ]
 
 ECOC_SPECS = [
@@ -739,8 +938,9 @@ def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") 
         geo_lines = build_lines(words, tol=4.0 if ocr_used else 2.5)
         geo = PageGeometry(
             page_number=page_number,
+            page_width=max((w["x1"] for w in words), default=0.0) + 10.0,
             lines=geo_lines,
-            header_words=[w for w in words if w["text"] in UNIT_WORDS | CURRENCY_WORDS],
+            header_words=[w for w in words if unit_word(w["text"]) or w["text"] in CURRENCY_WORDS],
             year_words=year_words_of(words),
             comma_is_decimal=any(
                 re.fullmatch(r"\(?\d{1,3}( \d{3})+\)?", n["token"])
@@ -761,6 +961,8 @@ def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") 
             return None, False
         try:
             vals = value_from(candidate, page, spec)
+        except NotEvaluableError as e:
+            return None, str(e)
         except ParseError:
             return None, True
         checks = [label_unique_check(page, spec)]
@@ -802,9 +1004,13 @@ def extract(pdf_path: Path, specs: list[ConceptSpec], backend: str = "pymupdf") 
         if found is None:
             if not spec.check_only:
                 reason = (
-                    f"ligne {spec.concept!r} trouvée mais nombre illisible après fusion des tokens"
-                    if unreadable
-                    else f"libellé {spec.concept!r} absent des états du document"
+                    unreadable
+                    if isinstance(unreadable, str)
+                    else (
+                        f"ligne {spec.concept!r} trouvée mais nombre illisible après fusion des tokens"
+                        if unreadable
+                        else f"libellé {spec.concept!r} absent des états du document"
+                    )
                 )
                 missing.append({"id": spec.id, "concept": spec.concept, "status": "non évalué",
                                 "reason": reason})

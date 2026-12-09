@@ -3,9 +3,9 @@
   "type": "etats_financiers_annuels",
   "company": "ETIT",
   "period": {
-    "type": "FY",
     "start": "2023-01-01",
-    "end": "2023-12-31"
+    "end": "2023-12-31",
+    "type": "FY"
   },
   "language": "fr",
   "format": "pdf",
@@ -13,7 +13,7 @@
   "sha256": "374830d87a9d0f7e5bc8620195f8371069dfaf1f24cf148f4862b4519b36cc20",
   "sizeBytes": 239808,
   "publishedAt": "2024-05-02",
-  "acquiredAt": "2026-12-07",
+  "acquiredAt": "2026-12-08",
   "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
   "source": {
     "name": "www.brvm.org",
