@@ -12,6 +12,10 @@ ROOT = Path(__file__).resolve().parent.parent
 UA = "SIGMA-private-analysis/0.1"
 DEFAULT_TYPES = "etats_financiers_annuels,etats_financiers_synthese"
 
+# Fin de période par type de période du catalogue (la catégorie du site BRVM
+# n'est pas fiable : un rapport semestriel peut y être étiqueté « annuels »).
+PERIOD_END = {"FY": "12-31", "H1": "06-30", "T1": "03-31", "T3": "09-30"}
+
 
 def download(url: str, dest: Path) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -62,7 +66,15 @@ def acquire_from_catalogue(path: Path, types: set[str]) -> None:
             skipped += 1
             continue
         part = re.search(r"partie\s*(\d+)", row["title"], re.I)
-        base_id = f"{ticker}-FY{year}-FR" + (f"-P{part.group(1)}" if part else "")
+        # Type de période du catalogue, jamais une supposition : le site BRVM
+        # classe parfois un rapport semestriel parmi les états annuels.
+        ptype = (period.get("type") or "FY").upper()
+        if ptype not in PERIOD_END:
+            ptype = "FY"
+        if ptype == "FY":
+            base_id = f"{ticker}-FY{year}-FR" + (f"-P{part.group(1)}" if part else "")
+        else:
+            base_id = f"{ticker}-{ptype}-{year}-FR" + (f"-P{part.group(1)}" if part else "")
         doc_id = base_id
         suffix_idx = 0
         while True:
@@ -77,7 +89,9 @@ def acquire_from_catalogue(path: Path, types: set[str]) -> None:
         if doc_id is None:
             skipped += 1
             continue
-        period_out = {"type": "FY", "start": f"{year}-01-01", "end": f"{year}-12-31"}
+        period_out = {"type": ptype,
+                      "start": f"{year}-01-01",
+                      "end": f"{year}-{PERIOD_END[ptype]}"}
         try:
             data = download(row["url"], originals / f"{doc_id}.pdf")
         except Exception as exc:

@@ -252,7 +252,9 @@ def catalogue_slug(slug: str, ticker: str) -> dict:
         "issuerAliases": aliases,
         "count": len(rows),
         "anomalies": anomalies,
-        "publications": rows,
+        # Ordre canonique : le site renvoie les lignes dans un ordre variable,
+        # ce qui créerait un diff (et un commit) à chaque rafraîchissement.
+        "publications": sorted(rows, key=lambda r: (r.get("publishedAt") or "", r.get("url") or "", r.get("title") or "")),
     }
 
 
@@ -300,6 +302,17 @@ def main() -> None:
     data = catalogue_slug(slug, ticker)
     out = ROOT / "data" / "publications" / f"{ticker}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
+    # Pas de réécriture si seul fetchedAt change : la date seule ne justifie
+    # pas un commit (mise à jour automatisée quotidienne, P4).
+    try:
+        old = json.loads(out.read_text())
+        old_fetched = old.pop("fetchedAt", None)
+        new = json.loads(json.dumps(data, ensure_ascii=False))
+        new.pop("fetchedAt", None)
+        if old == new:
+            data["fetchedAt"] = old_fetched
+    except (FileNotFoundError, json.JSONDecodeError):
+        pass
     out.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
 
     types = {}
