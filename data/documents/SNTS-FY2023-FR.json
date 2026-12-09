@@ -3,9 +3,9 @@
   "type": "etats_financiers_annuels",
   "company": "SNTS",
   "period": {
-    "type": "FY",
     "start": "2023-01-01",
-    "end": "2023-12-31"
+    "end": "2023-12-31",
+    "type": "FY"
   },
   "language": "fr",
   "format": "pdf",
@@ -13,7 +13,7 @@
   "sha256": "b687360df23964d97c5e912fa96598dbee06cb55ce62f284290633869dca656e",
   "sizeBytes": 1411165,
   "publishedAt": "2024-02-22",
-  "acquiredAt": "2026-12-07",
+  "acquiredAt": "2026-12-08",
   "rights": "usage privé d'analyse — redistribuer uniquement l'empreinte et l'URL, pas le contenu",
   "source": {
     "name": "www.brvm.org",

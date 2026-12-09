@@ -1,0 +1,225 @@
+{
+  "company": "NSBC",
+  "year": 2024,
+  "period": {
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "type": "FY"
+  },
+  "document": "NSBC-FY2024-FR",
+  "extraction": {
+    "tool": "pipeline/geometry.py",
+    "engine": "geometry (pymupdf/pdfplumber) + exercices par tokens d'années + décimales à virgule per-share + checks R1 + confiance",
+    "date": "2026-12-08",
+    "rate": "100%",
+    "found": 8,
+    "total": 8,
+    "verification": "agent_extracted — réserve : vérification humaine contre le PDF requise (ADR-003)"
+  },
+  "values": [
+    {
+      "id": "NSBC-revenue-2024",
+      "concept": "revenue",
+      "value": 97819,
+      "unit": "M XOF",
+      "priorYear": 91002,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "NSBC-operating-result-2024",
+      "concept": "operating_result",
+      "value": 39937,
+      "unit": "M XOF",
+      "priorYear": 34546,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "NSBC-profit-before-tax-2024",
+      "concept": "profit_before_tax",
+      "value": 40219,
+      "unit": "M XOF",
+      "priorYear": 36312,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "NSBC-tax-2024",
+      "concept": "income_tax",
+      "value": -2107,
+      "unit": "M XOF",
+      "priorYear": -1499,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "NSBC-net-income-2024",
+      "concept": "net_income",
+      "value": 38112,
+      "unit": "M XOF",
+      "priorYear": 34813,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "NSBC-equity-total-2024",
+      "concept": "equity_total",
+      "value": 215330,
+      "unit": "M XOF",
+      "priorYear": 189719,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 0.99,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    },
+    {
+      "id": "NSBC-total-assets-2024",
+      "concept": "total_assets",
+      "value": 2514388,
+      "unit": "M XOF",
+      "priorYear": 2037064,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 0.98,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass",
+          "balance-identity:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        },
+        {
+          "id": "balance-identity",
+          "pass": true,
+          "detail": "actif 2514388 vs passif 2514388"
+        }
+      ]
+    },
+    {
+      "id": "NSBC-share-capital-2024",
+      "concept": "share_capital",
+      "value": 24735,
+      "unit": "M XOF",
+      "priorYear": 24735,
+      "sourceRef": {
+        "page": 1
+      },
+      "confidence": {
+        "score": 1.0,
+        "level": "high",
+        "reasons": [
+          "label-unique:pass"
+        ]
+      },
+      "checks": [
+        {
+          "id": "label-unique",
+          "pass": true,
+          "detail": "1 ligne(s) candidate(s) sur la page"
+        }
+      ]
+    }
+  ],
+  "notEvaluated": [],
+  "notes": [
+    "Convention de page : sourceRef.page = position dans la visionneuse PDF (base 1) ; le numéro imprimé du document peut différer.",
+    "Valeur principale en millions FCFA (= M XOF) ; valueUsd en milliers $EU quand le document fournit les deux monnaies.",
+    "Exercices attribués aux colonnes par les tokens d'années de la page (ordre 2024|2025 ou 2025|2024 géré) ; repli sur la position des colonnes si aucune année détectée."
+  ]
+}
