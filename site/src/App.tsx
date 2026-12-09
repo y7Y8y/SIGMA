@@ -41,6 +41,11 @@ const REVIEW_SECTIONS: { type: string; heading: string; note: string }[] = [
     note: "Un même chiffre diffère entre deux publications officielles du même émetteur (reformulation, arrondi ou coquille). Le site affiche ce que chaque document imprime — c'est en comparant les deux PDF qu'on tranche.",
   },
   {
+    type: "cross-source",
+    heading: "Deux sources officielles ne sont pas d'accord",
+    note: "La deuxième source est le site officiel de l'émetteur lui-même (communiqué publié par la société, en plus du document BRVM). Un écart n'est jamais corrigé en silence : il attend une comparaison des deux PDF.",
+  },
+  {
     type: "shares",
     heading: "Nombres d'actions à confirmer",
     note: "Les calculs par action (bénéfice, dividende, P/E) reposent sur un nombre d'actions à confirmer avec une source officielle.",
@@ -462,9 +467,11 @@ function Review() {
                   <li key={it.id} className="review-item">
                     <strong>{it.company ? `${it.company} — ` : ""}{it.title}</strong>
                     <p>{it.detail}</p>
-                    {typeof url === "string" && typeof document === "string" ? (
+                    {typeof url === "string" ? (
                       <p>
-                        <a href={url} target="_blank" rel="noreferrer">Document officiel ({document})</a>
+                        <a href={url} target="_blank" rel="noreferrer">
+                          {typeof document === "string" ? `Document officiel (${document})` : "Voir la source"}
+                        </a>
                       </p>
                     ) : null}
                   </li>

@@ -12,6 +12,9 @@ Sources des items :
 - new-document  : document officiel récent (FY >= MIN_YEAR) d'un émetteur connu
                   du moteur sans extraction publiée — nouveau document à
                   intégrer, ou extraction bloquée par le garde-fou de update.py ;
+- cross-source  : écart ou illisibilité face au document officiel de l'émetteur
+                  lui-même (2e source, crosssource.py) + couverture des
+                  émetteurs dont le site n'est pas automatisé ;
 - human-review  : récapitulatif par émetteur des extractions en réserve
                   (vérification humaine échantillonnée, phase P5).
 
@@ -29,6 +32,8 @@ STATEMENTS = ROOT / "data" / "statements"
 DOCUMENTS = ROOT / "data" / "documents"
 REPORTS = ROOT / "data" / "extraction-reports"
 SHARES = ROOT / "data" / "referential" / "share-verification.json"
+SECOND_SOURCES = ROOT / "data" / "referential" / "second-sources.json"
+CROSS_SOURCE = ROOT / "data" / "cross-source"
 SITE_OUT = ROOT / "site" / "src" / "data" / "verify-queue.json"
 DATA_OUT = ROOT / "data" / "verification-queue.json"
 
@@ -213,6 +218,100 @@ def new_document_items() -> list[dict]:
     return items
 
 
+def cross_source_items() -> list[dict]:
+    """2e source (site officiel de l'émetteur) : écarts, illisibles, couverture.
+
+    La règle « jamais de correction silencieuse » s'applique : un écart entre
+    notre valeur et le document de l'émetteur reste affiché tel quel, à trancher
+    par un humain avec les deux PDF sous les yeux.
+    """
+    items: list[dict] = []
+    if CROSS_SOURCE.is_dir():
+        for p in sorted(CROSS_SOURCE.glob("*.json")):
+            report = json.loads(p.read_text())
+            ticker = report.get("issuer", p.stem)
+            for y in report.get("years", []):
+                year = y.get("year")
+                url = (y.get("document") or {}).get("url")
+                for c in y.get("concepts", []):
+                    status = c.get("status")
+                    label = c.get("label") or concept_label(c.get("concept", ""))
+                    if status == "ecart":
+                        items.append({
+                            "id": f"xsrc-{ticker}-{year}-{c.get('concept')}",
+                            "type": "cross-source",
+                            "company": ticker,
+                            "title": "Deux sources officielles ne sont pas d'accord",
+                            "detail": (
+                                f"{label}, exercice {year} : notre extraction du document BRVM "
+                                f"indique {fmt(c.get('ours'))} {c.get('unit', '')}, mais ce chiffre "
+                                f"ne figure pas dans le communiqué publié par {ticker} lui-même "
+                                f"(montants lus : {c.get('theirs')}). Aucune valeur n'a été "
+                                f"modifiée : à trancher en comparant les deux PDF officiels."
+                            ),
+                            "evidence": {
+                                "report": f"data/cross-source/{ticker}.json",
+                                "url": url,
+                            },
+                        })
+                    elif status == "illisible":
+                        items.append({
+                            "id": f"xsrc-{ticker}-{year}-{c.get('concept')}-unreadable",
+                            "type": "cross-source",
+                            "company": ticker,
+                            "title": "Le document de l'émetteur n'est pas lisible automatiquement",
+                            "detail": (
+                                f"{label}, exercice {year} : le libellé est présent dans le "
+                                f"communiqué de {ticker} mais aucun montant lisible ne l'entoure "
+                                f"(mise en page, image). Vérification manuelle nécessaire."
+                            ),
+                            "evidence": {
+                                "report": f"data/cross-source/{ticker}.json",
+                                "url": url,
+                            },
+                        })
+    if SECOND_SOURCES.exists():
+        ref = json.loads(SECOND_SOURCES.read_text())
+        with_statements = set()
+        if STATEMENTS.is_dir():
+            with_statements = {d.name for d in STATEMENTS.iterdir() if d.is_dir()}
+        manual = sorted(
+            t for t, s in ref.get("issuers", {}).items()
+            if s.get("status") == "manual" and t in with_statements
+        )
+        untracked = sorted(
+            t for t, s in ref.get("issuers", {}).items()
+            if s.get("status") == "untracked" and t in with_statements
+        )
+        if manual or untracked:
+            parts = []
+            if manual:
+                parts.append(
+                    "sites tracés mais non automatisables en l'état : "
+                    + ", ".join(manual)
+                )
+            if untracked:
+                parts.append(
+                    "sites officiels pas encore identifiés : "
+                    + ", ".join(untracked)
+                )
+            items.append({
+                "id": "xsrc-coverage",
+                "type": "cross-source",
+                "company": None,
+                "title": "Vérification sur le site de l'émetteur à faire à la main",
+                "detail": (
+                    "La 2e source (communiqué publié par l'émetteur lui-même) n'est pas "
+                    "automatisée pour tous : "
+                    + " ; ".join(parts)
+                    + ". Un passage manuel ponctuel (comparer 2-3 chiffres sur le site "
+                    "de la société) suffit à couvrir ces émetteurs."
+                ),
+                "evidence": {"report": "data/referential/second-sources.json"},
+            })
+    return items
+
+
 def human_review_items() -> list[dict]:
     """Un item par émetteur extrait : l'état des réserves de vérification (P5)."""
     items: list[dict] = []
@@ -258,6 +357,7 @@ def build() -> dict:
         crosscheck_items()
         + shares_items()
         + new_document_items()
+        + cross_source_items()
         + human_review_items()
     )
     counts: dict[str, int] = {}
@@ -290,7 +390,10 @@ def write_if_changed(path: Path, payload: dict) -> bool:
 
 def main() -> None:
     queue = build()
-    changed = write_if_changed(DATA_OUT, queue) or write_if_changed(SITE_OUT, queue)
+    # Les deux copies sont toujours écrites (pas de court-circuit : si data/
+    # change, la copie du site doit changer aussi).
+    changed = write_if_changed(DATA_OUT, queue)
+    changed = write_if_changed(SITE_OUT, queue) or changed
     total = len(queue["items"])
     state = "changée" if changed else "inchangée — pas de réécriture"
     print(f"file à vérifier : {total} items ({state} ; "

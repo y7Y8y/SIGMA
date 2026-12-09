@@ -1,0 +1,65 @@
+{
+  "issuer": "ORAC",
+  "source": {
+    "name": "Orange Côte d'Ivoire",
+    "listing": "https://groupe.orange.ci/fr/investisseurs.html",
+    "method": "confirmation dans les communiqués officiels de l'émetteur"
+  },
+  "years": [
+    {
+      "year": 2023,
+      "document": {
+        "url": "https://groupe.orange.ci/site-institutionnel/resources/other/CP_Groupe-OCI-Resultats-2023.pdf",
+        "name": "CP_Groupe-OCI-Resultats-2023.pdf",
+        "sha256": "2141f42a506833cb79fd94cf94b31317a9c3b010ba5798f56ed80f187cdfc911"
+      },
+      "concepts": [
+        {
+          "concept": "revenue",
+          "label": "Chiffre d'affaires consolidé",
+          "ours": 1016.532,
+          "theirs": 1016.5,
+          "unit": "Md XOF",
+          "status": "confirm"
+        },
+        {
+          "concept": "net_income_consolidated",
+          "label": "Résultat net consolidé",
+          "ours": 154.89,
+          "theirs": 154.9,
+          "unit": "Md XOF",
+          "status": "confirm"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "document": {
+        "url": "https://groupe.orange.ci/site-institutionnel/resources/other/CP-Groupe-OCI-Resultats-2024%20.pdf",
+        "name": "CP-Groupe-OCI-Resultats-2024 .pdf",
+        "sha256": "576cac162e179ff8bac8ddb52adc29d873a3391586d58d096a41a780f659e230"
+      },
+      "concepts": [
+        {
+          "concept": "revenue",
+          "label": "Chiffre d'affaires consolidé",
+          "ours": 1084.1,
+          "theirs": 1084.1,
+          "unit": "Md XOF",
+          "status": "confirm"
+        },
+        {
+          "concept": "net_income_consolidated",
+          "label": "Résultat net consolidé",
+          "ours": 158.2,
+          "theirs": 158.2,
+          "unit": "Md XOF",
+          "status": "confirm"
+        }
+      ]
+    }
+  ],
+  "uncoveredYears": [
+    2025
+  ]
+}

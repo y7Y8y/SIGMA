@@ -2,6 +2,7 @@
   "counts": {
     "crosscheck": 29,
     "shares": 2,
+    "cross-source": 1,
     "human-review": 14
   },
   "items": [
@@ -429,6 +430,16 @@
       "detail": "Le nombre d'actions de SNTS repose sur une hypothèse à confirmer (fractionnement appliqué depuis un référentiel d'événements en attente de recoupement humain ; entrées sans confiance haute (extraction ancienne ou réserve)). À recouper avec une source officielle avant tout calcul par action.",
       "evidence": {
         "report": "data/referential/share-verification.json"
+      }
+    },
+    {
+      "id": "xsrc-coverage",
+      "type": "cross-source",
+      "company": null,
+      "title": "Vérification sur le site de l'émetteur à faire à la main",
+      "detail": "La 2e source (communiqué publié par l'émetteur lui-même) n'est pas automatisée pour tous : sites tracés mais non automatisables en l'état : ECOC, ETIT, SGBC, SLBC, SNTS ; sites officiels pas encore identifiés : BICB, BOAC, BOAS, CIEC, SDSC, SIBC, STBC. Un passage manuel ponctuel (comparer 2-3 chiffres sur le site de la société) suffit à couvrir ces émetteurs.",
+      "evidence": {
+        "report": "data/referential/second-sources.json"
       }
     },
     {

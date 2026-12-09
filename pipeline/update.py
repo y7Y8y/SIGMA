@@ -10,7 +10,9 @@ Une commande, sans intervention humaine :
    taux de concepts >= MIN_RATE — sinon il est retiré et atterrit dans la file
    « à vérifier » (aucune donnée douteuse n'atteint le site, jamais en silence) ;
 5. recoupe inter-documents les émetteurs modifiés ;
-6. reconstruit la file « à vérifier » et le dataset du site.
+6. vérifie les valeurs auprès des sites officiels des émetteurs (2e source —
+   confirmation uniquement, jamais de correction silencieuse) ;
+7. reconstruit la file « à vérifier » et le dataset du site.
 
 Les fichiers de sortie ne sont réécrits que s'ils changent réellement
 (la date de génération seule ne crée pas de commit).
@@ -222,7 +224,12 @@ def main() -> int:
     if changed:
         run_crosschecks(changed)
 
-    # 6. File « à vérifier » + dataset (réécriture uniquement si changement réel)
+    # 6. Vérification multi-sources (sites officiels des émetteurs) :
+    # un échec réseau sur un site secondaire est journalisé, pas bloquant.
+    import crosssource
+    crosssource.run()
+
+    # 7. File « à vérifier » + dataset (réécriture uniquement si changement réel)
     import verify_queue
     queue = verify_queue.build()
     q_changed = write_if_changed(ROOT / "data" / "verification-queue.json", queue)
